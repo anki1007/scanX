@@ -638,6 +638,12 @@
         "stage": "RECORD_DATE",
         "text": "Corporate Action-Fixes Record Date For Allotment Of Equity Shares Of HHIL Limited And Hindware Limited To The Shareholders Of Hindware Home Innovation Limited Pursuant To The Scheme Limited Pursuant To The Scheme\n\nAs per the attachment.\n\nNCLT-sanctioned demerger /amalgamation: record date 11 Dec 202",
         "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b7e2059e-9d3c-4826-9836-928278740ac6.pdf"
+      },
+      {
+        "date": "1 Dec 2026",
+        "stage": "ANNOUNCED",
+        "text": "Announcement Under Regulation 30 - Effective Date Announcement Under Regulation 30 - Effective Date\n\nAs per the attachment Demerger scheme effective 1 Dec 2026; Hindware Home Innovation dissolved Announcement -\n    \n    01 Dec 2026",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=057e7193-71e3-4fdf-8009-4a4a80eae779.pdf"
       }
     ]
   },
@@ -886,6 +892,20 @@
     ]
   },
   {
+    "code": "AYMSYNTEX",
+    "name": "AYM Syntex Ltd",
+    "stage": "NCLT",
+    "stage_date": "2026-12-01",
+    "headlines": [
+      {
+        "date": "01 Dec 2026",
+        "stage": "NCLT",
+        "text": "Corporate Action-Updates on Amalgamation/ Merger / Demerger Corporate Action-Updates on Amalgamation/ Merger / Demerger Order passed by Hon''ble NCLT , Mumbai Bench sanctioning the Scheme of Amalgamation. NCLT Announcement -\n    \n    01 Dec 2026",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2a632ca1-ed41-4973-8498-52d7c3c4378e.pdf"
+      }
+    ]
+  },
+  {
     "code": "BASF",
     "name": "BASF India Ltd",
     "stage": "NCLT",
@@ -922,20 +942,6 @@
         "stage": "NCLT",
         "text": "Shareholders meeting Meeting to be held on January 01, 2027\n\nNCLT-ordered secured creditors meeting Jan 1, 2027 on demerger of Indigenx/Orijean brands into Morabia Announcement -\n    \n    25 Nov 2026",
         "url": "https://nsearchives.nseindia.in/corporate/GLOBE_25112026181121_Notice_and_Annexures_-_Secured_Creditors_-_signed.pdf"
-      }
-    ]
-  },
-  {
-    "code": "AYMSYNTEX",
-    "name": "AYM Syntex Ltd",
-    "stage": "NCLT",
-    "stage_date": "2026-11-18",
-    "headlines": [
-      {
-        "date": "18 Nov 2026",
-        "stage": "NCLT",
-        "text": "Corporate Action-Updates on Amalgamation/ Merger / Demerger Corporate Action-Updates on Amalgamation/ Merger / Demerger Updates on Scheme of Amalgamation NCLT sanctioned amalgamation of Mandawewala Announcement -\n    \n    18 Nov 2026",
-        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a8d92ba9-cf00-4b27-b031-566efa787153.pdf"
       }
     ]
   },
