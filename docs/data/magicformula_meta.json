@@ -1,10 +1,14 @@
 {
- "generated_at_ist": "2026-12-01 08:08:09 IST",
- "source": "stock screen",
- "screen_ok": true,
- "query": "Return on capital employed > 0 AND EVEBITDA > 0",
- "universe": 4432,
- "ranked": 0,
- "financials_flagged": 0,
- "mcap_floor": 0.0
+ "generated_at_ist": "2026-12-02 16:57:04 IST",
+ "source": "company filings",
+ "screen_ok": false,
+ "query": "ROCE > 0 AND EV/EBITDA > 0",
+ "universe": 4303,
+ "ranked": 4303,
+ "financials_flagged": 468,
+ "mcap_floor": 0.0,
+ "ev_ebitda_from": {
+  "feed": 4043,
+  "derived": 260
+ }
 }
