@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T07:52:13+05:30",
+ "generated_at": "2026-12-03T08:07:11+05:30",
  "source": "quotes",
  "rows": [
   {
@@ -78,10 +78,10 @@
    "pead_category": null
   },
   {
-   "symbol": "540956",
+   "symbol": "SHUKRAPHAR",
    "exchange": "BSE",
-   "last": 46.21,
-   "pct_change": 19.81,
+   "last": 83.98,
+   "pct_change": -20.0,
    "open": null,
    "high": null,
    "low": null,
@@ -93,10 +93,10 @@
    "pead_category": null
   },
   {
-   "symbol": "HEG",
+   "symbol": "540956",
    "exchange": "BSE",
-   "last": 331.8,
-   "pct_change": 19.62,
+   "last": 46.21,
+   "pct_change": 19.81,
    "open": null,
    "high": null,
    "low": null,
@@ -364,6 +364,21 @@
   },
   {
    "symbol": "HEGAM",
+   "exchange": "BSE",
+   "last": 376.9,
+   "pct_change": 13.59,
+   "open": null,
+   "high": null,
+   "low": null,
+   "prev_close": null,
+   "vwap_pos": null,
+   "range_pos": null,
+   "volume": null,
+   "pead_score": null,
+   "pead_category": null
+  },
+  {
+   "symbol": "HEG",
    "exchange": "BSE",
    "last": 376.9,
    "pct_change": 13.59,
@@ -1477,21 +1492,6 @@
    "exchange": "BSE",
    "last": 0.13,
    "pct_change": 8.33,
-   "open": null,
-   "high": null,
-   "low": null,
-   "prev_close": null,
-   "vwap_pos": null,
-   "range_pos": null,
-   "volume": null,
-   "pead_score": null,
-   "pead_category": null
-  },
-  {
-   "symbol": "539449",
-   "exchange": "BSE",
-   "last": 1.12,
-   "pct_change": -8.2,
    "open": null,
    "high": null,
    "low": null,
