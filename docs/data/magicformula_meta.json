@@ -1,14 +1,14 @@
 {
- "generated_at_ist": "2026-12-02 16:57:04 IST",
+ "generated_at_ist": "2026-12-03 21:11:40 IST",
  "source": "company filings",
  "screen_ok": false,
  "query": "ROCE > 0 AND EV/EBITDA > 0",
- "universe": 4303,
- "ranked": 4303,
+ "universe": 4302,
+ "ranked": 4302,
  "financials_flagged": 468,
  "mcap_floor": 0.0,
  "ev_ebitda_from": {
   "feed": 4043,
-  "derived": 260
+  "derived": 259
  }
 }
