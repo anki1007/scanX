@@ -1013,7 +1013,7 @@
     "market_cap": 269.0,
     "sales": 53.69,
     "opm": 7.99,
-    "ltp": 199.95,
+    "ltp": 195.0,
     "revenue_fy": 170.0,
     "np_prev_q": 0.45,
     "np_latest_q": 1.93,
@@ -1022,7 +1022,7 @@
     "np_growth_qoq": 328.89,
     "eps_growth_qoq": 300.0,
     "order_size_pct": 35.44,
-    "pct_change": 0.0
+    "pct_change": -2.48
   },
   {
     "code": "MARINE",
@@ -1513,7 +1513,7 @@
     "market_cap": 91.8,
     "sales": 15.11,
     "opm": 9.13,
-    "ltp": 114.6,
+    "ltp": 116.0,
     "revenue_fy": 58.03,
     "np_prev_q": 0.32,
     "np_latest_q": 0.9,
@@ -1522,7 +1522,7 @@
     "np_growth_qoq": 181.25,
     "eps_growth_qoq": 180.0,
     "order_size_pct": 22.2,
-    "pct_change": 0.09
+    "pct_change": 1.31
   },
   {
     "code": "VASCONEQ",
@@ -2113,7 +2113,7 @@
     "market_cap": 1843.0,
     "sales": 23.29,
     "opm": 42.55,
-    "ltp": 1526.05,
+    "ltp": 1537.45,
     "revenue_fy": 94.0,
     "np_prev_q": 8.08,
     "np_latest_q": 7.46,
@@ -2122,7 +2122,7 @@
     "np_growth_qoq": -7.67,
     "eps_growth_qoq": -7.67,
     "order_size_pct": 15.7,
-    "pct_change": -0.27
+    "pct_change": 0.47
   },
   {
     "code": "OSWALPUMPS",
@@ -2313,7 +2313,7 @@
     "market_cap": 261.0,
     "sales": 73.21,
     "opm": 7.43,
-    "ltp": 182.75,
+    "ltp": 184.0,
     "revenue_fy": 253.0,
     "np_prev_q": 1.35,
     "np_latest_q": 1.96,
@@ -2322,7 +2322,7 @@
     "np_growth_qoq": 45.19,
     "eps_growth_qoq": 46.15,
     "order_size_pct": 13.43,
-    "pct_change": 3.37
+    "pct_change": 4.07
   },
   {
     "code": "CAPACITE",
@@ -2463,7 +2463,7 @@
     "market_cap": 162.0,
     "sales": 5.82,
     "opm": 17.87,
-    "ltp": 11.51,
+    "ltp": 11.61,
     "revenue_fy": 50.6,
     "np_prev_q": 1.25,
     "np_latest_q": 0.73,
@@ -2472,7 +2472,7 @@
     "np_growth_qoq": -41.6,
     "eps_growth_qoq": -44.44,
     "order_size_pct": 12.35,
-    "pct_change": 4.07
+    "pct_change": 4.97
   },
   {
     "code": "SRM",
@@ -5838,7 +5838,7 @@
     "market_cap": 11.9,
     "sales": 5.33,
     "opm": 3.56,
-    "ltp": 26.8,
+    "ltp": 26.0,
     "revenue_fy": 27.42,
     "np_prev_q": 0.32,
     "np_latest_q": -0.22,
@@ -5847,7 +5847,7 @@
     "np_growth_qoq": -168.75,
     "eps_growth_qoq": -169.44,
     "order_size_pct": 0.58,
-    "pct_change": 0.0
+    "pct_change": -2.99
   },
   {
     "code": "RAILTEL",
@@ -12638,7 +12638,7 @@
     "market_cap": 194.0,
     "sales": 3.71,
     "opm": -64.42,
-    "ltp": 172.2,
+    "ltp": 174.0,
     "revenue_fy": 80.51,
     "np_prev_q": -1.48,
     "np_latest_q": -0.49,
@@ -12647,7 +12647,7 @@
     "np_growth_qoq": 66.89,
     "eps_growth_qoq": 66.92,
     "order_size_pct": null,
-    "pct_change": -1.49
+    "pct_change": -0.46
   },
   {
     "code": "FORGEAUTO",
@@ -12838,7 +12838,7 @@
     "market_cap": 34.2,
     "sales": 10.16,
     "opm": 22.83,
-    "ltp": 48.5,
+    "ltp": 48.4,
     "revenue_fy": 34.4,
     "np_prev_q": 0.94,
     "np_latest_q": 1.7,
@@ -12847,7 +12847,7 @@
     "np_growth_qoq": 80.85,
     "eps_growth_qoq": 81.4,
     "order_size_pct": null,
-    "pct_change": 3.08
+    "pct_change": 2.87
   },
   {
     "code": "544555",
@@ -13188,7 +13188,7 @@
     "market_cap": 19.5,
     "sales": 7.07,
     "opm": null,
-    "ltp": 39.75,
+    "ltp": 39.48,
     "revenue_fy": 41.07,
     "np_prev_q": 0.4,
     "np_latest_q": 1.53,
@@ -13197,7 +13197,7 @@
     "np_growth_qoq": 282.5,
     "eps_growth_qoq": 282.5,
     "order_size_pct": null,
-    "pct_change": 1.92
+    "pct_change": 1.23
   },
   {
     "code": "544859",
@@ -13488,7 +13488,7 @@
     "market_cap": 27.7,
     "sales": 0.35,
     "opm": null,
-    "ltp": 61.5,
+    "ltp": 60.21,
     "revenue_fy": 1.24,
     "np_prev_q": 0.38,
     "np_latest_q": 0.14,
@@ -13497,7 +13497,7 @@
     "np_growth_qoq": -63.16,
     "eps_growth_qoq": -63.1,
     "order_size_pct": null,
-    "pct_change": 0.0
+    "pct_change": -2.1
   },
   {
     "code": "530701",
@@ -13713,7 +13713,7 @@
     "market_cap": 850.0,
     "sales": 45.0,
     "opm": 30.0,
-    "ltp": 117.35,
+    "ltp": 117.4,
     "revenue_fy": 164.0,
     "np_prev_q": 10.0,
     "np_latest_q": 10.0,
@@ -13722,7 +13722,7 @@
     "np_growth_qoq": 0.0,
     "eps_growth_qoq": 6.35,
     "order_size_pct": null,
-    "pct_change": 4.92
+    "pct_change": 4.96
   },
   {
     "code": "541228",
@@ -13838,7 +13838,7 @@
     "market_cap": 213.0,
     "sales": 106.0,
     "opm": 9.0,
-    "ltp": 182.4,
+    "ltp": 181.5,
     "revenue_fy": 395.0,
     "np_prev_q": 14.0,
     "np_latest_q": 11.0,
@@ -13847,7 +13847,7 @@
     "np_growth_qoq": -21.43,
     "eps_growth_qoq": -20.48,
     "order_size_pct": null,
-    "pct_change": 0.77
+    "pct_change": 0.28
   },
   {
     "code": "523489",
@@ -14263,7 +14263,7 @@
     "market_cap": 127.0,
     "sales": 66.41,
     "opm": 11.56,
-    "ltp": 55.6,
+    "ltp": 55.8,
     "revenue_fy": 278.0,
     "np_prev_q": 5.11,
     "np_latest_q": 4.79,
@@ -14272,7 +14272,7 @@
     "np_growth_qoq": -6.26,
     "eps_growth_qoq": -6.33,
     "order_size_pct": null,
-    "pct_change": 1.2
+    "pct_change": 1.57
   },
   {
     "code": "544500",
@@ -14563,7 +14563,7 @@
     "market_cap": 19.5,
     "sales": 0.0,
     "opm": null,
-    "ltp": 6.4,
+    "ltp": 6.29,
     "revenue_fy": 0.0,
     "np_prev_q": -0.71,
     "np_latest_q": -1.29,
@@ -14572,7 +14572,7 @@
     "np_growth_qoq": -81.69,
     "eps_growth_qoq": -81.82,
     "order_size_pct": null,
-    "pct_change": 4.92
+    "pct_change": 3.11
   },
   {
     "code": "SCHAEFFLER",
@@ -14763,7 +14763,7 @@
     "market_cap": 725.0,
     "sales": 2.82,
     "opm": 89.72,
-    "ltp": 255.0,
+    "ltp": 242.0,
     "revenue_fy": 4.73,
     "np_prev_q": 0.19,
     "np_latest_q": 1.78,
@@ -14772,7 +14772,7 @@
     "np_growth_qoq": 836.84,
     "eps_growth_qoq": 841.67,
     "order_size_pct": null,
-    "pct_change": 1.19
+    "pct_change": -3.97
   },
   {
     "code": "544746",
@@ -15913,7 +15913,7 @@
     "market_cap": 140.0,
     "sales": 142.08,
     "opm": 5.54,
-    "ltp": 1.43,
+    "ltp": 1.44,
     "revenue_fy": 492.0,
     "np_prev_q": 3.78,
     "np_latest_q": 4.81,
@@ -15922,7 +15922,7 @@
     "np_growth_qoq": 27.25,
     "eps_growth_qoq": 0.0,
     "order_size_pct": null,
-    "pct_change": -3.38
+    "pct_change": -2.7
   },
   {
     "code": "SUPREMEENG",
