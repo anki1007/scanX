@@ -522,6 +522,15 @@
     "orders_pct_revenue": 21.13
   },
   {
+    "code": "DEEDEV",
+    "name": "DEE Development Engineers Limited",
+    "order_count": 4,
+    "total_value_cr": 205.0,
+    "revenue_fy": 1013.0,
+    "market_cap": 3881.0,
+    "orders_pct_revenue": 20.24
+  },
+  {
     "code": "SKIPPER",
     "name": "Skipper Limited",
     "order_count": 2,
@@ -621,15 +630,6 @@
     "orders_pct_revenue": 13.16
   },
   {
-    "code": "DEEDEV",
-    "name": "DEE Development Engineers Limited",
-    "order_count": 3,
-    "total_value_cr": 131.0,
-    "revenue_fy": 1013.0,
-    "market_cap": 3881.0,
-    "orders_pct_revenue": 12.93
-  },
-  {
     "code": "HFCL",
     "name": "HFCL Limited",
     "order_count": 1,
@@ -702,15 +702,6 @@
     "orders_pct_revenue": 11.0
   },
   {
-    "code": "IRCON",
-    "name": "Ircon International Limited",
-    "order_count": 2,
-    "total_value_cr": 958.71,
-    "revenue_fy": 8854.0,
-    "market_cap": 10219.0,
-    "orders_pct_revenue": 10.83
-  },
-  {
     "code": "AVG",
     "name": "AVG Logistics Limited",
     "order_count": 1,
@@ -727,6 +718,15 @@
     "revenue_fy": 361.0,
     "market_cap": 8662.0,
     "orders_pct_revenue": 10.23
+  },
+  {
+    "code": "IRCON",
+    "name": "Ircon International Limited",
+    "order_count": 2,
+    "total_value_cr": 862.46,
+    "revenue_fy": 8854.0,
+    "market_cap": 10219.0,
+    "orders_pct_revenue": 9.74
   },
   {
     "code": "JSWINFRA",
@@ -862,15 +862,6 @@
     "revenue_fy": 902.0,
     "market_cap": 2540.0,
     "orders_pct_revenue": 5.26
-  },
-  {
-    "code": "544441",
-    "name": "Meta Infotech Ltd",
-    "order_count": 1,
-    "total_value_cr": 7.82,
-    "revenue_fy": 149.0,
-    "market_cap": 100.0,
-    "orders_pct_revenue": 5.25
   },
   {
     "code": "WALCHANNAG",
@@ -1842,6 +1833,15 @@
     "total_value_cr": 0.0,
     "revenue_fy": 12284.0,
     "market_cap": 77721.0,
+    "orders_pct_revenue": null
+  },
+  {
+    "code": "TATAPOWER",
+    "name": "Tata Power Company Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.0,
+    "revenue_fy": 17111.0,
+    "market_cap": 104296.0,
     "orders_pct_revenue": null
   },
   {
