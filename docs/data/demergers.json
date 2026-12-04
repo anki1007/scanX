@@ -736,12 +736,6 @@
         "stage": "RECORD_DATE",
         "text": "Announcement under Regulation 30 (LODR)-Press Release / Media Release Announcement under Regulation 30 (LODR)-Press Release / Media Release\n\nAttached\n\nHEG demerger effective Sept 1, 2026; record date Sept 7, 2026 Announcement -\n    \n    25 Aug 2026",
         "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2d9e76ed-5e3a-48b0-a28f-c4fdefa5d82f.pdf"
-      },
-      {
-        "date": "18 Aug 2026",
-        "stage": "NCLT",
-        "text": "Disclosure Under Regulation 30 Of SEBI (LODR) Regulations, 2015 - Order Of Hon'Ble National Company Law Tribunal, Indore Bench On The Composite Scheme Of Arrangement. Of Arrangement .\n\nAttached\n\nNCLT sanctioned HEG\u2019s composite scheme : graphite demerger , Bhilwara Energy amalgamation; effective afte",
-        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4f0094b6-528f-410b-9188-e3ab1d06b9db.pdf"
       }
     ]
   },
@@ -872,6 +866,20 @@
     ]
   },
   {
+    "code": "BASF",
+    "name": "BASF India Ltd",
+    "stage": "NCLT",
+    "stage_date": "2026-12-04",
+    "headlines": [
+      {
+        "date": "04 Dec 2026",
+        "stage": "NCLT",
+        "text": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement India Limited and their respective shareholders.\n\nBASF India receives NCLT order sanctioning demerger scheme with BASF Agricultural Solutions India Announcement -\n    \n    04 Dec 2026",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=01b12408-9468-4ae5-a64b-4031db3c55fb.pdf"
+      }
+    ]
+  },
+  {
     "code": "JUBLCPL",
     "name": "Jubilant Agri & Consumer Products Ltd",
     "stage": "NCLT",
@@ -902,26 +910,6 @@
         "stage": "NCLT",
         "text": "Corporate Action-Updates on Amalgamation/ Merger / Demerger Corporate Action-Updates on Amalgamation/ Merger / Demerger Order passed by Hon''ble NCLT , Mumbai Bench sanctioning the Scheme of Amalgamation. NCLT Announcement -\n    \n    01 Dec 2026",
         "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2a632ca1-ed41-4973-8498-52d7c3c4378e.pdf"
-      }
-    ]
-  },
-  {
-    "code": "BASF",
-    "name": "BASF India Ltd",
-    "stage": "NCLT",
-    "stage_date": "2026-11-30",
-    "headlines": [
-      {
-        "date": "30 Nov 2026",
-        "stage": "NCLT",
-        "text": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement shareholders. NCLT Mumbai sanctioned BASF India agri-solutions demerger into BASF Agricultural Solutions India on Nov 30, 2026; 1:1 ratio Announcement -\n    \n    30 Nov 2026",
-        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5d469a51-0e81-4de2-87bf-5370bda2f2e1.pdf"
-      },
-      {
-        "date": "30 Nov 2026",
-        "stage": "NCLT",
-        "text": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement shareholders.\n\nNCLT Mumbai sanctioned BASF India agri-solutions demerger into BASF Agricultural Solutions India on Nov 30, 2026; 1:1 ratio Announcement -\n    \n    30 Nov 2026",
-        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5d469a51-0e81-4de2-87bf-5370bda2f2e1.pdf"
       }
     ]
   },
@@ -1142,6 +1130,20 @@
     ]
   },
   {
+    "code": "HEGRAPHITE",
+    "name": "HEG Ltd",
+    "stage": "ANNOUNCED",
+    "stage_date": "2026-12-04",
+    "headlines": [
+      {
+        "date": "04 Dec 2026",
+        "stage": "ANNOUNCED",
+        "text": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome Post Demerger Business Update' held on December 4, 2026, at 14:00 Hours (IST)\n\nAudio recording link for Dec 4, 2026 post- demerger business update Announcement -\n    \n    04 Dec 2026",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=405a0050-d6b1-4503-b21e-d01ae6e8fd73.pdf"
+      }
+    ]
+  },
+  {
     "code": "NH",
     "name": "Narayana Hrudayalaya Ltd",
     "stage": "ANNOUNCED",
@@ -1152,20 +1154,6 @@
         "stage": "ANNOUNCED",
         "text": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement Integrated Care demerger effective Nov 30, 2026; 10 clinics transferred to Narayana Hrudayalaya; no shares issued Announcement -\n    \n    30 Nov 2026",
         "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=571f1756-31ee-4257-b710-181c3fa4ae0a.pdf"
-      }
-    ]
-  },
-  {
-    "code": "HEGRAPHITE",
-    "name": "HEG Ltd",
-    "stage": "ANNOUNCED",
-    "stage_date": "2026-11-30",
-    "headlines": [
-      {
-        "date": "30 Nov 2026",
-        "stage": "ANNOUNCED",
-        "text": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation\n\nAttached\n\nHEG investor call on Dec 4, 2026 for post- demerger business Announcement -\n    \n    30 Nov 2026",
-        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=68ed984b-0294-43ec-b211-66642b910608.pdf"
       }
     ]
   },
