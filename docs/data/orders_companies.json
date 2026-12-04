@@ -855,6 +855,15 @@
     "orders_pct_revenue": 5.4
   },
   {
+    "code": "HCC",
+    "name": "Hindustan Construction Company Ltd",
+    "order_count": 1,
+    "total_value_cr": 204.5,
+    "revenue_fy": 3788.0,
+    "market_cap": 4139.0,
+    "orders_pct_revenue": 5.4
+  },
+  {
     "code": "CONCOR",
     "name": "Container Corporation of India Limited",
     "order_count": 3,
