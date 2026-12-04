@@ -2138,7 +2138,7 @@
     "market_cap": 1830.0,
     "sales": 23.29,
     "opm": 42.55,
-    "ltp": 1520.0,
+    "ltp": 1520.1,
     "revenue_fy": 94.0,
     "np_prev_q": 8.08,
     "np_latest_q": 7.46,
@@ -2147,7 +2147,7 @@
     "np_growth_qoq": -7.67,
     "eps_growth_qoq": -7.67,
     "order_size_pct": 15.7,
-    "pct_change": -0.96
+    "pct_change": -0.95
   },
   {
     "code": "OSWALPUMPS",
@@ -2338,7 +2338,7 @@
     "market_cap": 288.0,
     "sales": 73.21,
     "opm": 7.43,
-    "ltp": 193.05,
+    "ltp": 194.85,
     "revenue_fy": 253.0,
     "np_prev_q": 1.35,
     "np_latest_q": 1.96,
@@ -2347,7 +2347,7 @@
     "np_growth_qoq": 45.19,
     "eps_growth_qoq": 46.15,
     "order_size_pct": 13.43,
-    "pct_change": 4.01
+    "pct_change": 4.98
   },
   {
     "code": "CAPACITE",
@@ -2488,7 +2488,7 @@
     "market_cap": 171.0,
     "sales": 5.82,
     "opm": 17.87,
-    "ltp": 11.82,
+    "ltp": 11.84,
     "revenue_fy": 50.6,
     "np_prev_q": 1.25,
     "np_latest_q": 0.73,
@@ -2497,7 +2497,7 @@
     "np_growth_qoq": -41.6,
     "eps_growth_qoq": -44.44,
     "order_size_pct": 12.35,
-    "pct_change": 1.9
+    "pct_change": 2.07
   },
   {
     "code": "SRM",
@@ -5813,7 +5813,7 @@
     "market_cap": 12.0,
     "sales": 5.33,
     "opm": 3.56,
-    "ltp": 26.5,
+    "ltp": 26.29,
     "revenue_fy": 27.42,
     "np_prev_q": 0.32,
     "np_latest_q": -0.22,
@@ -5822,7 +5822,7 @@
     "np_growth_qoq": -168.75,
     "eps_growth_qoq": -169.44,
     "order_size_pct": 0.58,
-    "pct_change": 10.19
+    "pct_change": 9.31
   },
   {
     "code": "RAILTEL",
@@ -12513,7 +12513,7 @@
     "market_cap": 91.2,
     "sales": 15.11,
     "opm": 9.13,
-    "ltp": 112.0,
+    "ltp": 110.0,
     "revenue_fy": 58.03,
     "np_prev_q": 0.32,
     "np_latest_q": 0.9,
@@ -12522,7 +12522,7 @@
     "np_growth_qoq": 181.25,
     "eps_growth_qoq": 180.0,
     "order_size_pct": null,
-    "pct_change": -0.4
+    "pct_change": -2.18
   },
   {
     "code": "544710",
@@ -12563,7 +12563,7 @@
     "market_cap": 198.0,
     "sales": 3.71,
     "opm": -64.42,
-    "ltp": 176.95,
+    "ltp": 176.0,
     "revenue_fy": 80.51,
     "np_prev_q": -1.48,
     "np_latest_q": -0.49,
@@ -12572,7 +12572,7 @@
     "np_growth_qoq": 66.89,
     "eps_growth_qoq": 66.92,
     "order_size_pct": null,
-    "pct_change": 3.3
+    "pct_change": 2.74
   },
   {
     "code": "CRYSTALCP",
@@ -13013,7 +13013,7 @@
     "market_cap": 35.5,
     "sales": 10.16,
     "opm": 22.83,
-    "ltp": 48.78,
+    "ltp": 48.4,
     "revenue_fy": 34.4,
     "np_prev_q": 0.94,
     "np_latest_q": 1.7,
@@ -13022,7 +13022,7 @@
     "np_growth_qoq": 80.85,
     "eps_growth_qoq": 81.4,
     "order_size_pct": null,
-    "pct_change": 0.72
+    "pct_change": -0.06
   },
   {
     "code": "544555",
@@ -13713,7 +13713,7 @@
     "market_cap": 3436.0,
     "sales": 3.38,
     "opm": -44.97,
-    "ltp": 266.1,
+    "ltp": 266.5,
     "revenue_fy": 32.47,
     "np_prev_q": 3.15,
     "np_latest_q": 1.3,
@@ -13722,7 +13722,7 @@
     "np_growth_qoq": -58.73,
     "eps_growth_qoq": -58.33,
     "order_size_pct": null,
-    "pct_change": -2.67
+    "pct_change": -2.52
   },
   {
     "code": "ATUL",
@@ -14013,7 +14013,7 @@
     "market_cap": 213.0,
     "sales": 106.0,
     "opm": 9.0,
-    "ltp": 182.0,
+    "ltp": 181.8,
     "revenue_fy": 395.0,
     "np_prev_q": 14.0,
     "np_latest_q": 11.0,
@@ -14022,7 +14022,7 @@
     "np_growth_qoq": -21.43,
     "eps_growth_qoq": -20.48,
     "order_size_pct": null,
-    "pct_change": 1.53
+    "pct_change": 1.42
   },
   {
     "code": "523489",
@@ -14713,7 +14713,7 @@
     "market_cap": 20.7,
     "sales": 0.0,
     "opm": null,
-    "ltp": 6.52,
+    "ltp": 6.5,
     "revenue_fy": 0.0,
     "np_prev_q": -0.71,
     "np_latest_q": -1.29,
@@ -14722,7 +14722,7 @@
     "np_growth_qoq": -81.69,
     "eps_growth_qoq": -81.82,
     "order_size_pct": null,
-    "pct_change": 3.49
+    "pct_change": 3.17
   },
   {
     "code": "SCHAEFFLER",
@@ -14913,7 +14913,7 @@
     "market_cap": 711.0,
     "sales": 2.82,
     "opm": 89.72,
-    "ltp": 240.0,
+    "ltp": 246.0,
     "revenue_fy": 4.73,
     "np_prev_q": 0.19,
     "np_latest_q": 1.78,
@@ -14922,7 +14922,7 @@
     "np_growth_qoq": 836.84,
     "eps_growth_qoq": 841.67,
     "order_size_pct": null,
-    "pct_change": -1.98
+    "pct_change": 0.47
   },
   {
     "code": "544746",
@@ -15063,7 +15063,7 @@
     "market_cap": 36.2,
     "sales": 0.0,
     "opm": null,
-    "ltp": 0.24,
+    "ltp": 0.25,
     "revenue_fy": 22.59,
     "np_prev_q": -0.45,
     "np_latest_q": -8.45,
@@ -15072,7 +15072,7 @@
     "np_growth_qoq": -1777.78,
     "eps_growth_qoq": null,
     "order_size_pct": null,
-    "pct_change": -4.0
+    "pct_change": 0.0
   },
   {
     "code": "544091",
