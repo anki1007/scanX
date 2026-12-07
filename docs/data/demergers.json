@@ -682,7 +682,7 @@
       {
         "date": "19 Sep 2026",
         "stage": "RECORD_DATE",
-        "text": "Fixation Of Record Date For The Purpose Of Scheme Of Arrangement For Demerger Of Amongst K M Sugar Mills Limited ('Demerged Company') And KM Spirits And Allied Industries Limited ('Resulting Company') And Their Respective Shareholders And Creditors Fixation Of Record Date For The Purpose Of Scheme O",
+        "text": "Fixation Of Record Date For The Purpose Of Scheme Of Arrangement For Demerger Of Amongst K M Sugar Mills Limited ('Demerged Company') And KM Spirits And Allied Industries Limited ('Resulting Company') And Their Respective Shareholders And Creditors for Demerger as per attachment. Demerger effective",
         "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=266c6fbc-9a01-4a8e-8e52-b4b4cc406cbd.pdf"
       }
     ]
@@ -934,6 +934,20 @@
     ]
   },
   {
+    "code": "LLOYDSENT",
+    "name": "Lloyds Enterprises Ltd",
+    "stage": "NCLT",
+    "stage_date": "2026-11-23",
+    "headlines": [
+      {
+        "date": "07 Dec 2026",
+        "stage": "NCLT",
+        "text": "Notice For Convening Meeting Of Equity Shareholders Pursuant To Order Dated November 23, 2026 Of The Hon'Ble National Company Law Tribunal, Mumbai Bench In Connection With The Composite Scheme Of Arrangement 15, 2027 shareholder and creditor meetings for Lloyds Enterprises composite scheme demerger",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=14446139-6078-4ae9-a9c5-b808b96a0f96.pdf"
+      }
+    ]
+  },
+  {
     "code": "EFCIL",
     "name": "EFC (I) Ltd",
     "stage": "NCLT",
@@ -1028,20 +1042,6 @@
         "stage": "NCLT",
         "text": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement and creditors\n\nEquity shareholders and unsecured creditors met on July 24, 2026 for Kitex demerger scheme approval Announcement -\n    \n    24 Jul 2026",
         "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=15521558-5029-456b-a05c-e01b81478734.pdf"
-      }
-    ]
-  },
-  {
-    "code": "530665",
-    "name": "Zenith Health Care Ltd",
-    "stage": "NCLT",
-    "stage_date": "2026-07-14",
-    "headlines": [
-      {
-        "date": "14 Jul 2026",
-        "stage": "NCLT",
-        "text": "Corporate Action-Amalgamation/ Merger / Demerger Corporate Action-Amalgamation/ Merger / Demerger After considering the recommendation of the Audit Committe and the Committe of Independent Directors Announcement -\n    \n    14 Jul 2026",
-        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=96fd4410-0e9b-44a0-a3aa-91e9aa3dfb33.pdf"
       }
     ]
   },
