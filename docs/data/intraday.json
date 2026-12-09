@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T19:46:29+05:30",
+ "generated_at": "2026-12-09T07:18:24+05:30",
  "source": "quotes",
  "rows": [
   {
@@ -453,21 +453,6 @@
    "pead_category": null
   },
   {
-   "symbol": "543207",
-   "exchange": "BSE",
-   "last": 2.1,
-   "pct_change": -4.55,
-   "open": 2.2,
-   "high": 2.3,
-   "low": 2.05,
-   "prev_close": 2.2,
-   "vwap_pos": null,
-   "range_pos": 20.0,
-   "volume": 35000,
-   "pead_score": 70.0,
-   "pead_category": "HIGH"
-  },
-  {
    "symbol": "509449",
    "exchange": "BSE",
    "last": 27.44,
@@ -526,21 +511,6 @@
    "volume": null,
    "pead_score": null,
    "pead_category": null
-  },
-  {
-   "symbol": "511688",
-   "exchange": "BSE",
-   "last": 8.11,
-   "pct_change": -4.92,
-   "open": 8.95,
-   "high": 8.95,
-   "low": 8.11,
-   "prev_close": 8.53,
-   "vwap_pos": null,
-   "range_pos": 0.0,
-   "volume": 5200000,
-   "pead_score": 57.4,
-   "pead_category": "HIGH"
   },
   {
    "symbol": "INDOBORAX",
@@ -1499,6 +1469,36 @@
    "vwap_pos": null,
    "range_pos": null,
    "volume": null,
+   "pead_score": null,
+   "pead_category": null
+  },
+  {
+   "symbol": "539455",
+   "exchange": "BSE",
+   "last": 94.94,
+   "pct_change": 8.76,
+   "open": null,
+   "high": null,
+   "low": null,
+   "prev_close": null,
+   "vwap_pos": null,
+   "range_pos": null,
+   "volume": null,
+   "pead_score": null,
+   "pead_category": null
+  },
+  {
+   "symbol": "HSCL",
+   "exchange": "BSE",
+   "last": 613.3,
+   "pct_change": 8.74,
+   "open": 567.0,
+   "high": 639.6,
+   "low": 564.0,
+   "prev_close": 564.0,
+   "vwap_pos": null,
+   "range_pos": 65.0,
+   "volume": 1794000,
    "pead_score": null,
    "pead_category": null
   }
