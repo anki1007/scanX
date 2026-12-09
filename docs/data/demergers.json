@@ -1,5 +1,25 @@
 [
   {
+    "code": "HFCL",
+    "name": "HFCL Ltd",
+    "stage": "LISTED",
+    "stage_date": "2026-12-09",
+    "headlines": [
+      {
+        "date": "09 Dec 2026",
+        "stage": "LISTED",
+        "text": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 2026, at 4:00 p.m. (IST) to give update about the proposed demerger of the EPC and System Integration Business of HFCL Limited into HFCL Connectivity Announcement -\n    \n    09 Dec 2026",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d5cc18d8-07c4-4221-9037-dba624874d1d.pdf"
+      },
+      {
+        "date": "09 Dec 2026",
+        "stage": "BOARD_APPROVED",
+        "text": "Announcement under Regulation 30 (LODR)-Investor Presentation and other applicable provisions of the Companies Act, 2013\n\nHFCL board approves EPC demerger into HFCL Connectivity Systems; 1:10 share entitlement Announcement -\n    \n    09 Dec 2026",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ebfdf1ee-4cd4-455b-9fff-da283d10cf1e.pdf"
+      }
+    ]
+  },
+  {
     "code": "SHRIDINESH",
     "name": "Shri Dinesh Mills Ltd",
     "stage": "LISTED",
@@ -212,12 +232,6 @@
         "stage": "LISTED",
         "text": "Outcome Of Board Meeting Outcome Of Board Meeting\n\nOutcome\n\nBoard approved demerger of infrastructure advisory business, AGM on 30 Sep 2026, scheme to seek listing Announcement -\n    \n    24 Aug 2026",
         "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=500a0342-bb8d-44ab-a2f6-6e1599b06573.pdf"
-      },
-      {
-        "date": "24 Aug 2026",
-        "stage": "BOARD_APPROVED",
-        "text": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement Announcement under Regulation 30 (LODR)- Scheme of Arrangement Outcome of Board Meeting\n\nBoard approved demerger of infrastructure advisory business Announcement -\n    \n    24 Aug 2026",
-        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=558399e9-66ab-4dce-b6db-896c84510c37.pdf"
       }
     ]
   },
@@ -610,20 +624,6 @@
         "stage": "LISTED",
         "text": "Announcement Under Regulation 30 Of The SEBI (LODR) Regulations, 2015 - Reduction Of Share Capital Reduction Of Share Capital\n\nWe enclose herewith the Composite Scheme of Arrangement.\n\nMarch 20, 2026: Board approved demerger into SHRL; 0.81 SHRL Announcement -\n    \n    20 Mar 2026",
         "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8407c08f-8422-4336-b95e-6df06218367e.pdf"
-      }
-    ]
-  },
-  {
-    "code": "DOLLAR",
-    "name": "Dollar Industries Ltd",
-    "stage": "LISTED",
-    "stage_date": "2026-03-10",
-    "headlines": [
-      {
-        "date": "10 Mar 2026",
-        "stage": "LISTED",
-        "text": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement merger/ demerger scheme; allows NCLT filing, lists disclosure requirements Announcement -\n    \n    10 Mar 2026",
-        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=65b1f863-6bab-4e62-a335-3f0ca607fd55.pdf"
       }
     ]
   },
