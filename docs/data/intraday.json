@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T20:15:23+05:30",
+ "generated_at": "2026-12-10T23:32:02+05:30",
  "source": "quotes",
  "rows": [
   {
@@ -22,21 +22,6 @@
    "exchange": "BSE",
    "last": 19.0,
    "pct_change": 183.58,
-   "open": null,
-   "high": null,
-   "low": null,
-   "prev_close": null,
-   "vwap_pos": null,
-   "range_pos": null,
-   "volume": null,
-   "pead_score": null,
-   "pead_category": null
-  },
-  {
-   "symbol": "ENCUBE",
-   "exchange": "BSE",
-   "last": 996.15,
-   "pct_change": 51.62,
    "open": null,
    "high": null,
    "low": null,
@@ -543,6 +528,21 @@
    "pead_category": null
   },
   {
+   "symbol": "543464",
+   "exchange": "BSE",
+   "last": 33.05,
+   "pct_change": 1.32,
+   "open": 33.0,
+   "high": 33.35,
+   "low": 32.68,
+   "prev_close": 32.62,
+   "vwap_pos": null,
+   "range_pos": 55.0,
+   "volume": null,
+   "pead_score": 97.5,
+   "pead_category": "HIGH"
+  },
+  {
    "symbol": "BUILDPRO",
    "exchange": "BSE",
    "last": 162.8,
@@ -618,6 +618,21 @@
    "pead_category": "HIGH"
   },
   {
+   "symbol": "TRIDENT",
+   "exchange": "BSE",
+   "last": 27.93,
+   "pct_change": 10.7,
+   "open": 25.35,
+   "high": 28.56,
+   "low": 25.24,
+   "prev_close": 25.23,
+   "vwap_pos": null,
+   "range_pos": 81.0,
+   "volume": 10604000,
+   "pead_score": null,
+   "pead_category": null
+  },
+  {
    "symbol": "544169",
    "exchange": "BSE",
    "last": 41.15,
@@ -631,21 +646,6 @@
    "volume": null,
    "pead_score": null,
    "pead_category": null
-  },
-  {
-   "symbol": "HEADSUP",
-   "exchange": "BSE",
-   "last": 4.88,
-   "pct_change": 3.83,
-   "open": 5.19,
-   "high": 5.19,
-   "low": 4.6,
-   "prev_close": 4.7,
-   "vwap_pos": null,
-   "range_pos": 47.0,
-   "volume": 187500000,
-   "pead_score": 67.5,
-   "pead_category": "HIGH"
   },
   {
    "symbol": "538952",
@@ -693,31 +693,16 @@
    "pead_category": null
   },
   {
-   "symbol": "TRIDENT",
-   "exchange": "BSE",
-   "last": 27.9,
-   "pct_change": 10.45,
-   "open": null,
-   "high": null,
-   "low": null,
-   "prev_close": null,
-   "vwap_pos": null,
-   "range_pos": null,
-   "volume": null,
-   "pead_score": null,
-   "pead_category": null
-  },
-  {
    "symbol": "544686",
    "exchange": "BSE",
    "last": 216.95,
    "pct_change": -2.19,
-   "open": null,
-   "high": null,
-   "low": null,
-   "prev_close": null,
+   "open": 211.0,
+   "high": 216.95,
+   "low": 211.0,
+   "prev_close": 221.8,
    "vwap_pos": null,
-   "range_pos": null,
+   "range_pos": 100.0,
    "volume": null,
    "pead_score": 81.6,
    "pead_category": "HIGH"
@@ -783,6 +768,21 @@
    "pead_category": null
   },
   {
+   "symbol": "531885",
+   "exchange": "BSE",
+   "last": 8.13,
+   "pct_change": 4.9,
+   "open": 8.13,
+   "high": 8.13,
+   "low": 8.13,
+   "prev_close": 7.75,
+   "vwap_pos": null,
+   "range_pos": null,
+   "volume": 10000000,
+   "pead_score": 53.1,
+   "pead_category": "HIGH"
+  },
+  {
    "symbol": "544494",
    "exchange": "BSE",
    "last": 15.0,
@@ -796,21 +796,6 @@
    "volume": null,
    "pead_score": null,
    "pead_category": null
-  },
-  {
-   "symbol": "543464",
-   "exchange": "BSE",
-   "last": 32.75,
-   "pct_change": 0.4,
-   "open": null,
-   "high": null,
-   "low": null,
-   "prev_close": null,
-   "vwap_pos": null,
-   "range_pos": null,
-   "volume": null,
-   "pead_score": 97.5,
-   "pead_category": "HIGH"
   },
   {
    "symbol": "DGCONTENT",
@@ -1368,6 +1353,21 @@
    "pead_category": null
   },
   {
+   "symbol": "CRYSTALCP",
+   "exchange": "BSE",
+   "last": 243.15,
+   "pct_change": -3.82,
+   "open": 249.25,
+   "high": 249.6,
+   "low": 241.0,
+   "prev_close": 252.8,
+   "vwap_pos": null,
+   "range_pos": 25.0,
+   "volume": 53000,
+   "pead_score": 51.8,
+   "pead_category": "HIGH"
+  },
+  {
    "symbol": "524038",
    "exchange": "BSE",
    "last": 3.69,
@@ -1428,6 +1428,21 @@
    "pead_category": null
   },
   {
+   "symbol": "511463",
+   "exchange": "BSE",
+   "last": 7.86,
+   "pct_change": 4.8,
+   "open": 7.5,
+   "high": 7.99,
+   "low": 7.5,
+   "prev_close": 7.5,
+   "vwap_pos": null,
+   "range_pos": 73.0,
+   "volume": 33000,
+   "pead_score": 39.0,
+   "pead_category": "MEDIUM"
+  },
+  {
    "symbol": "539492",
    "exchange": "BSE",
    "last": 8.62,
@@ -1458,21 +1473,6 @@
    "pead_category": null
   },
   {
-   "symbol": "SAMMAANCAP",
-   "exchange": "BSE",
-   "last": 129.4,
-   "pct_change": 8.65,
-   "open": 118.8,
-   "high": 134.75,
-   "low": 118.8,
-   "prev_close": 119.1,
-   "vwap_pos": null,
-   "range_pos": 66.0,
-   "volume": 2887000,
-   "pead_score": null,
-   "pead_category": null
-  },
-  {
    "symbol": "531529",
    "exchange": "BSE",
    "last": 1.48,
@@ -1488,19 +1488,19 @@
    "pead_category": null
   },
   {
-   "symbol": "KEYFINSERV",
+   "symbol": "JKSHAH",
    "exchange": "BSE",
-   "last": 230.15,
-   "pct_change": -8.49,
-   "open": null,
-   "high": null,
-   "low": null,
-   "prev_close": null,
+   "last": 175.7,
+   "pct_change": 3.63,
+   "open": 168.8,
+   "high": 188.0,
+   "low": 163.95,
+   "prev_close": 169.55,
    "vwap_pos": null,
-   "range_pos": null,
-   "volume": null,
-   "pead_score": null,
-   "pead_category": null
+   "range_pos": 49.0,
+   "volume": 14000,
+   "pead_score": 50.0,
+   "pead_category": "LOW"
   }
  ]
 }
