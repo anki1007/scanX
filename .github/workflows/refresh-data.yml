@@ -44,11 +44,7 @@ jobs:
       SCANX_NO_DHAN: "1"                      # no broker token in the cloud
       SCREENER_EMAIL: ${{ secrets.SCREENER_EMAIL }}
       SCREENER_PASSWORD: ${{ secrets.SCREENER_PASSWORD }}
-      # SERVER-SIDE ONLY. Used by refresh_docinsights.py to bake concall/PPT/
-      # annual-report analysis into static JSON here in CI. It is never written
-      # into docs/, never sent to a browser, and no runtime endpoint uses it —
-      # the site only ever serves the pre-baked result.
-      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      # (GEMINI_API_KEY lives only on the `ai` job below, the one step that uses it.)
       # Read-only fundamentals token. Two steps here need it: the fundamentals
       # bake (current ratio + D/E proxy + peer ratios, which Screener's compact
       # statements cannot produce) and the wide-quotes pass. Without it both
@@ -205,52 +201,69 @@ jobs:
         run: |
           bash scripts/ci_commit.sh "data: cloud refresh"
 
-      # ---------------------------------------------------------------- phase 2
-      # LLM-priced boards, deliberately LAST and committed separately. These
-      # consume a fixed 80 minutes of time budget between them, which is most of
-      # the job's remaining headroom — so if a slow Screener day pushes the run
-      # into the 200-minute job timeout, it dies HERE, after phase 1 is already
-      # committed and live. Before this split a timeout threw away every board.
-      - name: Refresh AI boards
-        id: ai
-        run: |
-          set +e
-          . "$RUNNER_TEMP/runner.sh"
-          # concall / PPT / annual-report analysis, grounded in verbatim quotes
-          run python scripts/refresh_docinsights.py --top 100 --skip-existing --max-minutes 25
-          # bull vs bear debate — the only per-company priced board, so it stays
-          # capped and skips anything already debated today
-          run python scripts/refresh_debate.py --top 100 --rounds 3 --max-minutes 25
-          # EXTEND debate coverage past the board into every baked company, a
-          # time-boxed slice per day. --skip-any never pays twice for a company
-          # already argued, so this walks the universe once and then costs
-          # nothing but the new listings.
-          run python scripts/refresh_debate.py --skip-any --top 6000 --rounds 2 --max-minutes 30
-          echo "failed=${FAILED}" >> "$GITHUB_OUTPUT"
-          exit 0
-
-      # Again after the AI boards: debate evidence carries a source URL per node.
-      - name: Redact data-source names (AI boards)
-        if: always()
-        run: python scripts/redact_sources.py || true
-
-      - name: Commit & push AI data
-        if: always()
-        run: |
-          bash scripts/ci_commit.sh "data: AI boards"
-
       - name: Publish the run summary
         if: always()
         run: |
           {
-            echo "## scanX refresh summary"
-            F="${{ steps.refresh.outputs.failed }}${{ steps.ai.outputs.failed }}"
-            if [ -n "$F" ]; then echo "Failed:$F"; else echo "All refresh steps succeeded"; fi
+            echo "## scanX refresh summary (boards)"
+            F="${{ steps.refresh.outputs.failed }}"
+            if [ -n "$F" ]; then echo "Failed:$F"; else echo "All board steps succeeded"; fi
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Surface board failures
-        if: steps.refresh.outputs.failed != '' || steps.ai.outputs.failed != ''
+        if: steps.refresh.outputs.failed != ''
         run: |
-          echo "These refresh steps failed:${{ steps.refresh.outputs.failed }}${{ steps.ai.outputs.failed }}"
+          echo "These refresh steps failed:${{ steps.refresh.outputs.failed }}"
           echo "Good data from the surviving steps was still committed above."
           exit 1
+
+  # ------------------------------------------------------------------ phase 2
+  # Concall / PPT / annual-report analysis, in its OWN job with its own clock.
+  # It used to run at the tail of the boards job, which by December needed
+  # ~190 of its 200 minutes: half the runs were cancelled at the limit and the
+  # rest went red. A separate job starts fresh (checking out what the boards
+  # job just pushed) and runs even when a board step failed.
+  #
+  # The bull/bear debates that also ran here are gone: debate-cloud.yml runs
+  # every 6 hours over ten providers and re-debates every company whose data
+  # changed, a superset of what these two steps did -- and they spent the
+  # same provider quotas twice.
+  ai:
+    needs: refresh
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      PYTHONIOENCODING: utf-8
+      SCANX_NO_DHAN: "1"
+      SCREENER_EMAIL: ${{ secrets.SCREENER_EMAIL }}
+      SCREENER_PASSWORD: ${{ secrets.SCREENER_PASSWORD }}
+      # SERVER-SIDE ONLY, and reserved for this one step (see debate-cloud.yml).
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --quiet --disable-pip-version-check             "pandas>=2.0" "numpy>=1.24" "requests>=2.31"             "beautifulsoup4>=4.12" "lxml>=5.0" "curl_cffi>=0.7"             "pdfplumber>=0.10" "pyotp>=2.9" "google-genai>=0.3"
+
+      - name: Screener login
+        continue-on-error: true
+        run: python scripts/screener_login.py
+
+      - name: Refresh concall / PPT analysis
+        run: |
+          # 40 minutes fits Gemini's free daily quota with room to spare;
+          # --skip-existing resumes tomorrow where today stopped
+          python scripts/refresh_docinsights.py --top 100 --skip-existing --max-minutes 40
+          rc=$?
+          python scripts/redact_sources.py || true
+          bash scripts/ci_commit.sh "data: AI boards"
+          exit $rc

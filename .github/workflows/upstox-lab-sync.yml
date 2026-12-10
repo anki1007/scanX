@@ -24,6 +24,7 @@ on:
 
 permissions:
   contents: read
+  actions: read      # to see whether another job holds the token
 
 concurrency:
   group: upstox-lab-sync
@@ -66,8 +67,27 @@ jobs:
       # database is carried between runs in the Actions cache, the sync is
       # incremental (fresh symbols are skipped), and it stops itself at 95
       # minutes so the save below always runs.
-      - name: Restore the database from the last run
+      # One Upstox token serves three jobs. GitHub starts the nightly refresh
+      # hours late, so its ratio backfill (and the market-hours quotes) can
+      # overlap this sync, and all three then throttle each other (~400 429
+      # retries in one run). The sync is resumable, so it simply yields a night.
+      - name: Yield the token if another job is using it
+        id: clear
         if: steps.gate.outputs.ready == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          busy=$(gh run list -R "$GITHUB_REPOSITORY" --status in_progress --json workflowName \
+                 -q '[.[]|select(.workflowName=="scanX data refresh" or .workflowName=="scanX market hours")]|length' || echo 0)
+          if [ "${busy:-0}" -gt 0 ] && [ "${{ github.event_name }}" = "schedule" ]; then
+            echo "Another job is using the Upstox token - skipping tonight; the next run resumes." | tee -a "$GITHUB_STEP_SUMMARY"
+            echo "go=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Restore the database from the last run
+        if: steps.gate.outputs.ready == 'true' && steps.clear.outputs.go == 'true'
         uses: actions/cache/restore@v4
         with:
           path: upstox_lab.duckdb
@@ -75,7 +95,7 @@ jobs:
           restore-keys: upstox-lab-db-
 
       - name: Run sync
-        if: steps.gate.outputs.ready == 'true'
+        if: steps.gate.outputs.ready == 'true' && steps.clear.outputs.go == 'true'
         run: |
           set +e
           if [ -n "${{ inputs.symbols }}" ]; then
@@ -92,14 +112,14 @@ jobs:
           [ $rc -eq 0 ] || [ $rc -eq 124 ] || exit $rc
 
       - name: Save the database for the next run
-        if: always() && steps.gate.outputs.ready == 'true' && hashFiles('upstox_lab.duckdb') != ''
+        if: always() && steps.clear.outputs.go == 'true' && hashFiles('upstox_lab.duckdb') != ''
         uses: actions/cache/save@v4
         with:
           path: upstox_lab.duckdb
           key: upstox-lab-db-${{ github.run_id }}
 
       - name: Upload database artifact
-        if: always() && steps.gate.outputs.ready == 'true'
+        if: always() && steps.clear.outputs.go == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: upstox-lab-duckdb
