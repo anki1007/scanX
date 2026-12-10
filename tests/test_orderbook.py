@@ -134,3 +134,26 @@ def test_a_presentation_is_recognised_by_its_file_name():
     import refresh_orderbook as ro
     assert ro.doc_kind({"desc": "Updates",
                         "attchmntFile": "https://x/PAM_05052026_AnalystPresentationMarch2026.pdf"}) == "presentation"
+
+
+def test_bse_only_rows_carry_their_kind():
+    import refresh_orderbook as ro
+    assert ro.doc_kind({"_kind": "transcript", "attchmntFile": "x.aspx?Pname=a.pdf"}) == "transcript"
+
+
+def test_bse_only_and_classified_companies_are_in_scope(monkeypatch, tmp_path):
+    """Numeric BSE codes were dropped, and a company missing from the sector
+    list never got in even when its own classification put it there."""
+    import json
+    import refresh_orderbook as ro
+    data, bundles = tmp_path / "data", tmp_path / "data" / "fundamental"
+    bundles.mkdir(parents=True)
+    (data / "sector_stocks.json").write_text(json.dumps(
+        {"sectors": {"Capital Goods": [{"code": "539984", "mcap": 2720}]}}), encoding="utf-8")
+    (bundles / "MODINSULAT.json").write_text(json.dumps({"fundamental": {
+        "classification": {"group": "Electrical Equipment"},
+        "overview": {"Market Cap": "₹ 3,236 Cr."}}}), encoding="utf-8")
+    monkeypatch.setattr(ro, "DATA", data)
+    monkeypatch.setattr(ro, "BUNDLES", bundles)
+    monkeypatch.setattr(ro, "OUT", data / "orderbook.json")
+    assert ro.scope(500) == ["539984", "MODINSULAT"]

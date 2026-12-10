@@ -111,3 +111,15 @@ def test_fetch_sectors_surfaces_a_layout_change_once(monkeypatch):
     monkeypatch.setattr(sc.ScreenerClient, "fetch_market", boom)
     with pytest.raises(sc.ScreenLayoutError):
         sectors.fetch_sectors(delay=0)
+
+
+def test_units_moved_in_front_of_the_names(monkeypatch):
+    """Dec 2026: "CMP Rs." became "Rs. CMP", "ROCE %" became "ROCE"."""
+    hdr = ["S.No.", "Company", "Rs. CMP", "P/E", "Rs.Cr. Mar Cap", "Div Yld", "Rs.Cr. NP Qtr",
+           "Qtr Profit Var", "Rs.Cr. Sales Qtr", "Qtr Sales Var", "ROCE", "EV / EBITDA"]
+    rows = [("TRIL", "TRIL", "304.00", "30.0", "10009.0", "0.1", "81.38", "117.65", "739.44", "60.65",
+             "38.0", "21.5")]
+    got = _client(monkeypatch, [_page(hdr, rows)]).fetch_screen("x", max_pages=2)
+    r = got[0]
+    assert r["cmp"] == 304.0 and r["mcap"] == 10009.0 and r["roce"] == 38.0
+    assert r["profit_var"] == 117.65 and r["ev_ebitda"] == 21.5

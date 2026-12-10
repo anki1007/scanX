@@ -42,6 +42,11 @@ BUNDLES = DATA / "fundamental"
 NSE_PAGE = "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
 NSE_API = "https://www.nseindia.com/api/corporate-announcements"
 SCOPE_SECTORS = ("Capital Goods", "Construction")
+#: The bundle classification groups that belong in scope too. The sector list
+#: is the pages' own grouping from one run and misses companies (Modern
+#: Insulators among 44 such), so the bundles' classification is read as well.
+SCOPE_GROUPS = ("Electrical Equipment", "Industrial Products", "Construction",
+                "Capital Goods", "Aerospace & Defense", "Industrial Manufacturing")
 
 
 def _atomic(path: Path, text: str) -> None:
@@ -59,6 +64,8 @@ def _load(path: Path, default):
 
 def doc_kind(row: dict) -> str | None:
     """'presentation' / 'press' / 'transcript' for a filing worth reading, else None."""
+    if row.get("_kind"):                 # bse_filings() already knows
+        return row["_kind"]
     desc = str(row.get("desc") or "")
     url = str(row.get("attchmntFile") or "").lower()
     if not url.endswith(".pdf"):
@@ -76,12 +83,16 @@ def doc_kind(row: dict) -> str | None:
 
 
 def scope(mcap_floor: float) -> list:
-    """NSE symbols to cover, most relevant first."""
+    """Codes to cover, most relevant first: NSE symbols and BSE-only numbers.
+
+    BSE-only companies were skipped while the board read NSE filings only;
+    they are now read through bse_filings().
+    """
     codes: list = []
 
     def add(c):
         c = str(c or "").strip().upper()
-        if c and not c.isdigit() and c not in codes:
+        if c and c not in codes:
             codes.append(c)
 
     for r in _load(DATA / "orders.json", []):
@@ -93,7 +104,39 @@ def scope(mcap_floor: float) -> list:
            if (r.get("mcap") or 0) >= mcap_floor]
     for r in sorted(big, key=lambda r: -(r.get("mcap") or 0)):
         add(r.get("code"))
+    extra = []
+    for bp in sorted(BUNDLES.glob("*.json")):
+        if bp.stem == "index" or bp.stem.upper() in codes:
+            continue
+        f = (_load(bp, {}).get("fundamental") or {})
+        if (f.get("classification") or {}).get("group") not in SCOPE_GROUPS:
+            continue
+        mcap = bundle_facts(bp.stem).get("mcap_cr") or 0
+        if mcap >= mcap_floor:
+            extra.append((mcap, bp.stem))
+    for _, c in sorted(extra, reverse=True):
+        add(c)
     return codes
+
+
+def bse_filings(code: str, sid=None) -> list:
+    """NSE-shaped rows for a company's presentations and call transcripts,
+    from the company's document list (BSE's own announcements API refuses
+    scripts). Used when NSE has nothing for the code: every BSE-only company."""
+    from earnings_intel.data.documents import fetch_documents
+    kinds = {"concall_ppt": "presentation", "concall_transcript": "transcript"}
+    rows = []
+    for d in fetch_documents(code, sid):
+        kind, date_s = kinds.get(d.get("kind")), str(d.get("date") or "")
+        if not kind or len(date_s) < 7:
+            continue
+        try:   # a document list dates some filings by month only
+            dt = datetime.strptime(date_s[:10] if len(date_s) >= 10 else date_s[:7] + "-28", "%Y-%m-%d")
+        except ValueError:
+            continue
+        rows.append({"_kind": kind, "attchmntFile": str(d.get("url") or ""),
+                     "an_dt": dt.strftime("%d-%b-%Y"), "sort_date": dt.isoformat()})
+    return rows
 
 
 def bundle_facts(code: str) -> dict:
@@ -161,6 +204,11 @@ def main(argv=None) -> int:
     import pdfplumber
 
     t0 = time.time()
+    sid = None
+    try:   # the document list reads better logged in; absent is fine
+        sid = os.environ.get("SCREENER_SESSIONID") or _load(ROOT / "screener_session.json", {}).get("sessionid")
+    except Exception:  # noqa: BLE001
+        pass
     codes = [c.upper() for c in args.codes] if args.codes else scope(args.mcap_floor)
     seen_docs: dict = _load(DOCS, {})
     s = cr.Session(impersonate="chrome")
@@ -181,8 +229,13 @@ def main(argv=None) -> int:
                               "to_date": to_d.strftime("%d-%m-%Y")})
             rows = r.json() if r.status_code == 200 else []
         except Exception as e:  # noqa: BLE001
-            print(f"  {code}: filings unavailable ({type(e).__name__})")
-            continue
+            rows = []
+        if not rows:
+            try:
+                rows = bse_filings(code, sid)
+            except Exception as e:  # noqa: BLE001
+                print(f"  {code}: filings unavailable ({type(e).__name__})")
+                continue
         new = 0
         for row in sorted(rows if isinstance(rows, list) else [],
                           key=lambda x: str(x.get("sort_date") or ""), reverse=True):
@@ -195,7 +248,7 @@ def main(argv=None) -> int:
             new += 1
             try:
                 filed = datetime.strptime(str(row.get("an_dt"))[:11], "%d-%b-%Y").date()
-                pdf_bytes = s.get(url, timeout=60).content
+                pdf_bytes = s.get(url, timeout=60, headers={"Referer": "https://www.bseindia.com/"}).content
                 with pdfplumber.open(io.BytesIO(pdf_bytes)) as pdf:
                     text = "\n".join((p.extract_text() or "") for p in pdf.pages[:60])
                 fig = document_figure(text, filed)

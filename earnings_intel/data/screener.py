@@ -174,8 +174,21 @@ _NAME_HEADERS = ("name", "company", "company name")
 _PRICE_EXACT = ("price", "current price", "ltp")
 
 
+_UNITS = re.compile(r"(?:\brs\.?\s*cr\.?|\brs\.?|\bcr\.?|₹|%)", re.I)
+
+
+def _norm_header(label: str) -> str:
+    """A header with its unit labels removed, wherever they sit.
+
+    The vendor has moved units twice: "Name" -> "Company" (Sep 2026), then
+    "CMP Rs." -> "Rs. CMP" and "ROCE %" -> "ROCE" (Dec 2026). Matching on the
+    bare column name survives both.
+    """
+    return " ".join(_UNITS.sub(" ", label or "").lower().split())
+
+
 def _is_price_header(label: str) -> bool:
-    h = label.lower().strip()
+    h = _norm_header(label)
     return h.startswith("cmp") or h in _PRICE_EXACT
 
 
@@ -188,14 +201,14 @@ def _screen_colmap(headers):
     """Map Screener screen header labels -> our field keys (robust to reordering)."""
     m = {}
     for i, h in enumerate(headers):
-        hl = h.lower().strip()
+        hl = _norm_header(h)
         if _is_price_header(h) and "cmp" not in m: m["cmp"] = i
         elif hl.startswith("p/e"): m["pe"] = i
         elif "mar cap" in hl or "market cap" in hl: m.setdefault("mcap", i)
         elif "qtr profit var" in hl: m["profit_var"] = i
         elif "qtr sales var" in hl: m["sales_var"] = i
         elif "roce3yr" in hl: m["roce"] = i                       # 3Y ROCE (funnel + sector)
-        elif hl.endswith("roce %") and "roce" not in m: m["roce"] = i
+        elif hl == "roce" and "roce" not in m: m["roce"] = i
         elif "chg in fii" in hl: m["fii_chg"] = i
         elif "52w low" in hl: m["low_52w"] = i
         elif "all time high" in hl: m["ath"] = i
