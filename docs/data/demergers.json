@@ -866,20 +866,6 @@
     ]
   },
   {
-    "code": "DCMSRIND",
-    "name": "DCM Shriram Industries Ltd",
-    "stage": "RECORD_DATE",
-    "stage_date": "2025-12-10",
-    "headlines": [
-      {
-        "date": "10 Dec 2025",
-        "stage": "RECORD_DATE",
-        "text": "Shareholder Communication-Composite Scheme Of Arrangement Shareholder Communication-Composite Scheme Of Arrangement\n\nShareholder Communication- Composite Scheme of Arrangement\n\nNCLT-sanctioned demerger Announcement -\n    \n    10 Dec 2025",
-        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=41ee2be9-6441-425f-ae39-529269c98e7a.pdf"
-      }
-    ]
-  },
-  {
     "code": "BASF",
     "name": "BASF India Ltd",
     "stage": "NCLT",
@@ -1060,6 +1046,20 @@
     ]
   },
   {
+    "code": "MIRZAINT",
+    "name": "Mirza International Ltd",
+    "stage": "BOARD_APPROVED",
+    "stage_date": "2026-12-11",
+    "headlines": [
+      {
+        "date": "11 Dec 2026",
+        "stage": "BOARD_APPROVED",
+        "text": "Announcement under Regulation 30 (LODR)-Restructuring Announcement under Regulation 30 (LODR)-Restructuring\n\nAnnouncement under Regulation 30 (LODR) - Restructuring\n\nBoard approves demerger of two Announcement -\n    \n    11 Dec 2026",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=155a2739-1f84-47d6-8798-f1885fa661fa.pdf"
+      }
+    ]
+  },
+  {
     "code": "JKSHAH",
     "name": "J.K. Shah Commerce Education Ltd",
     "stage": "BOARD_APPROVED",
@@ -1140,6 +1140,20 @@
         "stage": "BOARD_APPROVED",
         "text": "Scheme of Arrangement Scheme of Arrangement QMS Medical Allied Services Limited has informed the Exchange about Scheme of Arrangement Board approved healthcare demerger Announcement -\n    \n    25 Sep 2026",
         "url": "https://nsearchives.nseindia.com/corporate/QMS_25092026184559_Outcome250926.pdf"
+      }
+    ]
+  },
+  {
+    "code": "TIERAMET",
+    "name": "Tieramet Ltd",
+    "stage": "ANNOUNCED",
+    "stage_date": "2026-12-11",
+    "headlines": [
+      {
+        "date": "11 Dec 2026",
+        "stage": "ANNOUNCED",
+        "text": "Unaudited Financial Results For The Quarter And Half Year Ended September 30, 2026 September 30, 2026.\n\nTieramet reports H1 FY27 revenue \u20b91,738 Cr, profit \u20b950.6 Cr; demerger effective Oct 1, 2026 Announcement -\n    \n    11 Dec 2026",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=31e342e6-686f-4143-b21b-616d0dd3b31f.pdf"
       }
     ]
   },
