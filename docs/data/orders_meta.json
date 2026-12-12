@@ -1,7 +1,7 @@
 {
-  "generated_at_ist": "2026-12-12 01:08:30 IST",
-  "orders": 652,
-  "companies": 357,
-  "source": "NSE filings 470 + full-text search 182",
-  "prices": "NseBseProvider LTP 24/652"
+  "generated_at_ist": "2026-12-12 11:32:11 IST",
+  "orders": 274,
+  "companies": 274,
+  "source": "full-text search 274",
+  "prices": "NseBseProvider LTP 25/274"
 }

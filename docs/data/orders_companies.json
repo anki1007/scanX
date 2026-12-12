@@ -1,16 +1,52 @@
 [
   {
-    "code": "POWERMECH",
-    "name": "Power Mech Projects Limited",
-    "order_count": 4,
-    "total_value_cr": 39014.35,
-    "revenue_fy": 5317.0,
-    "market_cap": 7776.0,
-    "orders_pct_revenue": 733.77
+    "code": "511549",
+    "name": "Morarka Finance Ltd",
+    "order_count": 1,
+    "total_value_cr": 1000.0,
+    "revenue_fy": 1.24,
+    "market_cap": 27.7,
+    "orders_pct_revenue": 80645.16
+  },
+  {
+    "code": "526570",
+    "name": "Midwest Energy Ltd",
+    "order_count": 1,
+    "total_value_cr": 7280.0,
+    "revenue_fy": 32.47,
+    "market_cap": 4012.0,
+    "orders_pct_revenue": 22420.7
+  },
+  {
+    "code": "542377",
+    "name": "Aar Shyam (India) Investment Company Ltd",
+    "order_count": 1,
+    "total_value_cr": 7.69,
+    "revenue_fy": 0.08,
+    "market_cap": 38.7,
+    "orders_pct_revenue": 9612.5
+  },
+  {
+    "code": "VALECHAENG",
+    "name": "Valecha Engineering Ltd",
+    "order_count": 1,
+    "total_value_cr": 613.37,
+    "revenue_fy": 16.3,
+    "market_cap": 43.3,
+    "orders_pct_revenue": 3763.01
+  },
+  {
+    "code": "TAMBOLIIN",
+    "name": "Tamboli Industries Ltd",
+    "order_count": 1,
+    "total_value_cr": 20.0,
+    "revenue_fy": 2.46,
+    "market_cap": 321.0,
+    "orders_pct_revenue": 813.01
   },
   {
     "code": "MVELECTRO",
-    "name": "MV Electrosystems Limited",
+    "name": "MV Electrosystems Ltd",
     "order_count": 1,
     "total_value_cr": 325.26,
     "revenue_fy": 49.0,
@@ -19,142 +55,133 @@
   },
   {
     "code": "COALINDIA",
-    "name": "Coal India Limited",
-    "order_count": 2,
+    "name": "Coal India Ltd",
+    "order_count": 1,
     "total_value_cr": 8000.0,
     "revenue_fy": 1557.0,
     "market_cap": 240069.0,
     "orders_pct_revenue": 513.81
   },
   {
-    "code": "GRSE",
-    "name": "Garden Reach Shipbuilders & Engineers Limited",
+    "code": "539697",
+    "name": "Hiliks Technologies Ltd",
     "order_count": 1,
-    "total_value_cr": 32000.0,
-    "revenue_fy": 7656.0,
-    "market_cap": 25465.0,
-    "orders_pct_revenue": 417.97
+    "total_value_cr": 200.0,
+    "revenue_fy": 48.11,
+    "market_cap": 126.0,
+    "orders_pct_revenue": 415.71
   },
   {
-    "code": "ARSSINFRA",
-    "name": "ARSS Infrastructure Projects Limited",
-    "order_count": 4,
-    "total_value_cr": 402.46,
-    "revenue_fy": 153.0,
-    "market_cap": 123.0,
-    "orders_pct_revenue": 263.05
+    "code": "ORIRAIL",
+    "name": "Oriental Rail Infrastructure Ltd",
+    "order_count": 1,
+    "total_value_cr": 630.61,
+    "revenue_fy": 159.0,
+    "market_cap": 767.0,
+    "orders_pct_revenue": 396.61
+  },
+  {
+    "code": "539895",
+    "name": "Spice Lounge Food Works Ltd",
+    "order_count": 1,
+    "total_value_cr": 20.0,
+    "revenue_fy": 5.48,
+    "market_cap": 1393.0,
+    "orders_pct_revenue": 364.96
+  },
+  {
+    "code": "524727",
+    "name": "Span Divergent Ltd",
+    "order_count": 1,
+    "total_value_cr": 3.38,
+    "revenue_fy": 1.01,
+    "market_cap": 22.1,
+    "orders_pct_revenue": 334.65
   },
   {
     "code": "RMC",
-    "name": "RMC Switchgears Limited",
-    "order_count": 3,
-    "total_value_cr": 544.29,
+    "name": "RMC Switchgears Ltd",
+    "order_count": 1,
+    "total_value_cr": 521.84,
     "revenue_fy": 220.0,
     "market_cap": 190.0,
-    "orders_pct_revenue": 247.4
+    "orders_pct_revenue": 237.2
   },
   {
     "code": "JSWINFRA",
-    "name": "JSW Infrastructure Limited",
-    "order_count": 3,
-    "total_value_cr": 1560.0,
+    "name": "JSW Infrastructure Ltd",
+    "order_count": 1,
+    "total_value_cr": 1500.0,
     "revenue_fy": 645.0,
     "market_cap": 77321.0,
-    "orders_pct_revenue": 241.86
+    "orders_pct_revenue": 232.56
   },
   {
-    "code": "JYOTISTRUC",
-    "name": "Jyoti Structures Limited",
-    "order_count": 5,
-    "total_value_cr": 2106.54,
-    "revenue_fy": 939.0,
-    "market_cap": 1293.0,
-    "orders_pct_revenue": 224.34
+    "code": "ARKADE",
+    "name": "Arkade Developers Ltd",
+    "order_count": 1,
+    "total_value_cr": 1500.0,
+    "revenue_fy": 687.0,
+    "market_cap": 2333.0,
+    "orders_pct_revenue": 218.34
   },
   {
-    "code": "PATELENG",
-    "name": "Patel Engineering Limited",
-    "order_count": 3,
-    "total_value_cr": 7836.04,
-    "revenue_fy": 5121.0,
-    "market_cap": 2560.0,
-    "orders_pct_revenue": 153.02
-  },
-  {
-    "code": "HILINFRA",
-    "name": "Highway Infrastructure Limited",
-    "order_count": 13,
-    "total_value_cr": 1392.42,
-    "revenue_fy": 916.0,
-    "market_cap": 624.0,
-    "orders_pct_revenue": 152.01
+    "code": "PRESSTONIC",
+    "name": "Presstonic Engineering Ltd",
+    "order_count": 1,
+    "total_value_cr": 115.09,
+    "revenue_fy": 57.09,
+    "market_cap": 57.9,
+    "orders_pct_revenue": 201.59
   },
   {
     "code": "PACEDIGITK",
-    "name": "Pace Digitek Limited",
-    "order_count": 4,
-    "total_value_cr": 2710.71,
+    "name": "Pace Digitek Ltd",
+    "order_count": 1,
+    "total_value_cr": 2691.3,
     "revenue_fy": 1888.0,
     "market_cap": 3548.0,
-    "orders_pct_revenue": 143.58
+    "orders_pct_revenue": 142.55
   },
   {
-    "code": "VASCONEQ",
-    "name": "Vascon Engineers Limited",
-    "order_count": 5,
-    "total_value_cr": 1212.79,
-    "revenue_fy": 905.0,
-    "market_cap": 722.0,
-    "orders_pct_revenue": 134.01
+    "code": "531676",
+    "name": "Emrock Corporation Limited",
+    "order_count": 1,
+    "total_value_cr": 6.38,
+    "revenue_fy": 4.73,
+    "market_cap": 735.0,
+    "orders_pct_revenue": 134.88
   },
   {
-    "code": "ASHOKA",
-    "name": "Ashoka Buildcon Limited",
-    "order_count": 7,
-    "total_value_cr": 7420.11,
-    "revenue_fy": 5838.0,
-    "market_cap": 2998.0,
-    "orders_pct_revenue": 127.1
+    "code": "BODHTREE",
+    "name": "Datakosa Ltd",
+    "order_count": 1,
+    "total_value_cr": 23.38,
+    "revenue_fy": 18.1,
+    "market_cap": 38.0,
+    "orders_pct_revenue": 129.17
   },
   {
-    "code": "DIACABS",
-    "name": "Diamond Power Infrastructure Limited",
-    "order_count": 6,
-    "total_value_cr": 3510.36,
-    "revenue_fy": 2947.0,
-    "market_cap": 24949.0,
-    "orders_pct_revenue": 119.12
+    "code": "RILINFRA",
+    "name": "Rachana Infrastructure Ltd",
+    "order_count": 1,
+    "total_value_cr": 148.73,
+    "revenue_fy": 130.0,
+    "market_cap": 62.9,
+    "orders_pct_revenue": 114.41
   },
   {
-    "code": "ARMEE",
-    "name": "Armee Infotech Ltd",
-    "order_count": 2,
-    "total_value_cr": 1629.03,
-    "revenue_fy": 1456.0,
-    "market_cap": 975.0,
-    "orders_pct_revenue": 111.88
-  },
-  {
-    "code": "WELCORP",
-    "name": "Welspun Corp Limited",
-    "order_count": 5,
-    "total_value_cr": 8904.0,
-    "revenue_fy": 8076.0,
-    "market_cap": 58103.0,
-    "orders_pct_revenue": 110.25
-  },
-  {
-    "code": "AFFORDABLE",
-    "name": "Affordable Robotic & Automation Limited",
-    "order_count": 4,
-    "total_value_cr": 110.66,
-    "revenue_fy": 115.0,
-    "market_cap": 279.0,
-    "orders_pct_revenue": 96.23
+    "code": "544669",
+    "name": "Admach Systems Ltd",
+    "order_count": 1,
+    "total_value_cr": 80.52,
+    "revenue_fy": 83.0,
+    "market_cap": 394.0,
+    "orders_pct_revenue": 97.01
   },
   {
     "code": "OMINFRAL",
-    "name": "OM INFRA LIMITED",
+    "name": "Om Infra Ltd",
     "order_count": 1,
     "total_value_cr": 482.27,
     "revenue_fy": 503.0,
@@ -162,157 +189,85 @@
     "orders_pct_revenue": 95.88
   },
   {
-    "code": "VIVIANA",
-    "name": "Viviana Power Tech Limited",
-    "order_count": 2,
-    "total_value_cr": 590.74,
-    "revenue_fy": 621.0,
-    "market_cap": 684.0,
-    "orders_pct_revenue": 95.13
-  },
-  {
-    "code": "GENESYS",
-    "name": "Genesys International Corporation Limited",
-    "order_count": 1,
-    "total_value_cr": 283.0,
-    "revenue_fy": 299.0,
-    "market_cap": 1080.0,
-    "orders_pct_revenue": 94.65
-  },
-  {
-    "code": "WABAG",
-    "name": "VA Tech Wabag Limited",
-    "order_count": 2,
-    "total_value_cr": 3332.0,
-    "revenue_fy": 3541.0,
-    "market_cap": 11591.0,
-    "orders_pct_revenue": 94.1
-  },
-  {
     "code": "KMEW",
-    "name": "Knowledge Marine & Engineering Works Limited",
-    "order_count": 2,
+    "name": "Knowledge Marine & Engineering Works Ltd",
+    "order_count": 1,
     "total_value_cr": 303.17,
     "revenue_fy": 325.0,
     "market_cap": 8980.0,
     "orders_pct_revenue": 93.28
   },
   {
-    "code": "STEAMHOUSE",
-    "name": "Steamhouse India Limited",
-    "order_count": 2,
-    "total_value_cr": 409.32,
-    "revenue_fy": 492.0,
-    "market_cap": 4280.0,
-    "orders_pct_revenue": 83.2
-  },
-  {
-    "code": "LCCPROJECT",
-    "name": "LCC Projects Limited",
-    "order_count": 5,
-    "total_value_cr": 2854.09,
-    "revenue_fy": 3457.0,
-    "market_cap": 3462.0,
-    "orders_pct_revenue": 82.56
-  },
-  {
-    "code": "MARKOLINES",
-    "name": "Markolines Pavement Technologies Limited",
-    "order_count": 3,
-    "total_value_cr": 255.48,
-    "revenue_fy": 313.0,
-    "market_cap": 360.0,
-    "orders_pct_revenue": 81.62
-  },
-  {
-    "code": "HECPROJECT",
-    "name": "HEC Infra Projects Limited",
-    "order_count": 4,
-    "total_value_cr": 136.29,
-    "revenue_fy": 183.0,
-    "market_cap": 109.0,
-    "orders_pct_revenue": 74.48
-  },
-  {
-    "code": "PREMEXPLN",
-    "name": "Premier Explosives Limited",
+    "code": "543997",
+    "name": "Organic Recycling Systems Ltd",
     "order_count": 1,
-    "total_value_cr": 311.0,
-    "revenue_fy": 418.0,
-    "market_cap": 2994.0,
-    "orders_pct_revenue": 74.4
+    "total_value_cr": 50.0,
+    "revenue_fy": 56.84,
+    "market_cap": 359.0,
+    "orders_pct_revenue": 87.97
   },
   {
-    "code": "MARINE",
-    "name": "Marine Electricals (India) Limited",
-    "order_count": 9,
-    "total_value_cr": 731.55,
-    "revenue_fy": 1030.0,
-    "market_cap": 6461.0,
-    "orders_pct_revenue": 71.02
-  },
-  {
-    "code": "AGASTYAEN",
-    "name": "Agastya Energy and Infrastructure Limited",
-    "order_count": 2,
-    "total_value_cr": 80.09,
-    "revenue_fy": 115.0,
-    "market_cap": 218.0,
-    "orders_pct_revenue": 69.64
-  },
-  {
-    "code": "KNRCON",
-    "name": "KNR Constructions Limited",
+    "code": "ARSSINFRA",
+    "name": "ARSS Infrastructure Projects Ltd",
     "order_count": 1,
-    "total_value_cr": 1396.54,
-    "revenue_fy": 2034.0,
-    "market_cap": 2790.0,
-    "orders_pct_revenue": 68.66
+    "total_value_cr": 131.1,
+    "revenue_fy": 153.0,
+    "market_cap": 123.0,
+    "orders_pct_revenue": 85.69
+  },
+  {
+    "code": "544291",
+    "name": "Rajesh Power Services Ltd",
+    "order_count": 1,
+    "total_value_cr": 1628.74,
+    "revenue_fy": 1919.0,
+    "market_cap": 1381.0,
+    "orders_pct_revenue": 84.87
+  },
+  {
+    "code": "538521",
+    "name": "Yaan Enterprises Ltd",
+    "order_count": 1,
+    "total_value_cr": 56.37,
+    "revenue_fy": 73.68,
+    "market_cap": 68.2,
+    "orders_pct_revenue": 76.51
+  },
+  {
+    "code": "JYOTISTRUC",
+    "name": "Jyoti Structures Ltd",
+    "order_count": 1,
+    "total_value_cr": 648.91,
+    "revenue_fy": 939.0,
+    "market_cap": 1293.0,
+    "orders_pct_revenue": 69.11
   },
   {
     "code": "STLNETWORK",
-    "name": "STL Networks Limited",
-    "order_count": 2,
+    "name": "STL Networks Ltd",
+    "order_count": 1,
     "total_value_cr": 555.0,
     "revenue_fy": 886.0,
     "market_cap": 2251.0,
     "orders_pct_revenue": 62.64
   },
   {
-    "code": "DBL",
-    "name": "Dilip Buildcon Limited",
-    "order_count": 11,
-    "total_value_cr": 4487.23,
-    "revenue_fy": 7194.0,
-    "market_cap": 6261.0,
-    "orders_pct_revenue": 62.37
-  },
-  {
     "code": "BAJEL",
-    "name": "Bajel Projects Limited",
-    "order_count": 3,
-    "total_value_cr": 1550.0,
+    "name": "Bajel Projects Ltd",
+    "order_count": 1,
+    "total_value_cr": 1500.0,
     "revenue_fy": 2651.0,
     "market_cap": 1692.0,
-    "orders_pct_revenue": 58.47
+    "orders_pct_revenue": 56.58
   },
   {
-    "code": "TITAGARH",
-    "name": "TITAGARH RAIL SYSTEMS LIMITED",
-    "order_count": 2,
-    "total_value_cr": 1782.28,
-    "revenue_fy": 3189.0,
-    "market_cap": 9742.0,
-    "orders_pct_revenue": 55.89
-  },
-  {
-    "code": "GPTINFRA",
-    "name": "GPT Infraprojects Limited",
-    "order_count": 6,
-    "total_value_cr": 617.54,
-    "revenue_fy": 1204.0,
-    "market_cap": 1446.0,
-    "orders_pct_revenue": 51.29
+    "code": "ARMEE",
+    "name": "Armee Infotech Ltd",
+    "order_count": 1,
+    "total_value_cr": 740.97,
+    "revenue_fy": 1456.0,
+    "market_cap": 975.0,
+    "orders_pct_revenue": 50.89
   },
   {
     "code": "APOLLO",
@@ -324,67 +279,13 @@
     "orders_pct_revenue": 50.66
   },
   {
-    "code": "SOLARWORLD",
-    "name": "Solarworld Energy Solutions Limited",
-    "order_count": 4,
-    "total_value_cr": 650.4,
-    "revenue_fy": 1320.0,
-    "market_cap": 945.0,
-    "orders_pct_revenue": 49.27
-  },
-  {
-    "code": "JNPR",
-    "name": "Juniper Green Energy Limited",
-    "order_count": 2,
-    "total_value_cr": 155.0,
-    "revenue_fy": 324.0,
-    "market_cap": 13824.0,
-    "orders_pct_revenue": 47.84
-  },
-  {
-    "code": "KEC",
-    "name": "KEC International Limited",
-    "order_count": 6,
-    "total_value_cr": 8632.0,
-    "revenue_fy": 18127.0,
-    "market_cap": 8293.0,
-    "orders_pct_revenue": 47.62
-  },
-  {
-    "code": "BLKASHYAP",
-    "name": "B. L. Kashyap and Sons Limited",
-    "order_count": 2,
-    "total_value_cr": 695.88,
-    "revenue_fy": 1464.0,
-    "market_cap": 1200.0,
-    "orders_pct_revenue": 47.53
-  },
-  {
-    "code": "ADVAIT",
-    "name": "Advait Energy Transitions Limited",
-    "order_count": 3,
-    "total_value_cr": 262.07,
-    "revenue_fy": 578.0,
-    "market_cap": 2012.0,
-    "orders_pct_revenue": 45.34
-  },
-  {
-    "code": "KSHINTL",
-    "name": "KSH International Limited",
+    "code": "BDL",
+    "name": "Bharat Dynamics Ltd",
     "order_count": 1,
-    "total_value_cr": 1850.0,
-    "revenue_fy": 4320.0,
-    "market_cap": 7475.0,
-    "orders_pct_revenue": 42.82
-  },
-  {
-    "code": "TEXRAIL",
-    "name": "Texmaco Rail & Engineering Limited",
-    "order_count": 10,
-    "total_value_cr": 1553.84,
-    "revenue_fy": 3820.0,
-    "market_cap": 4912.0,
-    "orders_pct_revenue": 40.68
+    "total_value_cr": 1307.0,
+    "revenue_fy": 3283.0,
+    "market_cap": 41891.0,
+    "orders_pct_revenue": 39.81
   },
   {
     "code": "544856",
@@ -396,13 +297,13 @@
     "orders_pct_revenue": 39.5
   },
   {
-    "code": "ARIS",
-    "name": "Arisinfra Solutions Limited",
-    "order_count": 3,
-    "total_value_cr": 259.85,
-    "revenue_fy": 668.0,
-    "market_cap": 1656.0,
-    "orders_pct_revenue": 38.9
+    "code": "DNAMEDIA",
+    "name": "Diligent Media Corporation Ltd",
+    "order_count": 1,
+    "total_value_cr": 2.32,
+    "revenue_fy": 6.2,
+    "market_cap": 25.0,
+    "orders_pct_revenue": 37.42
   },
   {
     "code": "543410",
@@ -414,6 +315,15 @@
     "orders_pct_revenue": 37.38
   },
   {
+    "code": "526081",
+    "name": "SC Agrotech Ltd",
+    "order_count": 1,
+    "total_value_cr": 60.0,
+    "revenue_fy": 164.0,
+    "market_cap": 886.0,
+    "orders_pct_revenue": 36.59
+  },
+  {
     "code": "513043",
     "name": "Remi Edelstahl Tubulars Ltd",
     "order_count": 1,
@@ -423,26 +333,17 @@
     "orders_pct_revenue": 35.44
   },
   {
-    "code": "MANINDS",
-    "name": "Man Industries (India) Limited",
+    "code": "AFFORDABLE",
+    "name": "Affordable Robotic & Automation Ltd",
     "order_count": 1,
-    "total_value_cr": 1200.0,
-    "revenue_fy": 3692.0,
-    "market_cap": 4945.0,
-    "orders_pct_revenue": 32.5
-  },
-  {
-    "code": "AFCONS",
-    "name": "Afcons Infrastructure Limited",
-    "order_count": 1,
-    "total_value_cr": 3469.0,
-    "revenue_fy": 10894.0,
-    "market_cap": 7950.0,
-    "orders_pct_revenue": 31.84
+    "total_value_cr": 39.86,
+    "revenue_fy": 115.0,
+    "market_cap": 279.0,
+    "orders_pct_revenue": 34.66
   },
   {
     "code": "RAMKY",
-    "name": "Ramky Infrastructure Limited",
+    "name": "Ramky Infrastructure Ltd",
     "order_count": 1,
     "total_value_cr": 588.57,
     "revenue_fy": 1870.0,
@@ -450,62 +351,53 @@
     "orders_pct_revenue": 31.47
   },
   {
-    "code": "OSWALPUMPS",
-    "name": "Oswal Pumps Limited",
-    "order_count": 3,
-    "total_value_cr": 469.48,
-    "revenue_fy": 1560.0,
-    "market_cap": 2547.0,
-    "orders_pct_revenue": 30.09
-  },
-  {
-    "code": "SUBROS",
-    "name": "Subros Limited",
+    "code": "FAALCON",
+    "name": "Faalcon Concepts Ltd",
     "order_count": 1,
-    "total_value_cr": 1225.0,
-    "revenue_fy": 4228.0,
-    "market_cap": 4213.0,
-    "orders_pct_revenue": 28.97
+    "total_value_cr": 10.26,
+    "revenue_fy": 32.89,
+    "market_cap": 37.6,
+    "orders_pct_revenue": 31.19
   },
   {
-    "code": "BHEL",
-    "name": "Bharat Heavy Electricals Limited",
-    "order_count": 4,
-    "total_value_cr": 10700.0,
-    "revenue_fy": 37782.0,
-    "market_cap": 151034.0,
-    "orders_pct_revenue": 28.32
+    "code": "544711",
+    "name": "Kiaasa Retail Ltd",
+    "order_count": 1,
+    "total_value_cr": 45.0,
+    "revenue_fy": 146.0,
+    "market_cap": 98.7,
+    "orders_pct_revenue": 30.82
   },
   {
-    "code": "AURIONPRO",
-    "name": "Aurionpro Solutions Limited",
-    "order_count": 2,
-    "total_value_cr": 250.0,
-    "revenue_fy": 909.0,
-    "market_cap": 3642.0,
-    "orders_pct_revenue": 27.5
+    "code": "HAZOOR",
+    "name": "Hazoor Multi Projects Ltd",
+    "order_count": 1,
+    "total_value_cr": 132.75,
+    "revenue_fy": 443.0,
+    "market_cap": 383.0,
+    "orders_pct_revenue": 29.97
   },
   {
-    "code": "GKENERGY",
-    "name": "GK Energy Limited",
-    "order_count": 4,
-    "total_value_cr": 487.09,
-    "revenue_fy": 1787.0,
-    "market_cap": 1814.0,
-    "orders_pct_revenue": 27.26
+    "code": "531319",
+    "name": "Maruti Global Industries Ltd",
+    "order_count": 1,
+    "total_value_cr": 12.16,
+    "revenue_fy": 41.07,
+    "market_cap": 22.2,
+    "orders_pct_revenue": 29.61
   },
   {
-    "code": "LOKESHMACH",
-    "name": "Lokesh Machines Limited",
-    "order_count": 3,
-    "total_value_cr": 59.54,
-    "revenue_fy": 226.0,
-    "market_cap": 708.0,
-    "orders_pct_revenue": 26.35
+    "code": "ACSTECH",
+    "name": "ACS Technologies Ltd",
+    "order_count": 1,
+    "total_value_cr": 78.15,
+    "revenue_fy": 265.0,
+    "market_cap": 576.0,
+    "orders_pct_revenue": 29.49
   },
   {
     "code": "SHALPAINTS",
-    "name": "Shalimar Paints Limited",
+    "name": "Shalimar Paints Ltd",
     "order_count": 1,
     "total_value_cr": 138.41,
     "revenue_fy": 534.0,
@@ -514,7 +406,7 @@
   },
   {
     "code": "ATLANTAELE",
-    "name": "Atlanta Electricals Limited",
+    "name": "Atlanta Electricals Ltd",
     "order_count": 1,
     "total_value_cr": 523.21,
     "revenue_fy": 2076.0,
@@ -522,62 +414,80 @@
     "orders_pct_revenue": 25.2
   },
   {
-    "code": "E2E",
-    "name": "E2E Networks Limited",
+    "code": "DIACABS",
+    "name": "Diamond Power Infrastructure Ltd",
     "order_count": 1,
-    "total_value_cr": 136.0,
-    "revenue_fy": 546.0,
-    "market_cap": 9498.0,
-    "orders_pct_revenue": 24.91
+    "total_value_cr": 707.0,
+    "revenue_fy": 2947.0,
+    "market_cap": 24949.0,
+    "orders_pct_revenue": 23.99
   },
   {
-    "code": "CEWATER",
-    "name": "Concord Enviro Systems Limited",
+    "code": "S&SPOWER",
+    "name": "S & S Power Switchgear Ltd",
     "order_count": 1,
-    "total_value_cr": 14.25,
-    "revenue_fy": 62.42,
-    "market_cap": 430.0,
-    "orders_pct_revenue": 22.83
+    "total_value_cr": 1.0,
+    "revenue_fy": 4.19,
+    "market_cap": 315.0,
+    "orders_pct_revenue": 23.87
   },
   {
-    "code": "OMPOWER",
-    "name": "Om Power Transmission Limited",
-    "order_count": 8,
-    "total_value_cr": 119.75,
-    "revenue_fy": 528.0,
-    "market_cap": 487.0,
-    "orders_pct_revenue": 22.68
+    "code": "MAYASHEEL",
+    "name": "Mayasheel Ventures Ltd",
+    "order_count": 1,
+    "total_value_cr": 38.23,
+    "revenue_fy": 167.0,
+    "market_cap": 63.8,
+    "orders_pct_revenue": 22.89
   },
   {
-    "code": "KPIL",
-    "name": "Kalpataru Projects International Limited",
-    "order_count": 5,
-    "total_value_cr": 4959.0,
-    "revenue_fy": 24446.0,
-    "market_cap": 22258.0,
-    "orders_pct_revenue": 20.29
+    "code": "ADVAIT",
+    "name": "Advait Energy Transitions Limited",
+    "order_count": 1,
+    "total_value_cr": 130.48,
+    "revenue_fy": 578.0,
+    "market_cap": 2012.0,
+    "orders_pct_revenue": 22.57
   },
   {
-    "code": "SHAKTIPUMP",
-    "name": "Shakti Pumps (India) Limited",
-    "order_count": 2,
-    "total_value_cr": 584.03,
-    "revenue_fy": 2888.0,
-    "market_cap": 4381.0,
-    "orders_pct_revenue": 20.22
+    "code": "533285",
+    "name": "RDB Infrastructure and Power Ltd",
+    "order_count": 1,
+    "total_value_cr": 20.0,
+    "revenue_fy": 91.0,
+    "market_cap": 261.0,
+    "orders_pct_revenue": 21.98
+  },
+  {
+    "code": "VASCONEQ",
+    "name": "Vascon Engineers Ltd",
+    "order_count": 1,
+    "total_value_cr": 195.0,
+    "revenue_fy": 905.0,
+    "market_cap": 722.0,
+    "orders_pct_revenue": 21.55
   },
   {
     "code": "SKIPPER",
-    "name": "Skipper Limited",
-    "order_count": 2,
+    "name": "Skipper Ltd",
+    "order_count": 1,
     "total_value_cr": 1143.0,
     "revenue_fy": 5731.0,
     "market_cap": 6172.0,
     "orders_pct_revenue": 19.94
   },
   {
+    "code": "544498",
+    "name": "Oval Projects Engineering Ltd",
+    "order_count": 1,
+    "total_value_cr": 31.11,
+    "revenue_fy": 163.0,
+    "market_cap": 90.1,
+    "orders_pct_revenue": 19.09
+  },
+  {
     "code": "SPMLINFRA",
-    "name": "SPML Infra Limited",
+    "name": "SPML Infra Ltd",
     "order_count": 1,
     "total_value_cr": 186.41,
     "revenue_fy": 1039.0,
@@ -585,31 +495,13 @@
     "orders_pct_revenue": 17.94
   },
   {
-    "code": "PANACHE",
-    "name": "Panache Digilife Limited",
-    "order_count": 2,
-    "total_value_cr": 51.43,
-    "revenue_fy": 293.0,
-    "market_cap": 1390.0,
-    "orders_pct_revenue": 17.55
-  },
-  {
     "code": "RITES",
-    "name": "RITES Limited",
-    "order_count": 2,
+    "name": "Rites Ltd",
+    "order_count": 1,
     "total_value_cr": 400.0,
     "revenue_fy": 2326.0,
     "market_cap": 8650.0,
     "orders_pct_revenue": 17.2
-  },
-  {
-    "code": "BEML",
-    "name": "BEML Limited",
-    "order_count": 4,
-    "total_value_cr": 767.54,
-    "revenue_fy": 4889.0,
-    "market_cap": 19606.0,
-    "orders_pct_revenue": 15.7
   },
   {
     "code": "526775",
@@ -621,31 +513,40 @@
     "orders_pct_revenue": 15.7
   },
   {
-    "code": "DEEDEV",
-    "name": "DEE Development Engineers Limited",
-    "order_count": 4,
-    "total_value_cr": 159.0,
-    "revenue_fy": 1013.0,
-    "market_cap": 4186.0,
-    "orders_pct_revenue": 15.7
-  },
-  {
-    "code": "TARACHAND",
-    "name": "Tara Chand InfraLogistic Solutions Limited",
+    "code": "544616",
+    "name": "Gallard Steel Ltd",
     "order_count": 1,
-    "total_value_cr": 45.73,
-    "revenue_fy": 309.0,
-    "market_cap": 354.0,
-    "orders_pct_revenue": 14.8
+    "total_value_cr": 9.76,
+    "revenue_fy": 63.97,
+    "market_cap": 142.0,
+    "orders_pct_revenue": 15.26
   },
   {
-    "code": "KRYSTAL",
-    "name": "Krystal Integrated Services Limited",
-    "order_count": 6,
-    "total_value_cr": 176.99,
-    "revenue_fy": 1257.0,
-    "market_cap": 813.0,
-    "orders_pct_revenue": 14.08
+    "code": "OSWALPUMPS",
+    "name": "Oswal Pumps Ltd",
+    "order_count": 1,
+    "total_value_cr": 233.56,
+    "revenue_fy": 1560.0,
+    "market_cap": 2547.0,
+    "orders_pct_revenue": 14.97
+  },
+  {
+    "code": "BLKASHYAP",
+    "name": "B.L.Kashyap & Sons Ltd",
+    "order_count": 1,
+    "total_value_cr": 202.02,
+    "revenue_fy": 1464.0,
+    "market_cap": 1200.0,
+    "orders_pct_revenue": 13.8
+  },
+  {
+    "code": "544458",
+    "name": "Shree Refrigerations Ltd",
+    "order_count": 1,
+    "total_value_cr": 26.44,
+    "revenue_fy": 196.0,
+    "market_cap": 1010.0,
+    "orders_pct_revenue": 13.49
   },
   {
     "code": "523874",
@@ -666,13 +567,31 @@
     "orders_pct_revenue": 13.16
   },
   {
-    "code": "HFCL",
-    "name": "HFCL Limited",
+    "code": "538742",
+    "name": "Panabyte Technologies Ltd",
     "order_count": 1,
-    "total_value_cr": 834.36,
-    "revenue_fy": 6521.0,
-    "market_cap": 27941.0,
-    "orders_pct_revenue": 12.79
+    "total_value_cr": 0.81,
+    "revenue_fy": 6.35,
+    "market_cap": 9.67,
+    "orders_pct_revenue": 12.76
+  },
+  {
+    "code": "544675",
+    "name": "Gabion Technologies India Ltd",
+    "order_count": 1,
+    "total_value_cr": 17.74,
+    "revenue_fy": 143.0,
+    "market_cap": 138.0,
+    "orders_pct_revenue": 12.41
+  },
+  {
+    "code": "544797",
+    "name": "Leapfrog Engineering Services Ltd",
+    "order_count": 1,
+    "total_value_cr": 22.05,
+    "revenue_fy": 178.0,
+    "market_cap": 216.0,
+    "orders_pct_revenue": 12.39
   },
   {
     "code": "524238",
@@ -684,44 +603,71 @@
     "orders_pct_revenue": 12.35
   },
   {
-    "code": "DEVIT",
-    "name": "Dev Information Technology Limited",
-    "order_count": 4,
-    "total_value_cr": 19.72,
-    "revenue_fy": 162.0,
-    "market_cap": 99.0,
-    "orders_pct_revenue": 12.17
-  },
-  {
-    "code": "SRM",
-    "name": "SRM Contractors Limited",
+    "code": "530595",
+    "name": "TeleCanor Global Ltd",
     "order_count": 1,
-    "total_value_cr": 111.16,
-    "revenue_fy": 923.0,
-    "market_cap": 927.0,
-    "orders_pct_revenue": 12.04
-  },
-  {
-    "code": "WSI",
-    "name": "W S Industries (I) Limited",
-    "order_count": 1,
-    "total_value_cr": 5.0,
-    "revenue_fy": 41.86,
-    "market_cap": 502.0,
-    "orders_pct_revenue": 11.94
+    "total_value_cr": 2.28,
+    "revenue_fy": 18.54,
+    "market_cap": 23.0,
+    "orders_pct_revenue": 12.3
   },
   {
     "code": "GLASSWALL",
-    "name": "Glass Wall Systems (India) Limited",
-    "order_count": 2,
+    "name": "Glass Wall Systems (India) Ltd",
+    "order_count": 1,
     "total_value_cr": 50.0,
     "revenue_fy": 430.0,
     "market_cap": 2377.0,
     "orders_pct_revenue": 11.63
   },
   {
+    "code": "544313",
+    "name": "Nacdac Infrastructure Ltd",
+    "order_count": 1,
+    "total_value_cr": 7.41,
+    "revenue_fy": 63.83,
+    "market_cap": 20.6,
+    "orders_pct_revenue": 11.61
+  },
+  {
+    "code": "545020",
+    "name": "Vectras Enprocon Ltd",
+    "order_count": 1,
+    "total_value_cr": 13.93,
+    "revenue_fy": 120.0,
+    "market_cap": 198.0,
+    "orders_pct_revenue": 11.61
+  },
+  {
+    "code": "RAILTEL",
+    "name": "Railtel Corporation of India Ltd",
+    "order_count": 1,
+    "total_value_cr": 525.31,
+    "revenue_fy": 4622.0,
+    "market_cap": 7798.0,
+    "orders_pct_revenue": 11.37
+  },
+  {
+    "code": "544190",
+    "name": "3C IT Solutions & Telecoms (India) Ltd",
+    "order_count": 1,
+    "total_value_cr": 9.08,
+    "revenue_fy": 79.95,
+    "market_cap": 11.4,
+    "orders_pct_revenue": 11.36
+  },
+  {
+    "code": "AURIONPRO",
+    "name": "Aurionpro Solutions Ltd",
+    "order_count": 1,
+    "total_value_cr": 100.0,
+    "revenue_fy": 909.0,
+    "market_cap": 3642.0,
+    "orders_pct_revenue": 11.0
+  },
+  {
     "code": "AVG",
-    "name": "AVG Logistics Limited",
+    "name": "AVG Logistics Ltd",
     "order_count": 1,
     "total_value_cr": 60.0,
     "revenue_fy": 572.0,
@@ -729,76 +675,139 @@
     "orders_pct_revenue": 10.49
   },
   {
-    "code": "TONBO",
-    "name": "Tonbo Imaging India Limited",
-    "order_count": 2,
-    "total_value_cr": 36.92,
-    "revenue_fy": 361.0,
-    "market_cap": 8538.0,
-    "orders_pct_revenue": 10.23
+    "code": "MIEL",
+    "name": "Manglam Infra & Engineering Ltd",
+    "order_count": 1,
+    "total_value_cr": 3.43,
+    "revenue_fy": 34.87,
+    "market_cap": 25.0,
+    "orders_pct_revenue": 9.84
   },
   {
-    "code": "NCC",
-    "name": "NCC Limited",
-    "order_count": 5,
-    "total_value_cr": 1734.35,
-    "revenue_fy": 19187.0,
-    "market_cap": 7567.0,
-    "orders_pct_revenue": 9.04
+    "code": "IRCON",
+    "name": "Ircon International Ltd",
+    "order_count": 1,
+    "total_value_cr": 862.46,
+    "revenue_fy": 8854.0,
+    "market_cap": 10090.0,
+    "orders_pct_revenue": 9.74
   },
   {
-    "code": "RAILTEL",
-    "name": "Railtel Corporation Of India Limited",
-    "order_count": 17,
-    "total_value_cr": 414.92,
-    "revenue_fy": 4622.0,
-    "market_cap": 7798.0,
-    "orders_pct_revenue": 8.98
+    "code": "KPIL",
+    "name": "Kalpataru Projects International Ltd",
+    "order_count": 1,
+    "total_value_cr": 2349.0,
+    "revenue_fy": 24446.0,
+    "market_cap": 22258.0,
+    "orders_pct_revenue": 9.61
   },
   {
-    "code": "MSTCLTD",
-    "name": "MSTC Ltd",
-    "order_count": 2,
-    "total_value_cr": 35.62,
-    "revenue_fy": 411.0,
-    "market_cap": 4411.0,
-    "orders_pct_revenue": 8.67
+    "code": "544811",
+    "name": "Kratikal Tech Ltd",
+    "order_count": 1,
+    "total_value_cr": 3.16,
+    "revenue_fy": 33.56,
+    "market_cap": 189.0,
+    "orders_pct_revenue": 9.42
+  },
+  {
+    "code": "531297",
+    "name": "Artefact Projects Ltd",
+    "order_count": 1,
+    "total_value_cr": 3.07,
+    "revenue_fy": 34.4,
+    "market_cap": 35.6,
+    "orders_pct_revenue": 8.92
+  },
+  {
+    "code": "NIYATILEAS",
+    "name": "Veerhealth Care Ltd",
+    "order_count": 1,
+    "total_value_cr": 5.84,
+    "revenue_fy": 71.3,
+    "market_cap": 131.0,
+    "orders_pct_revenue": 8.19
   },
   {
     "code": "ROSSTECH",
-    "name": "Rossell Techsys Limited",
-    "order_count": 3,
-    "total_value_cr": 50.67,
+    "name": "Rossell Techsys Ltd",
+    "order_count": 1,
+    "total_value_cr": 50.0,
     "revenue_fy": 612.0,
     "market_cap": 6599.0,
-    "orders_pct_revenue": 8.28
+    "orders_pct_revenue": 8.17
   },
   {
-    "code": "3IINFOLTD",
-    "name": "3i Infotech Limited",
+    "code": "DBL",
+    "name": "Dilip Buildcon Ltd",
     "order_count": 1,
-    "total_value_cr": 24.48,
-    "revenue_fy": 302.0,
-    "market_cap": 350.0,
-    "orders_pct_revenue": 8.11
+    "total_value_cr": 578.6,
+    "revenue_fy": 7194.0,
+    "market_cap": 6261.0,
+    "orders_pct_revenue": 8.04
   },
   {
-    "code": "REFEX",
-    "name": "Refex Industries Limited",
-    "order_count": 10,
-    "total_value_cr": 182.59,
-    "revenue_fy": 2456.0,
-    "market_cap": 2770.0,
-    "orders_pct_revenue": 7.43
+    "code": "AZAD",
+    "name": "Azad Engineering Ltd",
+    "order_count": 1,
+    "total_value_cr": 52.68,
+    "revenue_fy": 672.0,
+    "market_cap": 17482.0,
+    "orders_pct_revenue": 7.84
   },
   {
-    "code": "EMSLIMITED",
-    "name": "EMS Limited",
-    "order_count": 3,
-    "total_value_cr": 39.92,
-    "revenue_fy": 539.0,
-    "market_cap": 1622.0,
-    "orders_pct_revenue": 7.41
+    "code": "544746",
+    "name": "Safety Controls & Devices Ltd",
+    "order_count": 1,
+    "total_value_cr": 10.16,
+    "revenue_fy": 132.0,
+    "market_cap": 139.0,
+    "orders_pct_revenue": 7.7
+  },
+  {
+    "code": "DHABRIYA",
+    "name": "Dhabriya Polywood Ltd",
+    "order_count": 1,
+    "total_value_cr": 12.2,
+    "revenue_fy": 159.0,
+    "market_cap": 526.0,
+    "orders_pct_revenue": 7.67
+  },
+  {
+    "code": "RADAAN",
+    "name": "Radaan Mediaworks (I) Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.56,
+    "revenue_fy": 7.31,
+    "market_cap": 13.3,
+    "orders_pct_revenue": 7.66
+  },
+  {
+    "code": "DEEDEV",
+    "name": "DEE Development Engineers Ltd",
+    "order_count": 1,
+    "total_value_cr": 74.0,
+    "revenue_fy": 1013.0,
+    "market_cap": 4186.0,
+    "orders_pct_revenue": 7.31
+  },
+  {
+    "code": "NCC",
+    "name": "NCC Ltd",
+    "order_count": 1,
+    "total_value_cr": 1286.03,
+    "revenue_fy": 19187.0,
+    "market_cap": 7567.0,
+    "orders_pct_revenue": 6.7
+  },
+  {
+    "code": "PANCHMAHQ",
+    "name": "Panchmahal Steel Ltd",
+    "order_count": 1,
+    "total_value_cr": 25.25,
+    "revenue_fy": 405.0,
+    "market_cap": 456.0,
+    "orders_pct_revenue": 6.23
   },
   {
     "code": "542668",
@@ -810,31 +819,58 @@
     "orders_pct_revenue": 6.17
   },
   {
-    "code": "BEL",
-    "name": "Bharat Electronics Limited",
-    "order_count": 5,
-    "total_value_cr": 1668.0,
-    "revenue_fy": 30123.0,
-    "market_cap": 307742.0,
-    "orders_pct_revenue": 5.54
+    "code": "POWERMECH",
+    "name": "Power Mech Projects Ltd",
+    "order_count": 1,
+    "total_value_cr": 327.35,
+    "revenue_fy": 5317.0,
+    "market_cap": 7776.0,
+    "orders_pct_revenue": 6.16
+  },
+  {
+    "code": "SIGNPOST",
+    "name": "Signpost India Ltd",
+    "order_count": 1,
+    "total_value_cr": 36.0,
+    "revenue_fy": 591.0,
+    "market_cap": 1118.0,
+    "orders_pct_revenue": 6.09
+  },
+  {
+    "code": "NAVKARCORP",
+    "name": "Navkar Corporation Ltd",
+    "order_count": 1,
+    "total_value_cr": 48.0,
+    "revenue_fy": 801.0,
+    "market_cap": 1260.0,
+    "orders_pct_revenue": 5.99
+  },
+  {
+    "code": "544555",
+    "name": "Ameenji Rubber Ltd",
+    "order_count": 1,
+    "total_value_cr": 7.15,
+    "revenue_fy": 128.0,
+    "market_cap": 270.0,
+    "orders_pct_revenue": 5.59
   },
   {
     "code": "NILAINFRA",
-    "name": "Nila Infrastructures Limited",
-    "order_count": 3,
+    "name": "Nila Infrastructures Ltd",
+    "order_count": 1,
     "total_value_cr": 18.48,
     "revenue_fy": 337.0,
     "market_cap": 269.0,
     "orders_pct_revenue": 5.48
   },
   {
-    "code": "PARAS",
-    "name": "Paras Defence and Space Technologies Limited",
+    "code": "544684",
+    "name": "Digilogic Systems Ltd",
     "order_count": 1,
-    "total_value_cr": 26.59,
-    "revenue_fy": 492.0,
-    "market_cap": 12335.0,
-    "orders_pct_revenue": 5.4
+    "total_value_cr": 5.04,
+    "revenue_fy": 92.0,
+    "market_cap": 526.0,
+    "orders_pct_revenue": 5.48
   },
   {
     "code": "HCC",
@@ -847,8 +883,8 @@
   },
   {
     "code": "CONCOR",
-    "name": "Container Corporation of India Limited",
-    "order_count": 2,
+    "name": "Container Corporation Of India Ltd",
+    "order_count": 1,
     "total_value_cr": 485.93,
     "revenue_fy": 9086.0,
     "market_cap": 30811.0,
@@ -856,7 +892,7 @@
   },
   {
     "code": "INDOTECH",
-    "name": "Indo Tech Transformers Limited",
+    "name": "Indo Tech Transformers Ltd",
     "order_count": 1,
     "total_value_cr": 47.48,
     "revenue_fy": 902.0,
@@ -864,8 +900,17 @@
     "orders_pct_revenue": 5.26
   },
   {
+    "code": "PATILAUTOM",
+    "name": "Patil Automation Ltd",
+    "order_count": 1,
+    "total_value_cr": 9.4,
+    "revenue_fy": 180.0,
+    "market_cap": 712.0,
+    "orders_pct_revenue": 5.22
+  },
+  {
     "code": "WALCHANNAG",
-    "name": "Walchandnagar Industries Limited",
+    "name": "Walchandnagar Industries Ltd",
     "order_count": 1,
     "total_value_cr": 18.46,
     "revenue_fy": 358.0,
@@ -874,12 +919,39 @@
   },
   {
     "code": "AHLUCONT",
-    "name": "Ahluwalia Contracts (India) Limited",
+    "name": "Ahluwalia Contracts (India) Ltd",
     "order_count": 1,
     "total_value_cr": 252.0,
     "revenue_fy": 4972.0,
     "market_cap": 3430.0,
     "orders_pct_revenue": 5.07
+  },
+  {
+    "code": "ASHOKA",
+    "name": "Ashoka Buildcon Ltd",
+    "order_count": 1,
+    "total_value_cr": 290.23,
+    "revenue_fy": 5838.0,
+    "market_cap": 2998.0,
+    "orders_pct_revenue": 4.97
+  },
+  {
+    "code": "544565",
+    "name": "Valplast Technologies Ltd",
+    "order_count": 1,
+    "total_value_cr": 5.0,
+    "revenue_fy": 102.0,
+    "market_cap": 66.5,
+    "orders_pct_revenue": 4.9
+  },
+  {
+    "code": "EMSLIMITED",
+    "name": "EMS Ltd",
+    "order_count": 1,
+    "total_value_cr": 25.96,
+    "revenue_fy": 539.0,
+    "market_cap": 1622.0,
+    "orders_pct_revenue": 4.82
   },
   {
     "code": "544334",
@@ -900,6 +972,15 @@
     "orders_pct_revenue": 4.72
   },
   {
+    "code": "AVANTEL",
+    "name": "Avantel Ltd",
+    "order_count": 1,
+    "total_value_cr": 12.04,
+    "revenue_fy": 258.0,
+    "market_cap": 4016.0,
+    "orders_pct_revenue": 4.67
+  },
+  {
     "code": "544538",
     "name": "Praruh Technologies Ltd",
     "order_count": 1,
@@ -918,13 +999,22 @@
     "orders_pct_revenue": 4.42
   },
   {
-    "code": "APTECHT",
-    "name": "Aptech Limited",
-    "order_count": 7,
-    "total_value_cr": 12.27,
-    "revenue_fy": 283.0,
-    "market_cap": 425.0,
-    "orders_pct_revenue": 4.34
+    "code": "544189",
+    "name": "Sattrix Information Security Ltd",
+    "order_count": 1,
+    "total_value_cr": 2.8,
+    "revenue_fy": 67.36,
+    "market_cap": 257.0,
+    "orders_pct_revenue": 4.16
+  },
+  {
+    "code": "543963",
+    "name": "Shelter Pharma Ltd",
+    "order_count": 1,
+    "total_value_cr": 3.47,
+    "revenue_fy": 84.97,
+    "market_cap": 77.4,
+    "orders_pct_revenue": 4.08
   },
   {
     "code": "DHARARAIL",
@@ -936,8 +1026,44 @@
     "orders_pct_revenue": 3.84
   },
   {
+    "code": "543928",
+    "name": "Cosmic CRF Ltd",
+    "order_count": 1,
+    "total_value_cr": 12.34,
+    "revenue_fy": 325.0,
+    "market_cap": 1080.0,
+    "orders_pct_revenue": 3.8
+  },
+  {
+    "code": "AGARWALTUF",
+    "name": "Agarwal Toughened Glass India Ltd",
+    "order_count": 1,
+    "total_value_cr": 4.24,
+    "revenue_fy": 115.0,
+    "market_cap": 378.0,
+    "orders_pct_revenue": 3.69
+  },
+  {
+    "code": "522001",
+    "name": "Cranex Ltd",
+    "order_count": 1,
+    "total_value_cr": 2.12,
+    "revenue_fy": 58.03,
+    "market_cap": 90.4,
+    "orders_pct_revenue": 3.65
+  },
+  {
+    "code": "PRAXIS",
+    "name": "Praxis Home Retail Ltd",
+    "order_count": 1,
+    "total_value_cr": 3.68,
+    "revenue_fy": 103.0,
+    "market_cap": 118.0,
+    "orders_pct_revenue": 3.57
+  },
+  {
     "code": "PVP",
-    "name": "PVP Ventures Limited",
+    "name": "PVP Ventures Ltd",
     "order_count": 1,
     "total_value_cr": 1.5,
     "revenue_fy": 43.0,
@@ -945,35 +1071,98 @@
     "orders_pct_revenue": 3.49
   },
   {
-    "code": "CHEVIOT",
-    "name": "Cheviot Company Limited",
+    "code": "TROM",
+    "name": "Trom Industries Ltd",
     "order_count": 1,
-    "total_value_cr": 19.0,
-    "revenue_fy": 640.0,
-    "market_cap": 609.0,
-    "orders_pct_revenue": 2.97
+    "total_value_cr": 4.81,
+    "revenue_fy": 161.0,
+    "market_cap": 46.5,
+    "orders_pct_revenue": 2.99
   },
   {
-    "code": "NEWGEN",
-    "name": "Newgen Software Technologies Limited",
-    "order_count": 5,
-    "total_value_cr": 40.11,
-    "revenue_fy": 1447.0,
-    "market_cap": 5917.0,
-    "orders_pct_revenue": 2.77
+    "code": "544387",
+    "name": "Desco Infratech Ltd",
+    "order_count": 1,
+    "total_value_cr": 4.44,
+    "revenue_fy": 152.0,
+    "market_cap": 115.0,
+    "orders_pct_revenue": 2.92
+  },
+  {
+    "code": "544859",
+    "name": "G V Electricals Ltd",
+    "order_count": 1,
+    "total_value_cr": 4.17,
+    "revenue_fy": 156.0,
+    "market_cap": 97.6,
+    "orders_pct_revenue": 2.67
+  },
+  {
+    "code": "544741",
+    "name": "Highness Microelectronics Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.54,
+    "revenue_fy": 20.78,
+    "market_cap": 176.0,
+    "orders_pct_revenue": 2.6
+  },
+  {
+    "code": "BEL",
+    "name": "Bharat Electronics Ltd",
+    "order_count": 1,
+    "total_value_cr": 755.0,
+    "revenue_fy": 30123.0,
+    "market_cap": 307742.0,
+    "orders_pct_revenue": 2.51
+  },
+  {
+    "code": "538401",
+    "name": "Maestros Electronics & Telecommun. Systems Ltd",
+    "order_count": 1,
+    "total_value_cr": 1.2,
+    "revenue_fy": 47.94,
+    "market_cap": 98.0,
+    "orders_pct_revenue": 2.5
   },
   {
     "code": "SILVERTUC",
-    "name": "Silver Touch Technologies Limited",
-    "order_count": 4,
+    "name": "Silver Touch Technologies Ltd",
+    "order_count": 1,
     "total_value_cr": 8.6,
     "revenue_fy": 348.0,
     "market_cap": 1768.0,
     "orders_pct_revenue": 2.47
   },
   {
+    "code": "504076",
+    "name": "Jyoti Ltd",
+    "order_count": 1,
+    "total_value_cr": 6.82,
+    "revenue_fy": 278.0,
+    "market_cap": 132.0,
+    "orders_pct_revenue": 2.45
+  },
+  {
+    "code": "544559",
+    "name": "Om Metallogic Ltd",
+    "order_count": 1,
+    "total_value_cr": 3.26,
+    "revenue_fy": 138.0,
+    "market_cap": 39.2,
+    "orders_pct_revenue": 2.36
+  },
+  {
+    "code": "TECHD",
+    "name": "TechD Cybersecurity Ltd",
+    "order_count": 1,
+    "total_value_cr": 1.71,
+    "revenue_fy": 73.0,
+    "market_cap": 479.0,
+    "orders_pct_revenue": 2.34
+  },
+  {
     "code": "VENUSPIPES",
-    "name": "Venus Pipes & Tubes Limited",
+    "name": "Venus Pipes & Tubes Ltd",
     "order_count": 1,
     "total_value_cr": 29.0,
     "revenue_fy": 1280.0,
@@ -981,22 +1170,103 @@
     "orders_pct_revenue": 2.27
   },
   {
-    "code": "CEINSYS",
-    "name": "Ceinsys Tech Limited",
-    "order_count": 3,
-    "total_value_cr": 11.91,
-    "revenue_fy": 623.0,
-    "market_cap": 1293.0,
-    "orders_pct_revenue": 1.91
+    "code": "GPTINFRA",
+    "name": "GPT Infraprojects Ltd",
+    "order_count": 1,
+    "total_value_cr": 27.08,
+    "revenue_fy": 1204.0,
+    "market_cap": 1446.0,
+    "orders_pct_revenue": 2.25
   },
   {
-    "code": "HAL",
-    "name": "Hindustan Aeronautics Limited",
+    "code": "543806",
+    "name": "ITCONS E-Solutions Ltd",
     "order_count": 1,
-    "total_value_cr": 650.0,
-    "revenue_fy": 34771.0,
-    "market_cap": 366790.0,
-    "orders_pct_revenue": 1.87
+    "total_value_cr": 2.49,
+    "revenue_fy": 111.0,
+    "market_cap": 176.0,
+    "orders_pct_revenue": 2.24
+  },
+  {
+    "code": "GKENERGY",
+    "name": "GK Energy Ltd",
+    "order_count": 1,
+    "total_value_cr": 38.84,
+    "revenue_fy": 1787.0,
+    "market_cap": 1814.0,
+    "orders_pct_revenue": 2.17
+  },
+  {
+    "code": "TITAGARH",
+    "name": "Titagarh Rail Systems Ltd",
+    "order_count": 1,
+    "total_value_cr": 65.38,
+    "revenue_fy": 3189.0,
+    "market_cap": 9742.0,
+    "orders_pct_revenue": 2.05
+  },
+  {
+    "code": "ARABIAN",
+    "name": "Arabian Petroleum Ltd",
+    "order_count": 1,
+    "total_value_cr": 9.5,
+    "revenue_fy": 473.0,
+    "market_cap": 162.0,
+    "orders_pct_revenue": 2.01
+  },
+  {
+    "code": "523373",
+    "name": "Mini Diamonds (India) Ltd",
+    "order_count": 1,
+    "total_value_cr": 14.5,
+    "revenue_fy": 728.0,
+    "market_cap": 119.0,
+    "orders_pct_revenue": 1.99
+  },
+  {
+    "code": "539522",
+    "name": "Grovy India Ltd",
+    "order_count": 1,
+    "total_value_cr": 1.19,
+    "revenue_fy": 64.36,
+    "market_cap": 92.6,
+    "orders_pct_revenue": 1.85
+  },
+  {
+    "code": "544304",
+    "name": "Jungle Camps India Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.19,
+    "revenue_fy": 10.41,
+    "market_cap": 63.5,
+    "orders_pct_revenue": 1.83
+  },
+  {
+    "code": "544524",
+    "name": "JD Cables Ltd",
+    "order_count": 1,
+    "total_value_cr": 7.0,
+    "revenue_fy": 411.0,
+    "market_cap": 315.0,
+    "orders_pct_revenue": 1.7
+  },
+  {
+    "code": "BRAHMINFRA",
+    "name": "Brahmaputra Infrastructure Ltd",
+    "order_count": 1,
+    "total_value_cr": 6.61,
+    "revenue_fy": 388.0,
+    "market_cap": 402.0,
+    "orders_pct_revenue": 1.7
+  },
+  {
+    "code": "538713",
+    "name": "Atishay Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.82,
+    "revenue_fy": 52.56,
+    "market_cap": 107.0,
+    "orders_pct_revenue": 1.56
   },
   {
     "code": "544686",
@@ -1008,6 +1278,33 @@
     "orders_pct_revenue": 1.49
   },
   {
+    "code": "TEXRAIL",
+    "name": "Texmaco Rail & Engineering Ltd",
+    "order_count": 1,
+    "total_value_cr": 55.63,
+    "revenue_fy": 3820.0,
+    "market_cap": 4912.0,
+    "orders_pct_revenue": 1.46
+  },
+  {
+    "code": "VGINFOTECH",
+    "name": "Virtual Galaxy Infotech Ltd",
+    "order_count": 1,
+    "total_value_cr": 2.89,
+    "revenue_fy": 201.0,
+    "market_cap": 249.0,
+    "orders_pct_revenue": 1.44
+  },
+  {
+    "code": "NEWGEN",
+    "name": "Newgen Software Technologies Ltd",
+    "order_count": 1,
+    "total_value_cr": 20.51,
+    "revenue_fy": 1447.0,
+    "market_cap": 5917.0,
+    "orders_pct_revenue": 1.42
+  },
+  {
     "code": "544495",
     "name": "NIS Management Ltd",
     "order_count": 1,
@@ -1017,49 +1314,67 @@
     "orders_pct_revenue": 1.41
   },
   {
-    "code": "TIMETECHNO",
-    "name": "Time Technoplast Limited",
-    "order_count": 2,
-    "total_value_cr": 43.14,
-    "revenue_fy": 3363.0,
-    "market_cap": 9950.0,
-    "orders_pct_revenue": 1.28
-  },
-  {
-    "code": "GOODLUCK",
-    "name": "Goodluck India Limited",
+    "code": "KRYSTAL",
+    "name": "Krystal Integrated Services Ltd",
     "order_count": 1,
-    "total_value_cr": 58.2,
-    "revenue_fy": 4665.0,
-    "market_cap": 5104.0,
-    "orders_pct_revenue": 1.25
+    "total_value_cr": 17.29,
+    "revenue_fy": 1257.0,
+    "market_cap": 813.0,
+    "orders_pct_revenue": 1.38
   },
   {
-    "code": "HDFIRE",
-    "name": "HD Fire Protect Limited",
+    "code": "HILINFRA",
+    "name": "Highway Infrastructure Ltd",
     "order_count": 1,
-    "total_value_cr": 6.0,
-    "revenue_fy": 489.0,
-    "market_cap": 5635.0,
-    "orders_pct_revenue": 1.23
+    "total_value_cr": 12.0,
+    "revenue_fy": 916.0,
+    "market_cap": 624.0,
+    "orders_pct_revenue": 1.31
   },
   {
-    "code": "CROMPTON",
-    "name": "Crompton Greaves Consumer Electricals Limited",
-    "order_count": 2,
-    "total_value_cr": 89.98,
-    "revenue_fy": 7698.0,
-    "market_cap": 13053.0,
-    "orders_pct_revenue": 1.17
+    "code": "POSITRON",
+    "name": "Positron Energy Ltd",
+    "order_count": 1,
+    "total_value_cr": 7.5,
+    "revenue_fy": 592.0,
+    "market_cap": 188.0,
+    "orders_pct_revenue": 1.27
+  },
+  {
+    "code": "CMPDI",
+    "name": "Central Mine Planning & Design Institute Ltd",
+    "order_count": 1,
+    "total_value_cr": 30.08,
+    "revenue_fy": 2430.0,
+    "market_cap": 13899.0,
+    "orders_pct_revenue": 1.24
+  },
+  {
+    "code": "544426",
+    "name": "Icon Facilitators Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.81,
+    "revenue_fy": 67.25,
+    "market_cap": 40.1,
+    "orders_pct_revenue": 1.2
   },
   {
     "code": "SRIT",
-    "name": "SRIT India Limited",
+    "name": "SRIT India Ltd",
     "order_count": 1,
     "total_value_cr": 5.0,
     "revenue_fy": 440.0,
     "market_cap": 670.0,
     "orders_pct_revenue": 1.14
+  },
+  {
+    "code": "TIMETECHNO",
+    "name": "Time Technoplast Ltd",
+    "order_count": 1,
+    "total_value_cr": 38.14,
+    "revenue_fy": 3363.0,
+    "market_cap": 9950.0,
+    "orders_pct_revenue": 1.13
   },
   {
     "code": "544910",
@@ -1072,7 +1387,7 @@
   },
   {
     "code": "BEDMUTHA",
-    "name": "Bedmutha Industries Limited",
+    "name": "Bedmutha Industries Ltd",
     "order_count": 1,
     "total_value_cr": 19.8,
     "revenue_fy": 1929.0,
@@ -1081,12 +1396,30 @@
   },
   {
     "code": "PARKHOTELS",
-    "name": "Apeejay Surrendra Park Hotels Limited",
+    "name": "Apeejay Surrendra Park Hotels Ltd",
     "order_count": 1,
     "total_value_cr": 7.0,
     "revenue_fy": 689.0,
     "market_cap": 2165.0,
     "orders_pct_revenue": 1.02
+  },
+  {
+    "code": "APTECHT",
+    "name": "Aptech Ltd",
+    "order_count": 1,
+    "total_value_cr": 2.85,
+    "revenue_fy": 283.0,
+    "market_cap": 425.0,
+    "orders_pct_revenue": 1.01
+  },
+  {
+    "code": "EPIGRAL",
+    "name": "Epigral Ltd",
+    "order_count": 1,
+    "total_value_cr": 28.11,
+    "revenue_fy": 2785.0,
+    "market_cap": 4216.0,
+    "orders_pct_revenue": 1.01
   },
   {
     "code": "544832",
@@ -1096,6 +1429,24 @@
     "revenue_fy": 117.0,
     "market_cap": 356.0,
     "orders_pct_revenue": 0.97
+  },
+  {
+    "code": "531550",
+    "name": "Jhaveri Credits & Capital Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.69,
+    "revenue_fy": 80.51,
+    "market_cap": 182.0,
+    "orders_pct_revenue": 0.86
+  },
+  {
+    "code": "544852",
+    "name": "Oneindig Technologies Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.85,
+    "revenue_fy": 99.52,
+    "market_cap": 146.0,
+    "orders_pct_revenue": 0.85
   },
   {
     "code": "544501",
@@ -1116,13 +1467,58 @@
     "orders_pct_revenue": 0.79
   },
   {
+    "code": "544561",
+    "name": "Chiraharit Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.42,
+    "revenue_fy": 53.72,
+    "market_cap": 51.6,
+    "orders_pct_revenue": 0.78
+  },
+  {
+    "code": "WABAG",
+    "name": "Va Tech Wabag Ltd",
+    "order_count": 1,
+    "total_value_cr": 27.2,
+    "revenue_fy": 3541.0,
+    "market_cap": 11591.0,
+    "orders_pct_revenue": 0.77
+  },
+  {
+    "code": "544682",
+    "name": "GRE Renew Enertech Ltd",
+    "order_count": 1,
+    "total_value_cr": 1.5,
+    "revenue_fy": 207.0,
+    "market_cap": 270.0,
+    "orders_pct_revenue": 0.72
+  },
+  {
+    "code": "540786",
+    "name": "Sharika Enterprises Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.56,
+    "revenue_fy": 78.55,
+    "market_cap": 103.0,
+    "orders_pct_revenue": 0.71
+  },
+  {
     "code": "HLEGLAS",
-    "name": "HLE Glascoat Limited",
+    "name": "HLE Glascoat Ltd",
     "order_count": 1,
     "total_value_cr": 4.8,
     "revenue_fy": 682.0,
     "market_cap": 2828.0,
     "orders_pct_revenue": 0.7
+  },
+  {
+    "code": "544047",
+    "name": "Siyaram Recycling Industries Ltd",
+    "order_count": 1,
+    "total_value_cr": 2.31,
+    "revenue_fy": 380.0,
+    "market_cap": 70.2,
+    "orders_pct_revenue": 0.61
   },
   {
     "code": "524748",
@@ -1134,40 +1530,103 @@
     "orders_pct_revenue": 0.58
   },
   {
-    "code": "SEAMECLTD",
-    "name": "Seamec Limited",
-    "order_count": 4,
-    "total_value_cr": 4.46,
-    "revenue_fy": 1085.0,
-    "market_cap": 3483.0,
+    "code": "ACCELYA",
+    "name": "Accelya Solutions India Ltd",
+    "order_count": 1,
+    "total_value_cr": 2.73,
+    "revenue_fy": 531.0,
+    "market_cap": 1426.0,
+    "orders_pct_revenue": 0.51
+  },
+  {
+    "code": "SAHAJSOLAR",
+    "name": "Sahaj Solar Ltd",
+    "order_count": 1,
+    "total_value_cr": 2.1,
+    "revenue_fy": 419.0,
+    "market_cap": 165.0,
+    "orders_pct_revenue": 0.5
+  },
+  {
+    "code": "CROMPTON",
+    "name": "Crompton Greaves Consumer Electricals Ltd",
+    "order_count": 1,
+    "total_value_cr": 36.78,
+    "revenue_fy": 7698.0,
+    "market_cap": 13053.0,
+    "orders_pct_revenue": 0.48
+  },
+  {
+    "code": "WATERBASE",
+    "name": "Waterbase Ltd",
+    "order_count": 1,
+    "total_value_cr": 1.63,
+    "revenue_fy": 397.0,
+    "market_cap": 169.0,
     "orders_pct_revenue": 0.41
   },
   {
     "code": "BMWVENTLTD",
-    "name": "BMW Ventures Limited",
-    "order_count": 2,
+    "name": "BMW Ventures Ltd",
+    "order_count": 1,
     "total_value_cr": 9.07,
     "revenue_fy": 2632.0,
     "market_cap": 520.0,
     "orders_pct_revenue": 0.34
   },
   {
-    "code": "BONDADA",
-    "name": "Bondada Engineering Limited",
-    "order_count": 2,
-    "total_value_cr": 8.9,
-    "revenue_fy": 2805.0,
-    "market_cap": 2795.0,
-    "orders_pct_revenue": 0.32
+    "code": "544964",
+    "name": "Acme Universal Safezone 9 Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.7,
+    "revenue_fy": 204.0,
+    "market_cap": 211.0,
+    "orders_pct_revenue": 0.34
   },
   {
-    "code": "SBC",
-    "name": "SBC Exports Limited",
+    "code": "544924",
+    "name": "Raksan Transformers Ltd",
     "order_count": 1,
-    "total_value_cr": 1.22,
-    "revenue_fy": 420.0,
-    "market_cap": 3593.0,
+    "total_value_cr": 1.21,
+    "revenue_fy": 363.0,
+    "market_cap": 354.0,
+    "orders_pct_revenue": 0.33
+  },
+  {
+    "code": "BHARATCOAL",
+    "name": "Bharat Coking Coal Ltd",
+    "order_count": 1,
+    "total_value_cr": 46.2,
+    "revenue_fy": 14752.0,
+    "market_cap": 13915.0,
+    "orders_pct_revenue": 0.31
+  },
+  {
+    "code": "CRYSTALCP",
+    "name": "Crystal Crop Protection Ltd",
+    "order_count": 1,
+    "total_value_cr": 8.89,
+    "revenue_fy": 3089.0,
+    "market_cap": 3947.0,
     "orders_pct_revenue": 0.29
+  },
+  {
+    "code": "BONDADA",
+    "name": "Bondada Engineering Ltd",
+    "order_count": 1,
+    "total_value_cr": 7.69,
+    "revenue_fy": 2805.0,
+    "market_cap": 2795.0,
+    "orders_pct_revenue": 0.27
+  },
+  {
+    "code": "539219",
+    "name": "Mauria Udyog Ltd",
+    "order_count": 1,
+    "total_value_cr": 1.0,
+    "revenue_fy": 388.0,
+    "market_cap": 88.4,
+    "orders_pct_revenue": 0.26
   },
   {
     "code": "UTLSOLAR",
@@ -1179,6 +1638,15 @@
     "orders_pct_revenue": 0.25
   },
   {
+    "code": "SYMBIOTEC",
+    "name": "Symbiotec Pharmalab Ltd",
+    "order_count": 1,
+    "total_value_cr": 2.0,
+    "revenue_fy": 845.0,
+    "market_cap": 10550.0,
+    "orders_pct_revenue": 0.24
+  },
+  {
     "code": "LENSKART",
     "name": "Lenskart Solutions Ltd",
     "order_count": 1,
@@ -1186,6 +1654,15 @@
     "revenue_fy": 6039.0,
     "market_cap": 124593.0,
     "orders_pct_revenue": 0.22
+  },
+  {
+    "code": "VIPIND",
+    "name": "V I P Industries Ltd",
+    "order_count": 1,
+    "total_value_cr": 3.6,
+    "revenue_fy": 1920.0,
+    "market_cap": 3233.0,
+    "orders_pct_revenue": 0.19
   },
   {
     "code": "544584",
@@ -1197,6 +1674,24 @@
     "orders_pct_revenue": 0.19
   },
   {
+    "code": "EMKAY",
+    "name": "Emkay Global Financial Services Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.83,
+    "revenue_fy": 448.0,
+    "market_cap": 669.0,
+    "orders_pct_revenue": 0.19
+  },
+  {
+    "code": "SCHAEFFLER",
+    "name": "Schaeffler India Ltd",
+    "order_count": 1,
+    "total_value_cr": 13.85,
+    "revenue_fy": 10837.0,
+    "market_cap": 57443.0,
+    "orders_pct_revenue": 0.13
+  },
+  {
     "code": "MANIPALHOS",
     "name": "Manipal Health Enterprises Ltd",
     "order_count": 1,
@@ -1206,21 +1701,30 @@
     "orders_pct_revenue": 0.11
   },
   {
-    "code": "JINDRILL",
-    "name": "Jindal Drilling And Industries Limited",
-    "order_count": 2,
-    "total_value_cr": 1.05,
-    "revenue_fy": 1066.0,
-    "market_cap": 1462.0,
-    "orders_pct_revenue": 0.1
+    "code": "KEC",
+    "name": "KEC International Ltd",
+    "order_count": 1,
+    "total_value_cr": 14.0,
+    "revenue_fy": 18127.0,
+    "market_cap": 8293.0,
+    "orders_pct_revenue": 0.08
   },
   {
-    "code": "DSSL",
-    "name": "Dynacons Systems & Solutions Limited",
-    "order_count": 2,
-    "total_value_cr": 0.68,
-    "revenue_fy": 1604.0,
-    "market_cap": 1531.0,
+    "code": "JINDRILL",
+    "name": "Jindal Drilling & Industries Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.53,
+    "revenue_fy": 1066.0,
+    "market_cap": 1462.0,
+    "orders_pct_revenue": 0.05
+  },
+  {
+    "code": "SEAMECLTD",
+    "name": "SEAMEC Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.4,
+    "revenue_fy": 1085.0,
+    "market_cap": 3483.0,
     "orders_pct_revenue": 0.04
   },
   {
@@ -1233,6 +1737,24 @@
     "orders_pct_revenue": 0.04
   },
   {
+    "code": "UDS",
+    "name": "Updater Services Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.62,
+    "revenue_fy": 1861.0,
+    "market_cap": 1525.0,
+    "orders_pct_revenue": 0.03
+  },
+  {
+    "code": "DYNAMIC",
+    "name": "Dynamic Services & Security Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.13,
+    "revenue_fy": 494.0,
+    "market_cap": 247.0,
+    "orders_pct_revenue": 0.03
+  },
+  {
     "code": "TVSSCS",
     "name": "TVS Supply Chain Solutions Ltd",
     "order_count": 1,
@@ -1242,13 +1764,13 @@
     "orders_pct_revenue": 0.03
   },
   {
-    "code": "SUBEXLTD",
-    "name": "Subex Limited",
-    "order_count": 3,
-    "total_value_cr": 0.07,
-    "revenue_fy": 282.0,
-    "market_cap": 1108.0,
-    "orders_pct_revenue": 0.02
+    "code": "CGVAK",
+    "name": "CG-VAK Software & Exports Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.02,
+    "revenue_fy": 58.0,
+    "market_cap": 71.0,
+    "orders_pct_revenue": 0.03
   },
   {
     "code": "ZFCVINDIA",
@@ -1260,8 +1782,35 @@
     "orders_pct_revenue": 0.02
   },
   {
+    "code": "PVSL",
+    "name": "Popular Vehicles & Services Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.81,
+    "revenue_fy": 3570.0,
+    "market_cap": 611.0,
+    "orders_pct_revenue": 0.02
+  },
+  {
+    "code": "SUBEXLTD",
+    "name": "Subex Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.07,
+    "revenue_fy": 282.0,
+    "market_cap": 1108.0,
+    "orders_pct_revenue": 0.02
+  },
+  {
+    "code": "FINCABLES",
+    "name": "Finolex Cables Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.41,
+    "revenue_fy": 7832.0,
+    "market_cap": 18266.0,
+    "orders_pct_revenue": 0.01
+  },
+  {
     "code": "TATAPOWER",
-    "name": "Tata Power Company Limited",
+    "name": "Tata Power Company Ltd",
     "order_count": 1,
     "total_value_cr": 1.16,
     "revenue_fy": 17111.0,
@@ -1278,21 +1827,30 @@
     "orders_pct_revenue": 0.01
   },
   {
-    "code": "LT",
-    "name": "Larsen & Toubro Limited",
-    "order_count": 13,
-    "total_value_cr": 6.53,
-    "revenue_fy": 164701.0,
-    "market_cap": 572863.0,
+    "code": "APCOTEXIND",
+    "name": "Apcotex Industries Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.16,
+    "revenue_fy": 1754.0,
+    "market_cap": 2685.0,
+    "orders_pct_revenue": 0.01
+  },
+  {
+    "code": "EMCURE",
+    "name": "Emcure Pharmaceuticals Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.14,
+    "revenue_fy": 6005.0,
+    "market_cap": 41242.0,
     "orders_pct_revenue": 0.0
   },
   {
-    "code": "RVNL",
-    "name": "Rail Vikas Nigam Limited",
-    "order_count": 4,
-    "total_value_cr": 0.55,
-    "revenue_fy": 20118.0,
-    "market_cap": 39042.0,
+    "code": "LT",
+    "name": "Larsen & Toubro Ltd",
+    "order_count": 1,
+    "total_value_cr": 4.5,
+    "revenue_fy": 164701.0,
+    "market_cap": 572863.0,
     "orders_pct_revenue": 0.0
   },
   {
@@ -1314,582 +1872,6 @@
     "orders_pct_revenue": -282428.57
   },
   {
-    "code": "PTCIL",
-    "name": "PTC Industries Limited",
-    "order_count": 3,
-    "total_value_cr": 0.0,
-    "revenue_fy": 408.0,
-    "market_cap": 39555.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "SEPC",
-    "name": "SEPC Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 520.0,
-    "market_cap": 739.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "REPL",
-    "name": "Rudrabhishek Enterprises Limited",
-    "order_count": 2,
-    "total_value_cr": 0.0,
-    "revenue_fy": 54.0,
-    "market_cap": 89.6,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "UNIDT",
-    "name": "United Drilling Tools Limited",
-    "order_count": 5,
-    "total_value_cr": 0.0,
-    "revenue_fy": 145.0,
-    "market_cap": 330.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "SAATVIKGL",
-    "name": "Saatvik Green Energy Limited",
-    "order_count": 3,
-    "total_value_cr": 0.0,
-    "revenue_fy": 1953.0,
-    "market_cap": 5500.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "CYIENT",
-    "name": "Cyient Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 2591.0,
-    "market_cap": 15990.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "CESC",
-    "name": "CESC Limited",
-    "order_count": 3,
-    "total_value_cr": 0.0,
-    "revenue_fy": 10031.0,
-    "market_cap": 16546.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "ZAGGLE",
-    "name": "Zaggle Prepaid Ocean Services Limited",
-    "order_count": 6,
-    "total_value_cr": 0.0,
-    "revenue_fy": 2019.0,
-    "market_cap": 2235.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "WAAREERTL",
-    "name": "Waaree Renewable Technologies Limited",
-    "order_count": 9,
-    "total_value_cr": 0.0,
-    "revenue_fy": 3216.0,
-    "market_cap": 7466.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "KSB",
-    "name": "Ksb Limited",
-    "order_count": 3,
-    "total_value_cr": 0.0,
-    "revenue_fy": 2849.0,
-    "market_cap": 11073.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "HCL-INSYS",
-    "name": "HCL Infosystems Limited",
-    "order_count": 1,
-    "total_value_cr": 138.51,
-    "revenue_fy": 0.0,
-    "market_cap": 352.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "ACMESOLAR",
-    "name": "Acme Solar Holdings Limited",
-    "order_count": 4,
-    "total_value_cr": 0.0,
-    "revenue_fy": 8875.0,
-    "market_cap": 28423.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "INNOVISION",
-    "name": "Innovision Limited",
-    "order_count": 5,
-    "total_value_cr": 0.0,
-    "revenue_fy": 1119.0,
-    "market_cap": 530.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "JNKINDIA",
-    "name": "JNK India Limited",
-    "order_count": 2,
-    "total_value_cr": 0.0,
-    "revenue_fy": 814.0,
-    "market_cap": 1798.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "WEWIN",
-    "name": "WE WIN LIMITED",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 101.0,
-    "market_cap": 42.7,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "POWERICA",
-    "name": "Powerica Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 2861.0,
-    "market_cap": 5666.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "GIPCL",
-    "name": "Gujarat Industries Power Company Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 1729.0,
-    "market_cap": 2344.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "BDL",
-    "name": "Bharat Dynamics Limited",
-    "order_count": 2,
-    "total_value_cr": 0.0,
-    "revenue_fy": 3283.0,
-    "market_cap": 41891.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "EIEL",
-    "name": "Enviro Infra Engineers Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 1079.0,
-    "market_cap": 3010.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "NAVKARCORP",
-    "name": "Navkar Corporation Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 801.0,
-    "market_cap": 1260.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "SIGNPOST",
-    "name": "Signpost India Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 591.0,
-    "market_cap": 1118.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "AARON",
-    "name": "Aaron Industries Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 102.0,
-    "market_cap": 288.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "IRCON",
-    "name": "Ircon International Limited",
-    "order_count": 2,
-    "total_value_cr": 0.0,
-    "revenue_fy": 8854.0,
-    "market_cap": 10090.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "UNIVASTU",
-    "name": "Univastu India Limited",
-    "order_count": 3,
-    "total_value_cr": 0.0,
-    "revenue_fy": 401.0,
-    "market_cap": 502.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "AZAD",
-    "name": "Azad Engineering Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 672.0,
-    "market_cap": 17482.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "AVANTEL",
-    "name": "Avantel Limited",
-    "order_count": 3,
-    "total_value_cr": 0.0,
-    "revenue_fy": 258.0,
-    "market_cap": 4016.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "JASH",
-    "name": "Jash Engineering Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 512.0,
-    "market_cap": 3524.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "S&SPOWER",
-    "name": "S&S Power Switchgears Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 4.19,
-    "market_cap": 315.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "INTERARCH",
-    "name": "Interarch Building Solutions Limited",
-    "order_count": 3,
-    "total_value_cr": 0.0,
-    "revenue_fy": 1991.0,
-    "market_cap": 2713.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "WELENT",
-    "name": "Welspun Enterprises Limited",
-    "order_count": 2,
-    "total_value_cr": 0.0,
-    "revenue_fy": 2851.0,
-    "market_cap": 9359.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "SWASTIKAIN",
-    "name": "Swastika Infra Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 503.0,
-    "market_cap": 648.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "SOLEX",
-    "name": "Solex Energy Limited",
-    "order_count": 3,
-    "total_value_cr": 0.0,
-    "revenue_fy": 1670.0,
-    "market_cap": 675.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "BCPL",
-    "name": "BCPL Railway Infrastructure Limited",
-    "order_count": 2,
-    "total_value_cr": 0.0,
-    "revenue_fy": 77.76,
-    "market_cap": 107.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "ABINFRA",
-    "name": "A B Infrabuild Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 309.0,
-    "market_cap": 940.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "SICALLOG",
-    "name": "Sical Logistics Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 203.0,
-    "market_cap": 675.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "KNACK",
-    "name": "Knack Packaging Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 810.0,
-    "market_cap": 2383.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "TARIL",
-    "name": "Transformers And Rectifiers (India) Limited",
-    "order_count": 2,
-    "total_value_cr": 0.0,
-    "revenue_fy": 2725.0,
-    "market_cap": 8702.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "LASERPOWER",
-    "name": "Laser Power & Infra Limited",
-    "order_count": 2,
-    "total_value_cr": 0.0,
-    "revenue_fy": 2326.0,
-    "market_cap": 2821.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "HEGAM",
-    "name": "HEG Advanced Materials Limited",
-    "order_count": 3,
-    "total_value_cr": 0.0,
-    "revenue_fy": 1270.0,
-    "market_cap": 11947.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "TDPOWERSYS",
-    "name": "TD Power Systems Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 2414.0,
-    "market_cap": 21037.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "STLTECH",
-    "name": "Sterlite Technologies Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 3672.0,
-    "market_cap": 30081.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "NECCLTD",
-    "name": "North Eastern Carrying Corporation Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 320.0,
-    "market_cap": 270.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "ALMONDZ",
-    "name": "Almondz Global Securities Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 68.81,
-    "market_cap": 327.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "IDEAFORGE",
-    "name": "Ideaforge Technology Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 332.0,
-    "market_cap": 4622.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "CEIGALL",
-    "name": "Ceigall India Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 4140.0,
-    "market_cap": 6793.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "ELLEN",
-    "name": "Ellenbarrie Industrial Gases Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 382.0,
-    "market_cap": 3820.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "VIKRAMSOLR",
-    "name": "Vikram Solar Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 5168.0,
-    "market_cap": 5762.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "KSOLVES",
-    "name": "Ksolves India Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 160.0,
-    "market_cap": 486.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "RCF",
-    "name": "Rashtriya Chemicals and Fertilizers Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 18466.0,
-    "market_cap": 5482.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "GMRAIRPORT",
-    "name": "GMR AIRPORTS LIMITED",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 5181.0,
-    "market_cap": 102687.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "GHCL",
-    "name": "GHCL Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 3129.0,
-    "market_cap": 4333.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "PROSTARM",
-    "name": "Prostarm Info Systems Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 458.0,
-    "market_cap": 791.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "GLOBAL",
-    "name": "Global Education Limited",
-    "order_count": 2,
-    "total_value_cr": 0.0,
-    "revenue_fy": 90.0,
-    "market_cap": 854.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "WAAREEENER",
-    "name": "Waaree Energies Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 23838.0,
-    "market_cap": 68441.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "ONWARDTEC",
-    "name": "Onward Technologies Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 446.0,
-    "market_cap": 837.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "PIGL",
-    "name": "Power & Instrumentation (Gujarat) Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 201.0,
-    "market_cap": 186.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "ZODIAC",
-    "name": "Zodiac Energy Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 655.0,
-    "market_cap": 285.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "CPL",
-    "name": "Captain Polyplast Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 455.0,
-    "market_cap": 363.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "JISLDVREQS",
-    "name": "Jain Irrigation Systems Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": null,
-    "market_cap": 34.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "JISLJALEQS",
-    "name": "Jain Irrigation Systems Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 3347.0,
-    "market_cap": 1794.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "SBGLP",
-    "name": "Suratwwala Business Group Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 103.0,
-    "market_cap": 366.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "KAVDEFENCE",
-    "name": "Kavveri Defence & Wireless Technologies Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 4.02,
-    "market_cap": 427.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "FOCUS",
-    "name": "Focus Lighting and Fixtures Limited",
-    "order_count": 2,
-    "total_value_cr": 0.0,
-    "revenue_fy": 196.0,
-    "market_cap": 431.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "544524",
-    "name": "JD Cables Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 411.0,
-    "market_cap": 315.0,
-    "orders_pct_revenue": null
-  },
-  {
     "code": "CUPID",
     "name": "Cupid Ltd",
     "order_count": 1,
@@ -1899,111 +1881,12 @@
     "orders_pct_revenue": null
   },
   {
-    "code": "UDS",
-    "name": "Updater Services Ltd",
+    "code": "OMPOWER",
+    "name": "Om Power Transmission Ltd",
     "order_count": 1,
     "total_value_cr": 0.0,
-    "revenue_fy": 1861.0,
-    "market_cap": 1525.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "539895",
-    "name": "Spice Lounge Food Works Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 5.48,
-    "market_cap": 1393.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "FINCABLES",
-    "name": "Finolex Cables Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 7832.0,
-    "market_cap": 18266.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "544189",
-    "name": "Sattrix Information Security Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 67.36,
-    "market_cap": 257.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "HAZOOR",
-    "name": "Hazoor Multi Projects Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 443.0,
-    "market_cap": 383.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "544387",
-    "name": "Desco Infratech Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 152.0,
-    "market_cap": 115.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "543806",
-    "name": "ITCONS E-Solutions Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 111.0,
-    "market_cap": 176.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "523373",
-    "name": "Mini Diamonds (India) Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 728.0,
-    "market_cap": 119.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "EMCURE",
-    "name": "Emcure Pharmaceuticals Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 6005.0,
-    "market_cap": 41242.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "544047",
-    "name": "Siyaram Recycling Industries Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 380.0,
-    "market_cap": 70.2,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "544852",
-    "name": "Oneindig Technologies Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 99.52,
-    "market_cap": 146.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "DYNAMIC",
-    "name": "Dynamic Services & Security Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 494.0,
-    "market_cap": 247.0,
+    "revenue_fy": 528.0,
+    "market_cap": 487.0,
     "orders_pct_revenue": null
   },
   {
@@ -2013,15 +1896,6 @@
     "total_value_cr": 0.0,
     "revenue_fy": 9435.0,
     "market_cap": 18525.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "539697",
-    "name": "Hiliks Technologies Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 48.11,
-    "market_cap": 126.0,
     "orders_pct_revenue": null
   },
   {
@@ -2043,30 +1917,12 @@
     "orders_pct_revenue": null
   },
   {
-    "code": "544669",
-    "name": "Admach Systems Ltd",
+    "code": "UNIDT",
+    "name": "United Drilling Tools Ltd",
     "order_count": 1,
     "total_value_cr": 0.0,
-    "revenue_fy": 83.0,
-    "market_cap": 394.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "538742",
-    "name": "Panabyte Technologies Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 6.35,
-    "market_cap": 9.67,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "544616",
-    "name": "Gallard Steel Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 63.97,
-    "market_cap": 142.0,
+    "revenue_fy": 145.0,
+    "market_cap": 330.0,
     "orders_pct_revenue": null
   },
   {
@@ -2079,24 +1935,6 @@
     "orders_pct_revenue": null
   },
   {
-    "code": "VGINFOTECH",
-    "name": "Virtual Galaxy Infotech Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 201.0,
-    "market_cap": 249.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "SYMBIOTEC",
-    "name": "Symbiotec Pharmalab Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 845.0,
-    "market_cap": 10550.0,
-    "orders_pct_revenue": null
-  },
-  {
     "code": "HGINFRA",
     "name": "H.G. Infra Engineering Ltd",
     "order_count": 1,
@@ -2106,21 +1944,12 @@
     "orders_pct_revenue": null
   },
   {
-    "code": "544498",
-    "name": "Oval Projects Engineering Ltd",
+    "code": "SAATVIKGL",
+    "name": "Saatvik Green Energy Ltd",
     "order_count": 1,
     "total_value_cr": 0.0,
-    "revenue_fy": 163.0,
-    "market_cap": 90.1,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "NIYATILEAS",
-    "name": "Veerhealth Care Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 71.3,
-    "market_cap": 131.0,
+    "revenue_fy": 1953.0,
+    "market_cap": 5500.0,
     "orders_pct_revenue": null
   },
   {
@@ -2142,42 +1971,6 @@
     "orders_pct_revenue": null
   },
   {
-    "code": "VIPIND",
-    "name": "V I P Industries Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 1920.0,
-    "market_cap": 3233.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "DNAMEDIA",
-    "name": "Diligent Media Corporation Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 6.2,
-    "market_cap": 25.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "524727",
-    "name": "Span Divergent Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 1.01,
-    "market_cap": 22.1,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "522001",
-    "name": "Cranex Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 58.03,
-    "market_cap": 90.3,
-    "orders_pct_revenue": null
-  },
-  {
     "code": "544710",
     "name": "Accord Transformer & Switchgear Ltd",
     "order_count": 1,
@@ -2187,30 +1980,12 @@
     "orders_pct_revenue": null
   },
   {
-    "code": "531550",
-    "name": "Jhaveri Credits & Capital Ltd",
+    "code": "CESC",
+    "name": "CESC Ltd",
     "order_count": 1,
     "total_value_cr": 0.0,
-    "revenue_fy": 80.51,
-    "market_cap": 182.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "CRYSTALCP",
-    "name": "Crystal Crop Protection Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 3089.0,
-    "market_cap": 3947.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "544313",
-    "name": "Nacdac Infrastructure Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 63.83,
-    "market_cap": 20.6,
+    "revenue_fy": 10031.0,
+    "market_cap": 16546.0,
     "orders_pct_revenue": null
   },
   {
@@ -2223,39 +1998,12 @@
     "orders_pct_revenue": null
   },
   {
-    "code": "544559",
-    "name": "Om Metallogic Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 138.0,
-    "market_cap": 39.2,
-    "orders_pct_revenue": null
-  },
-  {
     "code": "CANARYS",
     "name": "Canarys Automations Ltd",
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 105.0,
     "market_cap": 117.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "PATILAUTOM",
-    "name": "Patil Automation Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 180.0,
-    "market_cap": 650.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "VALECHAENG",
-    "name": "Valecha Engineering Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 16.3,
-    "market_cap": 43.3,
     "orders_pct_revenue": null
   },
   {
@@ -2304,48 +2052,21 @@
     "orders_pct_revenue": null
   },
   {
-    "code": "544675",
-    "name": "Gabion Technologies India Ltd",
+    "code": "MARINE",
+    "name": "Marine Electricals (India) Ltd",
     "order_count": 1,
     "total_value_cr": 0.0,
-    "revenue_fy": 143.0,
-    "market_cap": 138.0,
+    "revenue_fy": 1030.0,
+    "market_cap": 6461.0,
     "orders_pct_revenue": null
   },
   {
-    "code": "FAALCON",
-    "name": "Faalcon Concepts Ltd",
+    "code": "BEML",
+    "name": "BEML Ltd",
     "order_count": 1,
     "total_value_cr": 0.0,
-    "revenue_fy": 32.89,
-    "market_cap": 37.6,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "544565",
-    "name": "Valplast Technologies Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 102.0,
-    "market_cap": 66.5,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "531297",
-    "name": "Artefact Projects Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 34.4,
-    "market_cap": 35.6,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "544555",
-    "name": "Ameenji Rubber Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 128.0,
-    "market_cap": 270.0,
+    "revenue_fy": 4889.0,
+    "market_cap": 19606.0,
     "orders_pct_revenue": null
   },
   {
@@ -2358,183 +2079,48 @@
     "orders_pct_revenue": null
   },
   {
-    "code": "SAHAJSOLAR",
-    "name": "Sahaj Solar Ltd",
+    "code": "WAAREERTL",
+    "name": "Waaree Renewable Technologies Ltd",
     "order_count": 1,
     "total_value_cr": 0.0,
-    "revenue_fy": 419.0,
-    "market_cap": 165.0,
+    "revenue_fy": 3216.0,
+    "market_cap": 7466.0,
     "orders_pct_revenue": null
   },
   {
-    "code": "BRAHMINFRA",
-    "name": "Brahmaputra Infrastructure Ltd",
+    "code": "ZAGGLE",
+    "name": "Zaggle Prepaid Ocean Services Ltd",
     "order_count": 1,
     "total_value_cr": 0.0,
-    "revenue_fy": 388.0,
-    "market_cap": 402.0,
+    "revenue_fy": 2019.0,
+    "market_cap": 2235.0,
     "orders_pct_revenue": null
   },
   {
-    "code": "540786",
-    "name": "Sharika Enterprises Ltd",
+    "code": "KSB",
+    "name": "KSB Ltd",
     "order_count": 1,
     "total_value_cr": 0.0,
-    "revenue_fy": 78.55,
-    "market_cap": 103.0,
+    "revenue_fy": 2849.0,
+    "market_cap": 11073.0,
     "orders_pct_revenue": null
   },
   {
-    "code": "542377",
-    "name": "Aar Shyam (India) Investment Company Ltd",
+    "code": "RVNL",
+    "name": "Rail Vikas Nigam Ltd",
     "order_count": 1,
     "total_value_cr": 0.0,
-    "revenue_fy": 0.08,
-    "market_cap": 38.7,
+    "revenue_fy": 20118.0,
+    "market_cap": 39042.0,
     "orders_pct_revenue": null
   },
   {
-    "code": "544711",
-    "name": "Kiaasa Retail Ltd",
+    "code": "HCL-INSYS",
+    "name": "HCL Infosystems Ltd",
     "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 146.0,
-    "market_cap": 98.7,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "RILINFRA",
-    "name": "Rachana Infrastructure Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 130.0,
-    "market_cap": 62.9,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "PVSL",
-    "name": "Popular Vehicles & Services Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 3570.0,
-    "market_cap": 611.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "CMPDI",
-    "name": "Central Mine Planning & Design Institute Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 2430.0,
-    "market_cap": 13899.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "531319",
-    "name": "Maruti Global Industries Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 41.07,
-    "market_cap": 22.2,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "544859",
-    "name": "G V Electricals Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 156.0,
-    "market_cap": 97.6,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "ACSTECH",
-    "name": "ACS Technologies Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 265.0,
-    "market_cap": 576.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "538401",
-    "name": "Maestros Electronics & Telecommun. Systems Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 47.94,
-    "market_cap": 98.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "PRESSTONIC",
-    "name": "Presstonic Engineering Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 57.09,
-    "market_cap": 57.9,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "ARKADE",
-    "name": "Arkade Developers Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 687.0,
-    "market_cap": 2333.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "544797",
-    "name": "Leapfrog Engineering Services Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 178.0,
-    "market_cap": 216.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "544811",
-    "name": "Kratikal Tech Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 33.56,
-    "market_cap": 189.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "MAYASHEEL",
-    "name": "Mayasheel Ventures Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 167.0,
-    "market_cap": 63.8,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "538521",
-    "name": "Yaan Enterprises Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 73.68,
-    "market_cap": 68.2,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "544924",
-    "name": "Raksan Transformers Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 363.0,
-    "market_cap": 354.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "511549",
-    "name": "Morarka Finance Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 1.24,
-    "market_cap": 27.7,
+    "total_value_cr": 138.51,
+    "revenue_fy": 0.0,
+    "market_cap": 352.0,
     "orders_pct_revenue": null
   },
   {
@@ -2544,15 +2130,6 @@
     "total_value_cr": 0.0,
     "revenue_fy": 2.06,
     "market_cap": 5.38,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "526570",
-    "name": "Midwest Energy Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 32.47,
-    "market_cap": 4012.0,
     "orders_pct_revenue": null
   },
   {
@@ -2574,30 +2151,12 @@
     "orders_pct_revenue": null
   },
   {
-    "code": "545020",
-    "name": "Vectras Enprocon Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 120.0,
-    "market_cap": 198.0,
-    "orders_pct_revenue": null
-  },
-  {
     "code": "CEATLTD",
     "name": "CEAT Ltd",
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 16704.0,
     "market_cap": 15029.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "544561",
-    "name": "Chiraharit Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 53.72,
-    "market_cap": 51.6,
     "orders_pct_revenue": null
   },
   {
@@ -2610,30 +2169,12 @@
     "orders_pct_revenue": null
   },
   {
-    "code": "526081",
-    "name": "SC Agrotech Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 164.0,
-    "market_cap": 886.0,
-    "orders_pct_revenue": null
-  },
-  {
     "code": "541228",
     "name": "Taylormade Renewables Ltd",
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 31.77,
     "market_cap": 67.9,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "DHABRIYA",
-    "name": "Dhabriya Polywood Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 159.0,
-    "market_cap": 526.0,
     "orders_pct_revenue": null
   },
   {
@@ -2646,12 +2187,12 @@
     "orders_pct_revenue": null
   },
   {
-    "code": "RADAAN",
-    "name": "Radaan Mediaworks (I) Ltd",
+    "code": "ACMESOLAR",
+    "name": "ACME Solar Holdings Ltd",
     "order_count": 1,
     "total_value_cr": 0.0,
-    "revenue_fy": 7.31,
-    "market_cap": 13.3,
+    "revenue_fy": 8875.0,
+    "market_cap": 28423.0,
     "orders_pct_revenue": null
   },
   {
@@ -2664,39 +2205,30 @@
     "orders_pct_revenue": null
   },
   {
+    "code": "MARKOLINES",
+    "name": "Markolines Pavement Technologies Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.0,
+    "revenue_fy": 313.0,
+    "market_cap": 360.0,
+    "orders_pct_revenue": null
+  },
+  {
+    "code": "INNOVISION",
+    "name": "Innovision Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.0,
+    "revenue_fy": 1119.0,
+    "market_cap": 530.0,
+    "orders_pct_revenue": null
+  },
+  {
     "code": "523489",
     "name": "Chennai Meenakshi Multispeciality Hospital Ltd",
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 36.15,
     "market_cap": 28.5,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "544304",
-    "name": "Jungle Camps India Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 10.41,
-    "market_cap": 63.5,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "CGVAK",
-    "name": "CG-VAK Software & Exports Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 58.0,
-    "market_cap": 71.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "544682",
-    "name": "GRE Renew Enertech Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 207.0,
-    "market_cap": 270.0,
     "orders_pct_revenue": null
   },
   {
@@ -2712,63 +2244,18 @@
     "code": "KESORAMIND",
     "name": "Kesoram Industries Ltd",
     "order_count": 1,
-    "total_value_cr": 0.0,
+    "total_value_cr": 9.55,
     "revenue_fy": 0.0,
     "market_cap": 396.0,
     "orders_pct_revenue": null
   },
   {
-    "code": "TECHD",
-    "name": "TechD Cybersecurity Ltd",
+    "code": "JNKINDIA",
+    "name": "JNK India Ltd",
     "order_count": 1,
     "total_value_cr": 0.0,
-    "revenue_fy": 73.0,
-    "market_cap": 479.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "544458",
-    "name": "Shree Refrigerations Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 196.0,
-    "market_cap": 1010.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "APCOTEXIND",
-    "name": "Apcotex Industries Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 1754.0,
-    "market_cap": 2685.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "ARABIAN",
-    "name": "Arabian Petroleum Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 473.0,
-    "market_cap": 162.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "544291",
-    "name": "Rajesh Power Services Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 1919.0,
-    "market_cap": 1381.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "BODHTREE",
-    "name": "Datakosa Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 18.1,
-    "market_cap": 38.0,
+    "revenue_fy": 814.0,
+    "market_cap": 1798.0,
     "orders_pct_revenue": null
   },
   {
@@ -2781,39 +2268,12 @@
     "orders_pct_revenue": null
   },
   {
-    "code": "538713",
-    "name": "Atishay Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 52.56,
-    "market_cap": 107.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "504076",
-    "name": "Jyoti Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 278.0,
-    "market_cap": 132.0,
-    "orders_pct_revenue": null
-  },
-  {
     "code": "544500",
     "name": "Abril Paper Tech Ltd",
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 52.24,
-    "market_cap": 24.8,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "530595",
-    "name": "TeleCanor Global Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 18.54,
-    "market_cap": 23.0,
+    "market_cap": 24.7,
     "orders_pct_revenue": null
   },
   {
@@ -2826,24 +2286,6 @@
     "orders_pct_revenue": null
   },
   {
-    "code": "543963",
-    "name": "Shelter Pharma Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 84.97,
-    "market_cap": 77.4,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "EPIGRAL",
-    "name": "Epigral Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 2785.0,
-    "market_cap": 4216.0,
-    "orders_pct_revenue": null
-  },
-  {
     "code": "SNOWMAN",
     "name": "Snowman Logistics Ltd",
     "order_count": 1,
@@ -2853,30 +2295,12 @@
     "orders_pct_revenue": null
   },
   {
-    "code": "ORIRAIL",
-    "name": "Oriental Rail Infrastructure Ltd",
+    "code": "MSTCLTD",
+    "name": "MSTC Ltd",
     "order_count": 1,
     "total_value_cr": 0.0,
-    "revenue_fy": 159.0,
-    "market_cap": 767.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "ACCELYA",
-    "name": "Accelya Solutions India Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 531.0,
-    "market_cap": 1426.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "MIEL",
-    "name": "Manglam Infra & Engineering Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 34.87,
-    "market_cap": 25.0,
+    "revenue_fy": 411.0,
+    "market_cap": 4411.0,
     "orders_pct_revenue": null
   },
   {
@@ -2889,39 +2313,12 @@
     "orders_pct_revenue": null
   },
   {
-    "code": "SCHAEFFLER",
-    "name": "Schaeffler India Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 10837.0,
-    "market_cap": 57443.0,
-    "orders_pct_revenue": null
-  },
-  {
     "code": "KOTIC",
     "name": "Kothari Industrial Corporation Ltd",
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 204.0,
     "market_cap": 1169.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "539522",
-    "name": "Grovy India Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 64.36,
-    "market_cap": 92.6,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "543928",
-    "name": "Cosmic CRF Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 325.0,
-    "market_cap": 1080.0,
     "orders_pct_revenue": null
   },
   {
@@ -2934,75 +2331,21 @@
     "orders_pct_revenue": null
   },
   {
-    "code": "544190",
-    "name": "3C IT Solutions & Telecoms (India) Ltd",
+    "code": "WEWIN",
+    "name": "We Win Ltd",
     "order_count": 1,
     "total_value_cr": 0.0,
-    "revenue_fy": 79.95,
-    "market_cap": 11.4,
+    "revenue_fy": 101.0,
+    "market_cap": 42.7,
     "orders_pct_revenue": null
   },
   {
-    "code": "WATERBASE",
-    "name": "Waterbase Ltd",
+    "code": "POWERICA",
+    "name": "Powerica Ltd",
     "order_count": 1,
     "total_value_cr": 0.0,
-    "revenue_fy": 397.0,
-    "market_cap": 169.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "531676",
-    "name": "Emrock Corporation Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 4.73,
-    "market_cap": 735.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "544746",
-    "name": "Safety Controls & Devices Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 132.0,
-    "market_cap": 139.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "544964",
-    "name": "Acme Universal Safezone 9 Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 204.0,
-    "market_cap": 211.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "TROM",
-    "name": "Trom Industries Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 161.0,
-    "market_cap": 46.5,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "544684",
-    "name": "Digilogic Systems Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 92.0,
-    "market_cap": 526.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "544426",
-    "name": "Icon Facilitators Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 67.25,
-    "market_cap": 40.1,
+    "revenue_fy": 2861.0,
+    "market_cap": 5666.0,
     "orders_pct_revenue": null
   },
   {
@@ -3033,57 +2376,12 @@
     "orders_pct_revenue": null
   },
   {
-    "code": "AGARWALTUF",
-    "name": "Agarwal Toughened Glass India Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 115.0,
-    "market_cap": 378.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "539219",
-    "name": "Mauria Udyog Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 388.0,
-    "market_cap": 88.4,
-    "orders_pct_revenue": null
-  },
-  {
     "code": "DHARMAJ",
     "name": "Dharmaj Crop Guard Ltd",
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 1140.0,
     "market_cap": 852.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "533285",
-    "name": "RDB Infrastructure and Power Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 91.0,
-    "market_cap": 261.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "PANCHMAHQ",
-    "name": "Panchmahal Steel Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 405.0,
-    "market_cap": 456.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "543997",
-    "name": "Organic Recycling Systems Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 56.84,
-    "market_cap": 359.0,
     "orders_pct_revenue": null
   },
   {
@@ -3096,15 +2394,6 @@
     "orders_pct_revenue": null
   },
   {
-    "code": "PRAXIS",
-    "name": "Praxis Home Retail Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 103.0,
-    "market_cap": 118.0,
-    "orders_pct_revenue": null
-  },
-  {
     "code": "REGAAL",
     "name": "Regaal Resources Ltd",
     "order_count": 1,
@@ -3114,21 +2403,12 @@
     "orders_pct_revenue": null
   },
   {
-    "code": "POSITRON",
-    "name": "Positron Energy Ltd",
+    "code": "PTCIL",
+    "name": "PTC Industries Ltd",
     "order_count": 1,
     "total_value_cr": 0.0,
-    "revenue_fy": 592.0,
-    "market_cap": 188.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "BHARATCOAL",
-    "name": "Bharat Coking Coal Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 14752.0,
-    "market_cap": 13915.0,
+    "revenue_fy": 408.0,
+    "market_cap": 39555.0,
     "orders_pct_revenue": null
   },
   {
@@ -3168,15 +2448,6 @@
     "orders_pct_revenue": null
   },
   {
-    "code": "TAMBOLIIN",
-    "name": "Tamboli Industries Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 2.46,
-    "market_cap": 321.0,
-    "orders_pct_revenue": null
-  },
-  {
     "code": "514446",
     "name": "LS Industries Ltd",
     "order_count": 1,
@@ -3186,30 +2457,12 @@
     "orders_pct_revenue": null
   },
   {
-    "code": "544741",
-    "name": "Highness Microelectronics Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 20.78,
-    "market_cap": 176.0,
-    "orders_pct_revenue": null
-  },
-  {
     "code": "AONESTEELS",
     "name": "A-One Steels India Ltd",
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 3403.0,
     "market_cap": 4249.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "EMKAY",
-    "name": "Emkay Global Financial Services Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 448.0,
-    "market_cap": 669.0,
     "orders_pct_revenue": null
   }
 ]
