@@ -1,22 +1,7 @@
 {
- "generated_at": "2026-12-15T17:23:38+05:30",
+ "generated_at": "2026-12-16T04:29:57+05:30",
  "source": "quotes",
  "rows": [
-  {
-   "symbol": "541299",
-   "exchange": "BSE",
-   "last": 7.62,
-   "pct_change": 19.06,
-   "open": 6.3,
-   "high": 7.62,
-   "low": 6.3,
-   "prev_close": 6.4,
-   "vwap_pos": null,
-   "range_pos": 100.0,
-   "volume": 32000,
-   "pead_score": 53.8,
-   "pead_category": "HIGH"
-  },
   {
    "symbol": "532113",
    "exchange": "BSE",
@@ -121,6 +106,21 @@
    "volume": null,
    "pead_score": null,
    "pead_category": null
+  },
+  {
+   "symbol": "523782",
+   "exchange": "BSE",
+   "last": 10.14,
+   "pct_change": -13.41,
+   "open": 12.19,
+   "high": 12.19,
+   "low": 10.05,
+   "prev_close": 11.71,
+   "vwap_pos": null,
+   "range_pos": 4.0,
+   "volume": 36000,
+   "pead_score": 41.8,
+   "pead_category": "MEDIUM"
   },
   {
    "symbol": "531910",
@@ -228,6 +228,21 @@
    "pead_category": null
   },
   {
+   "symbol": "543464",
+   "exchange": "BSE",
+   "last": 35.23,
+   "pct_change": 5.1,
+   "open": 34.9,
+   "high": 36.0,
+   "low": 34.6,
+   "prev_close": 33.52,
+   "vwap_pos": null,
+   "range_pos": 45.0,
+   "volume": 37000,
+   "pead_score": 97.5,
+   "pead_category": "HIGH"
+  },
+  {
    "symbol": "TIERAMET",
    "exchange": "BSE",
    "last": 257.5,
@@ -240,21 +255,6 @@
    "range_pos": null,
    "volume": null,
    "pead_score": 97.3,
-   "pead_category": "HIGH"
-  },
-  {
-   "symbol": "544686",
-   "exchange": "BSE",
-   "last": 235.3,
-   "pct_change": 6.35,
-   "open": 221.0,
-   "high": 237.5,
-   "low": 213.0,
-   "prev_close": 221.25,
-   "vwap_pos": null,
-   "range_pos": 91.0,
-   "volume": 18000,
-   "pead_score": 81.6,
    "pead_category": "HIGH"
   },
   {
@@ -423,21 +423,6 @@
    "pead_category": null
   },
   {
-   "symbol": "543464",
-   "exchange": "BSE",
-   "last": 33.52,
-   "pct_change": -2.13,
-   "open": 34.15,
-   "high": 34.72,
-   "low": 33.28,
-   "prev_close": 34.25,
-   "vwap_pos": null,
-   "range_pos": 17.0,
-   "volume": null,
-   "pead_score": 97.5,
-   "pead_category": "HIGH"
-  },
-  {
    "symbol": "543239",
    "exchange": "BSE",
    "last": 73.0,
@@ -588,6 +573,21 @@
    "pead_category": "HIGH"
   },
   {
+   "symbol": "JKSHAH",
+   "exchange": "BSE",
+   "last": 157.6,
+   "pct_change": -5.85,
+   "open": 167.0,
+   "high": 169.0,
+   "low": 156.0,
+   "prev_close": 167.4,
+   "vwap_pos": null,
+   "range_pos": 12.0,
+   "volume": 432000000,
+   "pead_score": 50.0,
+   "pead_category": "LOW"
+  },
+  {
    "symbol": "IXIGO",
    "exchange": "BSE",
    "last": 171.85,
@@ -706,6 +706,21 @@
    "volume": null,
    "pead_score": null,
    "pead_category": null
+  },
+  {
+   "symbol": "526799",
+   "exchange": "BSE",
+   "last": 12.09,
+   "pct_change": 2.46,
+   "open": 12.09,
+   "high": 12.09,
+   "low": 12.09,
+   "prev_close": 11.8,
+   "vwap_pos": null,
+   "range_pos": null,
+   "volume": null,
+   "pead_score": 78.3,
+   "pead_category": "HIGH"
   },
   {
    "symbol": "531885",
@@ -1038,6 +1053,21 @@
    "pead_category": null
   },
   {
+   "symbol": "544686",
+   "exchange": "BSE",
+   "last": 231.5,
+   "pct_change": -1.61,
+   "open": 236.45,
+   "high": 237.0,
+   "low": 231.5,
+   "prev_close": 235.3,
+   "vwap_pos": null,
+   "range_pos": 0.0,
+   "volume": null,
+   "pead_score": 81.6,
+   "pead_category": "HIGH"
+  },
+  {
    "symbol": "526415",
    "exchange": "BSE",
    "last": 3.04,
@@ -1203,21 +1233,6 @@
    "pead_category": null
   },
   {
-   "symbol": "ABAN",
-   "exchange": "BSE",
-   "last": 13.91,
-   "pct_change": -3.47,
-   "open": 14.42,
-   "high": 14.48,
-   "low": 13.9,
-   "prev_close": 14.41,
-   "vwap_pos": null,
-   "range_pos": 2.0,
-   "volume": 16000,
-   "pead_score": 57.4,
-   "pead_category": "HIGH"
-  },
-  {
    "symbol": "HOLMARC",
    "exchange": "BSE",
    "last": 118.05,
@@ -1379,21 +1394,6 @@
    "vwap_pos": null,
    "range_pos": null,
    "volume": null,
-   "pead_score": null,
-   "pead_category": null
-  },
-  {
-   "symbol": "TATACOMM",
-   "exchange": "BSE",
-   "last": 1887.1,
-   "pct_change": 8.84,
-   "open": 1730.3,
-   "high": 1901.85,
-   "low": 1730.3,
-   "prev_close": 1733.9,
-   "vwap_pos": null,
-   "range_pos": 91.0,
-   "volume": 136000,
    "pead_score": null,
    "pead_category": null
   },
