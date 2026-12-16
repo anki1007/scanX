@@ -668,6 +668,12 @@
     "stage_date": "2026-10-14",
     "headlines": [
       {
+        "date": "16 Dec 2026",
+        "stage": "ANNOUNCED",
+        "text": "Intimation Regarding The Effective Date Of The Scheme Of Arrangement Between GE Power India Limited ('GEPIL' Or 'Demerged Company') And JSW Energy Limited ('Company' Or 'Resulting Company') And Their Respective Shareholders Under Sections 230 To 232 And Other Applicable Provisions Of The Companies A",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e875cf6f-aa4d-4ece-80ea-d28616da05bd.pdf"
+      },
+      {
         "date": "14 Oct 2026",
         "stage": "RECORD_DATE",
         "text": "Intimation Of Receipt Of Certified Copy Of Order Sanctioning The Scheme Of Arrangement Between GE Power India Limited ('GEPIL' Or 'Demerged Company') And JSW Energy Limited ('Company' Or 'Resulting Company') And Their Respective Shareholders Under Sections 230 To 232 And Other Applicable Provisions",
@@ -696,7 +702,7 @@
       {
         "date": "19 Sep 2026",
         "stage": "RECORD_DATE",
-        "text": "Fixation Of Record Date For The Purpose Of Scheme Of Arrangement For Demerger Of Amongst K M Sugar Mills Limited ('Demerged Company') And KM Spirits And Allied Industries Limited ('Resulting Company') And Their Respective Shareholders And Creditors for Demerger as per attachment. Demerger effective",
+        "text": "Fixation Of Record Date For The Purpose Of Scheme Of Arrangement For Demerger Of Amongst K M Sugar Mills Limited ('Demerged Company') And KM Spirits And Allied Industries Limited ('Resulting Company') And Their Respective Shareholders And Creditors Fixation Of Record Date For The Purpose Of Scheme O",
         "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=266c6fbc-9a01-4a8e-8e52-b4b4cc406cbd.pdf"
       }
     ]
@@ -1210,20 +1216,6 @@
         "stage": "ANNOUNCED",
         "text": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement arrangement between Race Eco chain Limited ( Demerged Company) and Geoeco Green energy limited (Resultant Company No.1) and Race Gateway Limited Announcement -\n    \n    21 Sep 2026",
         "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c9eb7cb7-48d6-4510-beaf-4b28c79a25b9.pdf"
-      }
-    ]
-  },
-  {
-    "code": "LUXIND",
-    "name": "Lux Industries Ltd",
-    "stage": "ANNOUNCED",
-    "stage_date": "2026-08-31",
-    "headlines": [
-      {
-        "date": "31 Aug 2026",
-        "stage": "ANNOUNCED",
-        "text": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement have considered and approved the Scheme of Arrangement amongst Lux Industries Limited ( Demerged Company), Lux and Cozi Limited (Resulting Company 1 Announcement -\n    \n    31 Aug 2026",
-        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=acc29ab8-7d54-4079-a0a3-57310e1a1ecd.pdf"
       }
     ]
   }

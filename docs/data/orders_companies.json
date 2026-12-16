@@ -405,6 +405,15 @@
     "orders_pct_revenue": 40.43
   },
   {
+    "code": "ATLANTAELE",
+    "name": "Atlanta Electricals Limited",
+    "order_count": 2,
+    "total_value_cr": 828.29,
+    "revenue_fy": 2076.0,
+    "market_cap": 10493.0,
+    "orders_pct_revenue": 39.9
+  },
+  {
     "code": "544856",
     "name": "Fusion Klassroom Edutech Limited",
     "order_count": 1,
@@ -538,15 +547,6 @@
     "revenue_fy": 534.0,
     "market_cap": 1998.0,
     "orders_pct_revenue": 25.92
-  },
-  {
-    "code": "ATLANTAELE",
-    "name": "Atlanta Electricals Limited",
-    "order_count": 1,
-    "total_value_cr": 523.21,
-    "revenue_fy": 2076.0,
-    "market_cap": 10493.0,
-    "orders_pct_revenue": 25.2
   },
   {
     "code": "LOKESHMACH",
@@ -891,15 +891,6 @@
     "orders_pct_revenue": 5.35
   },
   {
-    "code": "INDOTECH",
-    "name": "Indo Tech Transformers Limited",
-    "order_count": 1,
-    "total_value_cr": 47.48,
-    "revenue_fy": 902.0,
-    "market_cap": 2294.0,
-    "orders_pct_revenue": 5.26
-  },
-  {
     "code": "WALCHANNAG",
     "name": "Walchandnagar Industries Limited",
     "order_count": 1,
@@ -1175,7 +1166,7 @@
     "order_count": 1,
     "total_value_cr": 0.16,
     "revenue_fy": 27.42,
-    "market_cap": 11.4,
+    "market_cap": 11.5,
     "orders_pct_revenue": 0.58
   },
   {
@@ -1231,15 +1222,6 @@
     "revenue_fy": 6039.0,
     "market_cap": 125359.0,
     "orders_pct_revenue": 0.22
-  },
-  {
-    "code": "544584",
-    "name": "SK Minerals & Additives Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.6,
-    "revenue_fy": 318.0,
-    "market_cap": 540.0,
-    "orders_pct_revenue": 0.19
   },
   {
     "code": "MANIPALHOS",
@@ -1527,6 +1509,15 @@
     "total_value_cr": 0.0,
     "revenue_fy": 814.0,
     "market_cap": 1763.0,
+    "orders_pct_revenue": null
+  },
+  {
+    "code": "INDOTECH",
+    "name": "Indo Tech Transformers Limited",
+    "order_count": 1,
+    "total_value_cr": 0.0,
+    "revenue_fy": 902.0,
+    "market_cap": 2294.0,
     "orders_pct_revenue": null
   },
   {
@@ -1950,6 +1941,24 @@
     "total_value_cr": 0.0,
     "revenue_fy": 103.0,
     "market_cap": 353.0,
+    "orders_pct_revenue": null
+  },
+  {
+    "code": "544584",
+    "name": "SK Minerals & Additives Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.0,
+    "revenue_fy": 318.0,
+    "market_cap": 540.0,
+    "orders_pct_revenue": null
+  },
+  {
+    "code": "SPECIALITY",
+    "name": "Speciality Restaurants Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.0,
+    "revenue_fy": 492.0,
+    "market_cap": 613.0,
     "orders_pct_revenue": null
   },
   {
@@ -2795,7 +2804,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 7.31,
-    "market_cap": 13.0,
+    "market_cap": 12.9,
     "orders_pct_revenue": null
   },
   {
