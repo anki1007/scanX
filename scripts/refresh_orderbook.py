@@ -46,7 +46,15 @@ SCOPE_SECTORS = ("Capital Goods", "Construction")
 #: is the pages' own grouping from one run and misses companies (Modern
 #: Insulators among 44 such), so the bundles' classification is read as well.
 SCOPE_GROUPS = ("Electrical Equipment", "Industrial Products", "Construction",
-                "Capital Goods", "Aerospace & Defense", "Industrial Manufacturing")
+                "Capital Goods", "Aerospace & Defense", "Industrial Manufacturing",
+                # order-driven businesses outside engineering: e-bus and
+                # railway makers (Olectra), IT services, telecom/power EPC,
+                # ports, defence electronics, medical-equipment tenders
+                "Automobiles", "Agricultural, Commercial & Construction Vehicles",
+                "Auto Components", "IT - Services", "IT - Software", "IT - Hardware",
+                "Telecom - Services", "Telecom - Equipment & Accessories", "Power",
+                "Transport Infrastructure", "Commercial Services & Supplies",
+                "Healthcare Equipment & Supplies", "Other Utilities")
 
 
 def _atomic(path: Path, text: str) -> None:
@@ -117,6 +125,27 @@ def scope(mcap_floor: float) -> list:
     for _, c in sorted(extra, reverse=True):
         add(c)
     return codes
+
+
+
+def _merge_published(store: dict) -> int:
+    """Add documents another run already pushed. The CI publishers replace
+    files rather than merge them, so a run that started from an older copy
+    would drop whatever was read meanwhile (31 companies vanished that way)."""
+    import subprocess
+    try:
+        subprocess.run(["git", "fetch", "-q", "origin", "main"], cwd=ROOT, timeout=120, check=True)
+        txt = subprocess.run(["git", "show", "origin/main:docs/data/orderbook_docs.json"], cwd=ROOT,
+                             capture_output=True, timeout=120, check=True).stdout
+        theirs = json.loads(txt.decode("utf-8"))
+    except Exception:  # noqa: BLE001 - offline or no remote: nothing to merge
+        return 0
+    added = 0
+    for url, f in theirs.items():
+        if url not in store:
+            store[url] = f
+            added += 1
+    return added
 
 
 def bse_filings(code: str, sid=None) -> list:
@@ -260,6 +289,11 @@ def main(argv=None) -> int:
                 print(f"  {code}: could not read {url.rsplit('/', 1)[-1]} ({type(e).__name__})")
         if new:
             print(f"  [{i}/{len(codes)}] {code}: read {new} new filing(s)")
+        _atomic(DOCS, json.dumps(seen_docs, separators=(",", ":")))
+
+    merged = _merge_published(seen_docs)
+    if merged:
+        print(f"[orderbook] merged {merged} documents another run had published")
         _atomic(DOCS, json.dumps(seen_docs, separators=(",", ":")))
 
     # board: every company with at least one figure, from the whole cache
