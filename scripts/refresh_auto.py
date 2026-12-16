@@ -46,7 +46,7 @@ sys.path.insert(0, str(ROOT))
 IST = timezone(timedelta(hours=5, minutes=30))
 URL = ("https://vahan.parivahan.gov.in/vahan4dashboard/vahan/view/reportview.xhtml")
 FORM = "masterLayout_formlogin"
-REFRESH_BTN = "j_idt67"
+REFRESH_BTN = "j_idt65"         # fallback only: the id is read off the page (it was j_idt67 until Dec 2026)
 REFRESH_RENDER = "VhCatg norms fuel VhClass combTablePnl groupingTable msg vhCatgPnl"
 PAGE_ROWS = 25                     # the paginator silently returns nothing for any other size
 MONTHS = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN",
@@ -239,6 +239,11 @@ class Vahan:
         if not m:
             raise RuntimeError("no ViewState — Vahan layout changed or the request was blocked")
         self.vs = m.group(1)
+        # JSF renumbers auto ids whenever the page changes; the refresh button
+        # is the one whose AJAX update re-renders groupingTable.
+        b = re.search(r'<button[^>]*id="([^"]+)"[^>]*onclick="PrimeFaces\.ab\(\{s:&quot;[^&]+&quot;,f:&quot;'
+                      + FORM + r'&quot;,u:&quot;[^&]*groupingTable', html)
+        self.refresh_btn = b.group(1) if b else REFRESH_BTN
 
     def _ajax(self, source: str, render: str, state: dict, extra: dict | None = None) -> str:
         data = {
@@ -278,7 +283,7 @@ class Vahan:
         for src, render in (("yaxisVar", "xaxisVar"), ("xaxisVar", "multipleYear"),
                             ("selectedYearType", "selectedYear"), ("selectedYear", "selectedYear")):
             self._ajax(src, render, state)
-        first_page = self._ajax(REFRESH_BTN, REFRESH_RENDER, state)
+        first_page = self._ajax(getattr(self, "refresh_btn", REFRESH_BTN), REFRESH_RENDER, state)
 
         headers = parse_header(first_page)
         total = 0
