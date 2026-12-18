@@ -124,12 +124,6 @@
         "stage": "RECORD_DATE",
         "text": "Announcement under Regulation 30 (LODR)-Press Release / Media Release 2026 demerger record date Announcement -\n    \n    05 Oct 2026",
         "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a9ba7deb-7ff0-4f50-9e88-84b4588d36c8.pdf"
-      },
-      {
-        "date": "31 Aug 2026",
-        "stage": "ANNOUNCED",
-        "text": "Announcement Under Regulation 30 Of SEBI LODR Regulations, 2015 31, 2026; VXLS amalgamates into VLS, commerce business demerges to JSCEL Sept 1 Announcement -\n    \n    31 Aug 2026",
-        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cebda71e-e0ed-4689-bcaa-da68f9f02c29.pdf"
       }
     ]
   },
@@ -959,6 +953,12 @@
     "stage": "NCLT",
     "stage_date": "2026-10-27",
     "headlines": [
+      {
+        "date": "18 Dec 2026",
+        "stage": "ANNOUNCED",
+        "text": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement Announcement under Regulation 30 (LODR)- Scheme of Arrangement Intimation regarding sanction of Scheme of Arrangement ( Demerger ) between EFC Limited Announcement -\n    \n    18 Dec 2026",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3ddc3343-71af-4b19-9884-0033ec0629e2.pdf"
+      },
       {
         "date": "27 Oct 2026",
         "stage": "NCLT",
