@@ -20,6 +20,12 @@
     "stage_date": "2026-12-09",
     "headlines": [
       {
+        "date": "19 Dec 2026",
+        "stage": "ANNOUNCED",
+        "text": "Announcement under Regulation 30 (LODR)-Credit Rating grades.\n\nThe rating action follows the announcement of the proposed demerger of the Company''s EPC Business Undertaking into HFCL Connectivity Announcement -\n    \n    19 Dec 2026",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=eb068506-27f7-4183-bfb3-d094d196fd17.pdf"
+      },
+      {
         "date": "09 Dec 2026",
         "stage": "LISTED",
         "text": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 2026, at 4:00 p.m. (IST) to give update about the proposed demerger of the EPC and System Integration Business of HFCL Limited into HFCL Connectivity Announcement -\n    \n    09 Dec 2026",
@@ -158,12 +164,6 @@
         "stage": "ANNOUNCED",
         "text": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement unaudited Q2/H1 FY27 results, HTPL tech-business demerger from Jan 1, 2027, and USD 22.70 million investment Announcement -\n    \n    03 Nov 2026",
         "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=47808f04-0105-4b1b-b71e-b83db411941b.pdf"
-      },
-      {
-        "date": "18 Dec 2025",
-        "stage": "RECORD_DATE",
-        "text": "Apportionment Of Cost Of Acquisition Of Equity Shares Of Dalmia Bharat Sugar And Industries Limited And Dalmia Bharat Refractories Limited. demerger cost apportionment 94.55%/5.45% after NCLT-sanctioned demerger ; Record Date Oct 31, 2025 Announcement -\n    \n    18 Dec 2025",
-        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=800a97d6-98e1-42b2-bbce-2a1cd06fb506.pdf"
       }
     ]
   },
@@ -497,6 +497,12 @@
     "stage": "LISTED",
     "stage_date": "2026-05-02",
     "headlines": [
+      {
+        "date": "19 Dec 2026",
+        "stage": "NCLT",
+        "text": "Filing And Acceptance Of First Motion Application Before The Hon''ble NCLT , Chandigarh Bench, In Connection With The Proposed Scheme Of Arrangement And Demerger Of The Ciompany scheme of Demerger . NCLT Chandigarh accepts first motion application for demerger of sugar business into Piccadily Foods",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3682c4e0-f092-422e-8bbc-5e011234c788.pdf"
+      },
       {
         "date": "02 May 2026",
         "stage": "LISTED",
@@ -866,6 +872,34 @@
     ]
   },
   {
+    "code": "RACE",
+    "name": "Race Eco Chain Ltd",
+    "stage": "NCLT",
+    "stage_date": "2026-12-21",
+    "headlines": [
+      {
+        "date": "21 Dec 2026",
+        "stage": "NCLT",
+        "text": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement Eco Chain files joint NCLT Delhi application for demerger scheme with Geoeco Green Energy and Race Gateway Announcement -\n    \n    21 Dec 2026",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9b0281a0-9bce-4456-aba7-ee9510211fd5.pdf"
+      }
+    ]
+  },
+  {
+    "code": "AYMSYNTEX",
+    "name": "AYM Syntex Ltd",
+    "stage": "NCLT",
+    "stage_date": "2026-12-19",
+    "headlines": [
+      {
+        "date": "19 Dec 2026",
+        "stage": "NCLT",
+        "text": "Corporate Action-Updates on Amalgamation/ Merger / Demerger Corporate Action-Updates on Amalgamation/ Merger / Demerger Intimation regarding allotment of equity shares pursuant to the Scheme of Amalgamation Announcement -\n    \n    19 Dec 2026",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=bf1c1f43-8dc8-4400-82f7-deb7e109f216.pdf"
+      }
+    ]
+  },
+  {
     "code": "BASF",
     "name": "BASF India Ltd",
     "stage": "NCLT",
@@ -896,20 +930,6 @@
         "stage": "NCLT",
         "text": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement respect of Second Motion Petition filed for Scheme of Arrangement for Demerger .\n\nNCLT ordered notices on Jubilant Agri demerger scheme ; next hearing Announcement -\n    \n    09 Oct 2026",
         "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e84b007c-6b68-4248-91d3-b07543533de9.pdf"
-      }
-    ]
-  },
-  {
-    "code": "AYMSYNTEX",
-    "name": "AYM Syntex Ltd",
-    "stage": "NCLT",
-    "stage_date": "2026-12-01",
-    "headlines": [
-      {
-        "date": "01 Dec 2026",
-        "stage": "NCLT",
-        "text": "Corporate Action-Updates on Amalgamation/ Merger / Demerger Corporate Action-Updates on Amalgamation/ Merger / Demerger Order passed by Hon''ble NCLT , Mumbai Bench sanctioning the Scheme of Amalgamation. NCLT Announcement -\n    \n    01 Dec 2026",
-        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2a632ca1-ed41-4973-8498-52d7c3c4378e.pdf"
       }
     ]
   },
@@ -1034,20 +1054,6 @@
         "stage": "NCLT",
         "text": "Announcement under Regulation 30 (LODR)-Press Release / Media Release strategic execution across iServeU and NBFC Businesses in Q1 FY27\n\nNiyogin reported Q1 FY27 results, filed NCLT demerger application, and updated Announcement -\n    \n    13 Aug 2026",
         "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=25c81576-f2b8-4119-8d91-a5cc42a0afc6.pdf"
-      }
-    ]
-  },
-  {
-    "code": "KITEX",
-    "name": "Kitex Garments Ltd",
-    "stage": "NCLT",
-    "stage_date": "2026-07-24",
-    "headlines": [
-      {
-        "date": "24 Jul 2026",
-        "stage": "NCLT",
-        "text": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement and creditors\n\nEquity shareholders and unsecured creditors met on July 24, 2026 for Kitex demerger scheme approval Announcement -\n    \n    24 Jul 2026",
-        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=15521558-5029-456b-a05c-e01b81478734.pdf"
       }
     ]
   },
@@ -1216,20 +1222,6 @@
         "stage": "ANNOUNCED",
         "text": "Board Meeting Outcome for Outcome Of Board Meeting In Accordance Of Scheme Of Arrangement Between Super Tannery Limited (\"The Demerged Company\") And Super Works Limited (\"The Resulting Company\") Board Meeting Outcome for Outcome Of Board Meeting In Accordance Of Scheme Of Arrangement Between Super T",
         "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7a4bb6c4-bb8b-4b7a-aedd-2a1d04348e15.pdf"
-      }
-    ]
-  },
-  {
-    "code": "RACE",
-    "name": "Race Eco Chain Ltd",
-    "stage": "ANNOUNCED",
-    "stage_date": "2026-09-21",
-    "headlines": [
-      {
-        "date": "21 Sep 2026",
-        "stage": "ANNOUNCED",
-        "text": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement arrangement between Race Eco chain Limited ( Demerged Company) and Geoeco Green energy limited (Resultant Company No.1) and Race Gateway Limited Announcement -\n    \n    21 Sep 2026",
-        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c9eb7cb7-48d6-4510-beaf-4b28c79a25b9.pdf"
       }
     ]
   }
