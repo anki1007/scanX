@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T15:57:18+05:30",
+ "generated_at": "2026-12-22T01:27:28+05:30",
  "source": "quotes",
  "rows": [
   {
@@ -48,21 +48,6 @@
    "pead_category": null
   },
   {
-   "symbol": "JSWHL",
-   "exchange": "BSE",
-   "last": 12663.95,
-   "pct_change": 20.0,
-   "open": 10667.2,
-   "high": 12663.95,
-   "low": 10539.7,
-   "prev_close": 10553.3,
-   "vwap_pos": null,
-   "range_pos": 100.0,
-   "volume": 13000,
-   "pead_score": null,
-   "pead_category": null
-  },
-  {
    "symbol": "WTICAB",
    "exchange": "BSE",
    "last": 126.0,
@@ -89,6 +74,21 @@
    "vwap_pos": null,
    "range_pos": null,
    "volume": null,
+   "pead_score": null,
+   "pead_category": null
+  },
+  {
+   "symbol": "JSWHL",
+   "exchange": "BSE",
+   "last": 12653.5,
+   "pct_change": 19.9,
+   "open": 10667.2,
+   "high": 12663.95,
+   "low": 10539.7,
+   "prev_close": 10553.3,
+   "vwap_pos": null,
+   "range_pos": 100.0,
+   "volume": 13000,
    "pead_score": null,
    "pead_category": null
   },
@@ -140,14 +140,14 @@
   {
    "symbol": "543594",
    "exchange": "BSE",
-   "last": 5.35,
-   "pct_change": 15.05,
+   "last": 5.37,
+   "pct_change": 15.48,
    "open": 4.65,
    "high": 5.45,
    "low": 4.55,
    "prev_close": 4.65,
    "vwap_pos": null,
-   "range_pos": 89.0,
+   "range_pos": 91.0,
    "volume": 468000,
    "pead_score": 39.2,
    "pead_category": "MEDIUM"
@@ -303,6 +303,21 @@
    "pead_category": "HIGH"
   },
   {
+   "symbol": "RBMINFRA",
+   "exchange": "BSE",
+   "last": 138.0,
+   "pct_change": 7.77,
+   "open": null,
+   "high": null,
+   "low": null,
+   "prev_close": null,
+   "vwap_pos": null,
+   "range_pos": null,
+   "volume": null,
+   "pead_score": 66.6,
+   "pead_category": "HIGH"
+  },
+  {
    "symbol": "DHARAN",
    "exchange": "BSE",
    "last": 0.06,
@@ -408,21 +423,6 @@
    "pead_category": null
   },
   {
-   "symbol": "543464",
-   "exchange": "BSE",
-   "last": 31.99,
-   "pct_change": -3.24,
-   "open": 33.5,
-   "high": 34.0,
-   "low": 31.84,
-   "prev_close": 33.06,
-   "vwap_pos": null,
-   "range_pos": 7.0,
-   "volume": null,
-   "pead_score": 97.5,
-   "pead_category": "HIGH"
-  },
-  {
    "symbol": "507998",
    "exchange": "BSE",
    "last": 329.9,
@@ -483,6 +483,21 @@
    "pead_category": null
   },
   {
+   "symbol": "544348",
+   "exchange": "BSE",
+   "last": 36.11,
+   "pct_change": 3.47,
+   "open": 34.9,
+   "high": 36.45,
+   "low": 34.9,
+   "prev_close": 34.9,
+   "vwap_pos": null,
+   "range_pos": 78.0,
+   "volume": null,
+   "pead_score": 84.3,
+   "pead_category": "HIGH"
+  },
+  {
    "symbol": "538646",
    "exchange": "BSE",
    "last": 55.6,
@@ -526,21 +541,6 @@
    "volume": null,
    "pead_score": null,
    "pead_category": null
-  },
-  {
-   "symbol": "544348",
-   "exchange": "BSE",
-   "last": 36.0,
-   "pct_change": 3.15,
-   "open": 34.9,
-   "high": 36.45,
-   "low": 34.9,
-   "prev_close": 34.9,
-   "vwap_pos": null,
-   "range_pos": 71.0,
-   "volume": null,
-   "pead_score": 84.3,
-   "pead_category": "HIGH"
   },
   {
    "symbol": "544683",
@@ -631,21 +631,6 @@
    "volume": null,
    "pead_score": null,
    "pead_category": null
-  },
-  {
-   "symbol": "ABAN",
-   "exchange": "BSE",
-   "last": 12.7,
-   "pct_change": -4.94,
-   "open": 13.88,
-   "high": 13.88,
-   "low": 12.7,
-   "prev_close": 13.36,
-   "vwap_pos": null,
-   "range_pos": 0.0,
-   "volume": 52000,
-   "pead_score": 57.4,
-   "pead_category": "HIGH"
   },
   {
    "symbol": "DUGLOBAL",
@@ -796,21 +781,6 @@
    "volume": null,
    "pead_score": null,
    "pead_category": null
-  },
-  {
-   "symbol": "531885",
-   "exchange": "BSE",
-   "last": 8.13,
-   "pct_change": 4.9,
-   "open": 8.13,
-   "high": 8.13,
-   "low": 8.13,
-   "prev_close": 7.75,
-   "vwap_pos": null,
-   "range_pos": null,
-   "volume": 10000000,
-   "pead_score": 53.1,
-   "pead_category": "HIGH"
   },
   {
    "symbol": "NMSTEEL",
@@ -1491,6 +1461,36 @@
    "symbol": "523752",
    "exchange": "BSE",
    "last": 2.5,
+   "pct_change": -9.09,
+   "open": null,
+   "high": null,
+   "low": null,
+   "prev_close": null,
+   "vwap_pos": null,
+   "range_pos": null,
+   "volume": null,
+   "pead_score": null,
+   "pead_category": null
+  },
+  {
+   "symbol": "POLYSPIN",
+   "exchange": "BSE",
+   "last": 29.0,
+   "pct_change": -9.09,
+   "open": null,
+   "high": null,
+   "low": null,
+   "prev_close": null,
+   "vwap_pos": null,
+   "range_pos": null,
+   "volume": null,
+   "pead_score": null,
+   "pead_category": null
+  },
+  {
+   "symbol": "544505",
+   "exchange": "BSE",
+   "last": 40.5,
    "pct_change": -9.09,
    "open": null,
    "high": null,
