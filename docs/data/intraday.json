@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T22:45:48+05:30",
+ "generated_at": "2026-12-24T02:35:24+05:30",
  "source": "quotes",
  "rows": [
   {
@@ -706,6 +706,21 @@
    "volume": null,
    "pead_score": null,
    "pead_category": null
+  },
+  {
+   "symbol": "SWARA",
+   "exchange": "BSE",
+   "last": 93.75,
+   "pct_change": 5.73,
+   "open": null,
+   "high": null,
+   "low": null,
+   "prev_close": null,
+   "vwap_pos": null,
+   "range_pos": null,
+   "volume": null,
+   "pead_score": 78.9,
+   "pead_category": "HIGH"
   },
   {
    "symbol": "CGCL",
@@ -1477,21 +1492,6 @@
    "exchange": "BSE",
    "last": 3.22,
    "pct_change": 9.9,
-   "open": null,
-   "high": null,
-   "low": null,
-   "prev_close": null,
-   "vwap_pos": null,
-   "range_pos": null,
-   "volume": null,
-   "pead_score": null,
-   "pead_category": null
-  },
-  {
-   "symbol": "544629",
-   "exchange": "BSE",
-   "last": 80.2,
-   "pct_change": -9.89,
    "open": null,
    "high": null,
    "low": null,
