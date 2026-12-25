@@ -1,14 +1,5 @@
 [
   {
-    "code": "POWERMECH",
-    "name": "Power Mech Projects Limited",
-    "order_count": 4,
-    "total_value_cr": 38687.0,
-    "revenue_fy": 5317.0,
-    "market_cap": 7319.0,
-    "orders_pct_revenue": 727.61
-  },
-  {
     "code": "MVELECTRO",
     "name": "MV Electrosystems Limited",
     "order_count": 1,
@@ -153,6 +144,15 @@
     "orders_pct_revenue": 104.12
   },
   {
+    "code": "LCCPROJECT",
+    "name": "LCC Projects Limited",
+    "order_count": 8,
+    "total_value_cr": 3328.2,
+    "revenue_fy": 3457.0,
+    "market_cap": 3448.0,
+    "orders_pct_revenue": 96.27
+  },
+  {
     "code": "OMINFRAL",
     "name": "OM INFRA LIMITED",
     "order_count": 1,
@@ -169,15 +169,6 @@
     "revenue_fy": 621.0,
     "market_cap": 741.0,
     "orders_pct_revenue": 95.13
-  },
-  {
-    "code": "LCCPROJECT",
-    "name": "LCC Projects Limited",
-    "order_count": 7,
-    "total_value_cr": 3281.23,
-    "revenue_fy": 3457.0,
-    "market_cap": 3448.0,
-    "orders_pct_revenue": 94.92
   },
   {
     "code": "ARSSINFRA",
@@ -405,15 +396,6 @@
     "orders_pct_revenue": 39.5
   },
   {
-    "code": "MARINE",
-    "name": "Marine Electricals (India) Limited",
-    "order_count": 9,
-    "total_value_cr": 369.21,
-    "revenue_fy": 1030.0,
-    "market_cap": 6080.0,
-    "orders_pct_revenue": 35.85
-  },
-  {
     "code": "513043",
     "name": "Remi Edelstahl Tubulars Ltd",
     "order_count": 1,
@@ -430,6 +412,15 @@
     "revenue_fy": 534.0,
     "market_cap": 5604.0,
     "orders_pct_revenue": 35.34
+  },
+  {
+    "code": "MARINE",
+    "name": "Marine Electricals (India) Limited",
+    "order_count": 9,
+    "total_value_cr": 343.11,
+    "revenue_fy": 1030.0,
+    "market_cap": 6080.0,
+    "orders_pct_revenue": 33.31
   },
   {
     "code": "INDOTECH",
@@ -648,6 +639,15 @@
     "orders_pct_revenue": 17.06
   },
   {
+    "code": "WEWORK",
+    "name": "WeWork India Management Limited",
+    "order_count": 1,
+    "total_value_cr": 464.2,
+    "revenue_fy": 2770.0,
+    "market_cap": 9009.0,
+    "orders_pct_revenue": 16.76
+  },
+  {
     "code": "LOKESHMACH",
     "name": "Lokesh Machines Limited",
     "order_count": 3,
@@ -731,7 +731,7 @@
   {
     "code": "RAILTEL",
     "name": "Railtel Corporation Of India Limited",
-    "order_count": 19,
+    "order_count": 20,
     "total_value_cr": 546.55,
     "revenue_fy": 4622.0,
     "market_cap": 7541.0,
@@ -947,7 +947,7 @@
   {
     "code": "NEWGEN",
     "name": "Newgen Software Technologies Limited",
-    "order_count": 4,
+    "order_count": 5,
     "total_value_cr": 40.11,
     "revenue_fy": 1447.0,
     "market_cap": 5235.0,
@@ -1539,6 +1539,15 @@
     "orders_pct_revenue": null
   },
   {
+    "code": "POWERMECH",
+    "name": "Power Mech Projects Limited",
+    "order_count": 4,
+    "total_value_cr": 0.0,
+    "revenue_fy": 5317.0,
+    "market_cap": 7319.0,
+    "orders_pct_revenue": null
+  },
+  {
     "code": "KNRCON",
     "name": "KNR Constructions Limited",
     "order_count": 1,
@@ -1887,6 +1896,15 @@
     "total_value_cr": 0.0,
     "revenue_fy": 18466.0,
     "market_cap": 5445.0,
+    "orders_pct_revenue": null
+  },
+  {
+    "code": "KALYANISHP",
+    "name": "Smaart Tech Services Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.0,
+    "revenue_fy": 8.0,
+    "market_cap": 350.0,
     "orders_pct_revenue": null
   },
   {
