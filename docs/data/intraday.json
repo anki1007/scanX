@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T22:57:18+05:30",
+ "generated_at": "2026-12-25T15:51:58+05:30",
  "source": "quotes",
  "rows": [
   {
@@ -676,6 +676,21 @@
    "volume": null,
    "pead_score": null,
    "pead_category": null
+  },
+  {
+   "symbol": "MATANGI",
+   "exchange": "BSE",
+   "last": 146.55,
+   "pct_change": -1.28,
+   "open": 150.95,
+   "high": 151.0,
+   "low": 145.3,
+   "prev_close": 148.45,
+   "vwap_pos": null,
+   "range_pos": 22.0,
+   "volume": null,
+   "pead_score": 93.8,
+   "pead_category": "HIGH"
   },
   {
    "symbol": "523164",
@@ -1477,21 +1492,6 @@
    "exchange": "BSE",
    "last": 46.84,
    "pct_change": 9.16,
-   "open": null,
-   "high": null,
-   "low": null,
-   "prev_close": null,
-   "vwap_pos": null,
-   "range_pos": null,
-   "volume": null,
-   "pead_score": null,
-   "pead_category": null
-  },
-  {
-   "symbol": "531433",
-   "exchange": "BSE",
-   "last": 3.08,
-   "pct_change": -9.14,
    "open": null,
    "high": null,
    "low": null,

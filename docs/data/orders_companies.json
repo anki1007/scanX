@@ -129,10 +129,10 @@
     "code": "ASHOKA",
     "name": "Ashoka Buildcon Limited",
     "order_count": 7,
-    "total_value_cr": 7420.11,
+    "total_value_cr": 6554.21,
     "revenue_fy": 5838.0,
     "market_cap": 2884.0,
-    "orders_pct_revenue": 127.1
+    "orders_pct_revenue": 112.27
   },
   {
     "code": "ARMEE",
@@ -180,15 +180,6 @@
     "orders_pct_revenue": 94.92
   },
   {
-    "code": "GENESYS",
-    "name": "Genesys International Corporation Limited",
-    "order_count": 1,
-    "total_value_cr": 283.0,
-    "revenue_fy": 299.0,
-    "market_cap": 1006.0,
-    "orders_pct_revenue": 94.65
-  },
-  {
     "code": "ARSSINFRA",
     "name": "ARSS Infrastructure Projects Limited",
     "order_count": 4,
@@ -209,7 +200,7 @@
   {
     "code": "STEAMHOUSE",
     "name": "Steamhouse India Limited",
-    "order_count": 2,
+    "order_count": 1,
     "total_value_cr": 409.32,
     "revenue_fy": 492.0,
     "market_cap": 4099.0,
@@ -596,7 +587,7 @@
   {
     "code": "KPIL",
     "name": "Kalpataru Projects International Limited",
-    "order_count": 6,
+    "order_count": 5,
     "total_value_cr": 5144.0,
     "revenue_fy": 24446.0,
     "market_cap": 22441.0,
@@ -1161,6 +1152,15 @@
     "orders_pct_revenue": 0.58
   },
   {
+    "code": "ANNU",
+    "name": "Annu Projects Limited",
+    "order_count": 1,
+    "total_value_cr": 1.31,
+    "revenue_fy": 241.0,
+    "market_cap": 232.0,
+    "orders_pct_revenue": 0.54
+  },
+  {
     "code": "SEAMECLTD",
     "name": "Seamec Limited",
     "order_count": 4,
@@ -1379,7 +1379,7 @@
   {
     "code": "WAAREERTL",
     "name": "Waaree Renewable Technologies Limited",
-    "order_count": 10,
+    "order_count": 11,
     "total_value_cr": 0.0,
     "revenue_fy": 3216.0,
     "market_cap": 6438.0,
@@ -1890,6 +1890,33 @@
     "orders_pct_revenue": null
   },
   {
+    "code": "CANTABIL",
+    "name": "Cantabil Retail India Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.0,
+    "revenue_fy": 888.0,
+    "market_cap": 2199.0,
+    "orders_pct_revenue": null
+  },
+  {
+    "code": "544669",
+    "name": "Admach Systems Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.0,
+    "revenue_fy": 83.0,
+    "market_cap": 458.0,
+    "orders_pct_revenue": null
+  },
+  {
+    "code": "531297",
+    "name": "Artefact Projects Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.0,
+    "revenue_fy": 34.4,
+    "market_cap": 33.7,
+    "orders_pct_revenue": null
+  },
+  {
     "code": "SILLVERTON",
     "name": "Sillverton Industries Ltd",
     "order_count": 1,
@@ -2138,7 +2165,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 183.0,
-    "market_cap": 46.0,
+    "market_cap": 46.1,
     "orders_pct_revenue": null
   },
   {
@@ -2421,15 +2448,6 @@
     "orders_pct_revenue": null
   },
   {
-    "code": "544669",
-    "name": "Admach Systems Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 83.0,
-    "market_cap": 458.0,
-    "orders_pct_revenue": null
-  },
-  {
     "code": "538742",
     "name": "Panabyte Technologies Ltd",
     "order_count": 1,
@@ -2445,15 +2463,6 @@
     "total_value_cr": 0.0,
     "revenue_fy": 63.97,
     "market_cap": 133.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "CANTABIL",
-    "name": "Cantabil Retail India Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 888.0,
-    "market_cap": 2198.0,
     "orders_pct_revenue": null
   },
   {
@@ -2652,15 +2661,6 @@
     "total_value_cr": 0.0,
     "revenue_fy": 102.0,
     "market_cap": 61.6,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "531297",
-    "name": "Artefact Projects Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 34.4,
-    "market_cap": 33.7,
     "orders_pct_revenue": null
   },
   {
