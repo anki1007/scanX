@@ -1,7 +1,22 @@
 {
- "generated_at": "2026-12-28T16:47:05+05:30",
+ "generated_at": "2026-12-29T05:59:57+05:30",
  "source": "quotes",
  "rows": [
+  {
+   "symbol": "503823",
+   "exchange": "BSE",
+   "last": 23.61,
+   "pct_change": 214.8,
+   "open": null,
+   "high": null,
+   "low": null,
+   "prev_close": null,
+   "vwap_pos": null,
+   "range_pos": null,
+   "volume": null,
+   "pead_score": null,
+   "pead_category": null
+  },
   {
    "symbol": "526727",
    "exchange": "BSE",
@@ -738,6 +753,21 @@
    "pead_category": "HIGH"
   },
   {
+   "symbol": "MEHTAHITEC",
+   "exchange": "BSE",
+   "last": 237.0,
+   "pct_change": -4.16,
+   "open": null,
+   "high": null,
+   "low": null,
+   "prev_close": null,
+   "vwap_pos": null,
+   "range_pos": null,
+   "volume": null,
+   "pead_score": 74.8,
+   "pead_category": "HIGH"
+  },
+  {
    "symbol": "530445",
    "exchange": "BSE",
    "last": 1.26,
@@ -1461,36 +1491,6 @@
    "symbol": "AEROPLANE",
    "exchange": "BSE",
    "last": 236.4,
-   "pct_change": -9.99,
-   "open": null,
-   "high": null,
-   "low": null,
-   "prev_close": null,
-   "vwap_pos": null,
-   "range_pos": null,
-   "volume": null,
-   "pead_score": null,
-   "pead_category": null
-  },
-  {
-   "symbol": "AGIIL",
-   "exchange": "BSE",
-   "last": 198.6,
-   "pct_change": -9.99,
-   "open": null,
-   "high": null,
-   "low": null,
-   "prev_close": null,
-   "vwap_pos": null,
-   "range_pos": null,
-   "volume": null,
-   "pead_score": null,
-   "pead_category": null
-  },
-  {
-   "symbol": "ALMONDZ",
-   "exchange": "BSE",
-   "last": 12.7,
    "pct_change": -9.99,
    "open": null,
    "high": null,
