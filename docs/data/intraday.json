@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T16:20:38+05:30",
+ "generated_at": "2026-12-30T03:33:04+05:30",
  "source": "quotes",
  "rows": [
   {
@@ -29,8 +29,8 @@
    "vwap_pos": null,
    "range_pos": null,
    "volume": null,
-   "pead_score": 50.0,
-   "pead_category": "LOW"
+   "pead_score": null,
+   "pead_category": null
   },
   {
    "symbol": "530439",
@@ -843,6 +843,21 @@
    "pead_category": null
   },
   {
+   "symbol": "AJPACK",
+   "exchange": "BSE",
+   "last": 208.65,
+   "pct_change": 1.11,
+   "open": null,
+   "high": null,
+   "low": null,
+   "prev_close": null,
+   "vwap_pos": null,
+   "range_pos": null,
+   "volume": null,
+   "pead_score": 89.0,
+   "pead_category": "HIGH"
+  },
+  {
    "symbol": "SAICAPI",
    "exchange": "BSE",
    "last": 175.77,
@@ -1477,21 +1492,6 @@
    "exchange": "BSE",
    "last": 4.11,
    "pct_change": -9.47,
-   "open": null,
-   "high": null,
-   "low": null,
-   "prev_close": null,
-   "vwap_pos": null,
-   "range_pos": null,
-   "volume": null,
-   "pead_score": null,
-   "pead_category": null
-  },
-  {
-   "symbol": "RAMKY",
-   "exchange": "BSE",
-   "last": 311.85,
-   "pct_change": -9.46,
    "open": null,
    "high": null,
    "low": null,
