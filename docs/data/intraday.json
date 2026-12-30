@@ -1,7 +1,22 @@
 {
- "generated_at": "2026-12-30T23:40:32+05:30",
+ "generated_at": "2026-12-31T03:21:30+05:30",
  "source": "quotes",
  "rows": [
+  {
+   "symbol": "UJINPHARMA",
+   "exchange": "BSE",
+   "last": 203.66,
+   "pct_change": 19.32,
+   "open": null,
+   "high": null,
+   "low": null,
+   "prev_close": null,
+   "vwap_pos": null,
+   "range_pos": null,
+   "volume": null,
+   "pead_score": 83.0,
+   "pead_category": "HIGH"
+  },
   {
    "symbol": "PATANJALI",
    "exchange": "BSE",
@@ -31,6 +46,21 @@
    "volume": null,
    "pead_score": null,
    "pead_category": null
+  },
+  {
+   "symbol": "526490",
+   "exchange": "BSE",
+   "last": 2.86,
+   "pct_change": 19.67,
+   "open": null,
+   "high": null,
+   "low": null,
+   "prev_close": null,
+   "vwap_pos": null,
+   "range_pos": null,
+   "volume": null,
+   "pead_score": 29.5,
+   "pead_category": "LOW"
   },
   {
    "symbol": "545053",
@@ -123,40 +153,10 @@
    "pead_category": null
   },
   {
-   "symbol": "526490",
-   "exchange": "BSE",
-   "last": 2.86,
-   "pct_change": 19.67,
-   "open": null,
-   "high": null,
-   "low": null,
-   "prev_close": null,
-   "vwap_pos": null,
-   "range_pos": null,
-   "volume": null,
-   "pead_score": null,
-   "pead_category": null
-  },
-  {
    "symbol": "TECHNOCRAF",
    "exchange": "BSE",
    "last": 396.8,
    "pct_change": -19.44,
-   "open": null,
-   "high": null,
-   "low": null,
-   "prev_close": null,
-   "vwap_pos": null,
-   "range_pos": null,
-   "volume": null,
-   "pead_score": null,
-   "pead_category": null
-  },
-  {
-   "symbol": "UJINPHARMA",
-   "exchange": "BSE",
-   "last": 203.66,
-   "pct_change": 19.32,
    "open": null,
    "high": null,
    "low": null,

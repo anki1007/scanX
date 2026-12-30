@@ -1138,7 +1138,7 @@
     "market_cap": 229.0,
     "sales": 53.69,
     "opm": 7.99,
-    "ltp": 170.0,
+    "ltp": 170.25,
     "revenue_fy": 170.0,
     "np_prev_q": 0.45,
     "np_latest_q": 1.93,
@@ -1147,7 +1147,7 @@
     "np_growth_qoq": 328.89,
     "eps_growth_qoq": 300.0,
     "order_size_pct": 35.44,
-    "pct_change": null
+    "pct_change": -3.81
   },
   {
     "code": "AFFORDABLE",
@@ -13163,7 +13163,7 @@
     "market_cap": 18.2,
     "sales": 3.11,
     "opm": 1.29,
-    "ltp": 18.3,
+    "ltp": 18.33,
     "revenue_fy": 11.25,
     "np_prev_q": -0.29,
     "np_latest_q": -0.16,
@@ -13172,7 +13172,7 @@
     "np_growth_qoq": 44.83,
     "eps_growth_qoq": 44.83,
     "order_size_pct": null,
-    "pct_change": null
+    "pct_change": 0.05
   },
   {
     "code": "BAJAJST",
@@ -13463,7 +13463,7 @@
     "market_cap": 52.6,
     "sales": 18.45,
     "opm": -0.22,
-    "ltp": 33.3,
+    "ltp": 33.29,
     "revenue_fy": 96.68,
     "np_prev_q": 1.08,
     "np_latest_q": -0.63,
@@ -13472,7 +13472,7 @@
     "np_growth_qoq": -158.33,
     "eps_growth_qoq": -158.82,
     "order_size_pct": null,
-    "pct_change": null
+    "pct_change": -4.89
   },
   {
     "code": "KALYANISHP",
@@ -13572,7 +13572,7 @@
     "np_growth_qoq": 80.85,
     "eps_growth_qoq": 81.4,
     "order_size_pct": null,
-    "pct_change": null
+    "pct_change": -1.64
   },
   {
     "code": "SILLVERTON",
@@ -13763,7 +13763,7 @@
     "market_cap": 86.3,
     "sales": 15.11,
     "opm": 9.13,
-    "ltp": 108.0,
+    "ltp": 107.6,
     "revenue_fy": 58.03,
     "np_prev_q": 0.32,
     "np_latest_q": 0.9,
@@ -13772,7 +13772,7 @@
     "np_growth_qoq": 181.25,
     "eps_growth_qoq": 180.0,
     "order_size_pct": null,
-    "pct_change": null
+    "pct_change": -1.51
   },
   {
     "code": "538546",
@@ -13788,7 +13788,7 @@
     "market_cap": 243.0,
     "sales": 49.69,
     "opm": 8.11,
-    "ltp": 184.0,
+    "ltp": 184.2,
     "revenue_fy": 180.0,
     "np_prev_q": 2.66,
     "np_latest_q": 2.62,
@@ -13797,7 +13797,7 @@
     "np_growth_qoq": -1.5,
     "eps_growth_qoq": -1.49,
     "order_size_pct": null,
-    "pct_change": null
+    "pct_change": -4.51
   },
   {
     "code": "GREENPANEL",
@@ -14038,7 +14038,7 @@
     "market_cap": 681.0,
     "sales": 2.82,
     "opm": 89.72,
-    "ltp": 237.0,
+    "ltp": 236.9,
     "revenue_fy": 4.73,
     "np_prev_q": 0.19,
     "np_latest_q": 1.78,
@@ -14047,7 +14047,7 @@
     "np_growth_qoq": 836.84,
     "eps_growth_qoq": 841.67,
     "order_size_pct": null,
-    "pct_change": null
+    "pct_change": 0.85
   },
   {
     "code": "544453",
@@ -14372,7 +14372,7 @@
     "np_growth_qoq": -6.26,
     "eps_growth_qoq": -6.33,
     "order_size_pct": null,
-    "pct_change": null
+    "pct_change": 6.22
   },
   {
     "code": "544584",
@@ -14463,7 +14463,7 @@
     "market_cap": 241.0,
     "sales": 48.0,
     "opm": 23.0,
-    "ltp": 419.0,
+    "ltp": 418.55,
     "revenue_fy": 91.0,
     "np_prev_q": 24.0,
     "np_latest_q": 7.0,
@@ -14472,7 +14472,7 @@
     "np_growth_qoq": -70.83,
     "eps_growth_qoq": -73.05,
     "order_size_pct": null,
-    "pct_change": null
+    "pct_change": -9.99
   },
   {
     "code": "SASKEN",
@@ -14638,7 +14638,7 @@
     "market_cap": 412.0,
     "sales": 73.21,
     "opm": 7.43,
-    "ltp": 279.0,
+    "ltp": 278.95,
     "revenue_fy": 253.0,
     "np_prev_q": 1.35,
     "np_latest_q": 1.96,
@@ -14647,7 +14647,7 @@
     "np_growth_qoq": 45.19,
     "eps_growth_qoq": 46.15,
     "order_size_pct": null,
-    "pct_change": null
+    "pct_change": -0.27
   },
   {
     "code": "542377",
@@ -14847,7 +14847,7 @@
     "np_growth_qoq": 10.95,
     "eps_growth_qoq": 8.33,
     "order_size_pct": null,
-    "pct_change": null
+    "pct_change": -0.99
   },
   {
     "code": "EMCURE",
@@ -15213,7 +15213,7 @@
     "market_cap": 18.5,
     "sales": 0.16,
     "opm": -256.25,
-    "ltp": 25.5,
+    "ltp": 25.52,
     "revenue_fy": 1.01,
     "np_prev_q": -0.04,
     "np_latest_q": -0.27,
@@ -15222,7 +15222,7 @@
     "np_growth_qoq": -575.0,
     "eps_growth_qoq": -516.67,
     "order_size_pct": null,
-    "pct_change": null
+    "pct_change": -4.99
   },
   {
     "code": "531550",
@@ -15238,7 +15238,7 @@
     "market_cap": 158.0,
     "sales": 3.71,
     "opm": -64.42,
-    "ltp": 143.0,
+    "ltp": 142.7,
     "revenue_fy": 80.51,
     "np_prev_q": -1.48,
     "np_latest_q": -0.49,
@@ -15247,7 +15247,7 @@
     "np_growth_qoq": 66.89,
     "eps_growth_qoq": 66.92,
     "order_size_pct": null,
-    "pct_change": null
+    "pct_change": 5.98
   },
   {
     "code": "CRYSTALCP",
@@ -15447,7 +15447,7 @@
     "np_growth_qoq": -93.75,
     "eps_growth_qoq": -200.0,
     "order_size_pct": null,
-    "pct_change": null
+    "pct_change": -1.91
   },
   {
     "code": "AXIOMGAS",
@@ -15747,7 +15747,7 @@
     "np_growth_qoq": 282.5,
     "eps_growth_qoq": 282.5,
     "order_size_pct": null,
-    "pct_change": null
+    "pct_change": 2.17
   },
   {
     "code": "544859",
@@ -15788,7 +15788,7 @@
     "market_cap": 99.3,
     "sales": 15.43,
     "opm": 19.83,
-    "ltp": 90.1,
+    "ltp": 90.11,
     "revenue_fy": 47.94,
     "np_prev_q": 1.53,
     "np_latest_q": 2.69,
@@ -15797,7 +15797,7 @@
     "np_growth_qoq": 75.82,
     "eps_growth_qoq": 76.26,
     "order_size_pct": null,
-    "pct_change": null
+    "pct_change": -3.45
   },
   {
     "code": "PRESSTONIC",
@@ -15988,7 +15988,7 @@
     "market_cap": 26.3,
     "sales": 0.35,
     "opm": null,
-    "ltp": 58.4,
+    "ltp": 58.41,
     "revenue_fy": 1.24,
     "np_prev_q": 0.38,
     "np_latest_q": 0.14,
@@ -15997,7 +15997,7 @@
     "np_growth_qoq": -63.16,
     "eps_growth_qoq": -63.1,
     "order_size_pct": null,
-    "pct_change": null
+    "pct_change": 0.22
   },
   {
     "code": "530701",
@@ -16013,7 +16013,7 @@
     "market_cap": 5.38,
     "sales": 1.33,
     "opm": 9.02,
-    "ltp": 15.4,
+    "ltp": 107.55,
     "revenue_fy": 2.06,
     "np_prev_q": 0.08,
     "np_latest_q": 0.12,
@@ -16022,7 +16022,7 @@
     "np_growth_qoq": 50.0,
     "eps_growth_qoq": 47.83,
     "order_size_pct": null,
-    "pct_change": null
+    "pct_change": 5.0
   },
   {
     "code": "526570",
@@ -16038,7 +16038,7 @@
     "market_cap": 3622.0,
     "sales": 3.38,
     "opm": -44.97,
-    "ltp": 279.0,
+    "ltp": 279.2,
     "revenue_fy": 32.47,
     "np_prev_q": 3.15,
     "np_latest_q": 1.3,
@@ -16047,7 +16047,7 @@
     "np_growth_qoq": -58.73,
     "eps_growth_qoq": -58.33,
     "order_size_pct": null,
-    "pct_change": null
+    "pct_change": 3.85
   },
   {
     "code": "ATUL",
@@ -16222,7 +16222,7 @@
     "np_growth_qoq": 0.0,
     "eps_growth_qoq": 0.0,
     "order_size_pct": null,
-    "pct_change": null
+    "pct_change": -4.96
   },
   {
     "code": "541228",
@@ -16338,7 +16338,7 @@
     "market_cap": 198.0,
     "sales": 106.0,
     "opm": 9.0,
-    "ltp": 168.0,
+    "ltp": 167.8,
     "revenue_fy": 395.0,
     "np_prev_q": 14.0,
     "np_latest_q": 11.0,
@@ -16347,7 +16347,7 @@
     "np_growth_qoq": -21.43,
     "eps_growth_qoq": -20.48,
     "order_size_pct": null,
-    "pct_change": null
+    "pct_change": -1.87
   },
   {
     "code": "523489",
@@ -16363,7 +16363,7 @@
     "market_cap": 27.5,
     "sales": 8.64,
     "opm": 0.23,
-    "ltp": 36.8,
+    "ltp": 36.79,
     "revenue_fy": 36.15,
     "np_prev_q": -0.0,
     "np_latest_q": -0.29,
@@ -16372,7 +16372,7 @@
     "np_growth_qoq": null,
     "eps_growth_qoq": null,
     "order_size_pct": null,
-    "pct_change": null
+    "pct_change": 6.55
   },
   {
     "code": "544304",
@@ -16697,7 +16697,7 @@
     "np_growth_qoq": 348.08,
     "eps_growth_qoq": 343.75,
     "order_size_pct": null,
-    "pct_change": null
+    "pct_change": -4.9
   },
   {
     "code": "CANBK",
