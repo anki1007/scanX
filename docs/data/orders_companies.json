@@ -5,7 +5,7 @@
     "order_count": 1,
     "total_value_cr": 325.26,
     "revenue_fy": 49.0,
-    "market_cap": 1787.0,
+    "market_cap": 1789.0,
     "orders_pct_revenue": 663.8
   },
   {
@@ -14,7 +14,7 @@
     "order_count": 2,
     "total_value_cr": 8000.0,
     "revenue_fy": 1557.0,
-    "market_cap": 237019.0,
+    "market_cap": 237265.0,
     "orders_pct_revenue": 513.81
   },
   {
@@ -23,7 +23,7 @@
     "order_count": 1,
     "total_value_cr": 32000.0,
     "revenue_fy": 7656.0,
-    "market_cap": 24258.0,
+    "market_cap": 24259.0,
     "orders_pct_revenue": 417.97
   },
   {
@@ -36,22 +36,22 @@
     "orders_pct_revenue": 246.52
   },
   {
-    "code": "JSWINFRA",
-    "name": "JSW Infrastructure Limited",
-    "order_count": 2,
-    "total_value_cr": 1560.0,
-    "revenue_fy": 645.0,
-    "market_cap": 77589.0,
-    "orders_pct_revenue": 241.86
-  },
-  {
     "code": "PACEDIGITK",
     "name": "Pace Digitek Limited",
     "order_count": 6,
     "total_value_cr": 4411.91,
     "revenue_fy": 1888.0,
-    "market_cap": 3467.0,
+    "market_cap": 3458.0,
     "orders_pct_revenue": 233.68
+  },
+  {
+    "code": "JSWINFRA",
+    "name": "JSW Infrastructure Limited",
+    "order_count": 2,
+    "total_value_cr": 1500.0,
+    "revenue_fy": 645.0,
+    "market_cap": 77624.0,
+    "orders_pct_revenue": 232.56
   },
   {
     "code": "AZAD",
@@ -59,7 +59,7 @@
     "order_count": 2,
     "total_value_cr": 1481.0,
     "revenue_fy": 672.0,
-    "market_cap": 16392.0,
+    "market_cap": 16394.0,
     "orders_pct_revenue": 220.39
   },
   {
@@ -68,7 +68,7 @@
     "order_count": 4,
     "total_value_cr": 5691.49,
     "revenue_fy": 2805.0,
-    "market_cap": 2798.0,
+    "market_cap": 2793.0,
     "orders_pct_revenue": 202.91
   },
   {
@@ -77,7 +77,7 @@
     "order_count": 2,
     "total_value_cr": 685.84,
     "revenue_fy": 418.0,
-    "market_cap": 2941.0,
+    "market_cap": 2987.0,
     "orders_pct_revenue": 164.08
   },
   {
@@ -86,7 +86,7 @@
     "order_count": 3,
     "total_value_cr": 7836.04,
     "revenue_fy": 5121.0,
-    "market_cap": 2366.0,
+    "market_cap": 2358.0,
     "orders_pct_revenue": 153.02
   },
   {
@@ -95,7 +95,7 @@
     "order_count": 8,
     "total_value_cr": 8446.62,
     "revenue_fy": 5838.0,
-    "market_cap": 2962.0,
+    "market_cap": 2956.0,
     "orders_pct_revenue": 144.68
   },
   {
@@ -104,7 +104,7 @@
     "order_count": 4,
     "total_value_cr": 11104.0,
     "revenue_fy": 8076.0,
-    "market_cap": 62892.0,
+    "market_cap": 62777.0,
     "orders_pct_revenue": 137.49
   },
   {
@@ -113,7 +113,7 @@
     "order_count": 2,
     "total_value_cr": 443.36,
     "revenue_fy": 325.0,
-    "market_cap": 9004.0,
+    "market_cap": 8940.0,
     "orders_pct_revenue": 136.42
   },
   {
@@ -122,7 +122,7 @@
     "order_count": 4,
     "total_value_cr": 3993.87,
     "revenue_fy": 2947.0,
-    "market_cap": 23124.0,
+    "market_cap": 23080.0,
     "orders_pct_revenue": 135.52
   },
   {
@@ -131,7 +131,7 @@
     "order_count": 3,
     "total_value_cr": 420.0,
     "revenue_fy": 324.0,
-    "market_cap": 14656.0,
+    "market_cap": 14662.0,
     "orders_pct_revenue": 129.63
   },
   {
@@ -140,7 +140,7 @@
     "order_count": 1,
     "total_value_cr": 110.0,
     "revenue_fy": 96.0,
-    "market_cap": 1158.0,
+    "market_cap": 1156.0,
     "orders_pct_revenue": 114.58
   },
   {
@@ -149,7 +149,7 @@
     "order_count": 2,
     "total_value_cr": 225.11,
     "revenue_fy": 201.0,
-    "market_cap": 196.0,
+    "market_cap": 194.0,
     "orders_pct_revenue": 112.0
   },
   {
@@ -158,7 +158,7 @@
     "order_count": 1,
     "total_value_cr": 1629.03,
     "revenue_fy": 1456.0,
-    "market_cap": 1014.0,
+    "market_cap": 1017.0,
     "orders_pct_revenue": 111.88
   },
   {
@@ -167,7 +167,7 @@
     "order_count": 2,
     "total_value_cr": 1947.0,
     "revenue_fy": 1870.0,
-    "market_cap": 2091.0,
+    "market_cap": 2097.0,
     "orders_pct_revenue": 104.12
   },
   {
@@ -176,7 +176,7 @@
     "order_count": 1,
     "total_value_cr": 482.27,
     "revenue_fy": 503.0,
-    "market_cap": 611.0,
+    "market_cap": 620.0,
     "orders_pct_revenue": 95.88
   },
   {
@@ -194,7 +194,7 @@
     "order_count": 13,
     "total_value_cr": 870.33,
     "revenue_fy": 916.0,
-    "market_cap": 538.0,
+    "market_cap": 534.0,
     "orders_pct_revenue": 95.01
   },
   {
@@ -212,7 +212,7 @@
     "order_count": 1,
     "total_value_cr": 409.32,
     "revenue_fy": 492.0,
-    "market_cap": 4020.0,
+    "market_cap": 4023.0,
     "orders_pct_revenue": 83.2
   },
   {
@@ -221,7 +221,7 @@
     "order_count": 3,
     "total_value_cr": 255.48,
     "revenue_fy": 313.0,
-    "market_cap": 382.0,
+    "market_cap": 381.0,
     "orders_pct_revenue": 81.62
   },
   {
@@ -230,7 +230,7 @@
     "order_count": 9,
     "total_value_cr": 401.92,
     "revenue_fy": 528.0,
-    "market_cap": 433.0,
+    "market_cap": 431.0,
     "orders_pct_revenue": 76.12
   },
   {
@@ -248,7 +248,7 @@
     "order_count": 8,
     "total_value_cr": 2610.74,
     "revenue_fy": 3457.0,
-    "market_cap": 3331.0,
+    "market_cap": 3334.0,
     "orders_pct_revenue": 75.52
   },
   {
@@ -266,7 +266,7 @@
     "order_count": 1,
     "total_value_cr": 350.0,
     "revenue_fy": 472.0,
-    "market_cap": 2166.0,
+    "market_cap": 2182.0,
     "orders_pct_revenue": 74.15
   },
   {
@@ -275,7 +275,7 @@
     "order_count": 2,
     "total_value_cr": 54.57,
     "revenue_fy": 77.76,
-    "market_cap": 100.0,
+    "market_cap": 101.0,
     "orders_pct_revenue": 70.18
   },
   {
@@ -293,7 +293,7 @@
     "order_count": 2,
     "total_value_cr": 2332.0,
     "revenue_fy": 3541.0,
-    "market_cap": 11257.0,
+    "market_cap": 11266.0,
     "orders_pct_revenue": 65.86
   },
   {
@@ -302,7 +302,7 @@
     "order_count": 4,
     "total_value_cr": 552.0,
     "revenue_fy": 905.0,
-    "market_cap": 699.0,
+    "market_cap": 697.0,
     "orders_pct_revenue": 60.99
   },
   {
@@ -311,7 +311,7 @@
     "order_count": 2,
     "total_value_cr": 115.04,
     "revenue_fy": 203.0,
-    "market_cap": 558.0,
+    "market_cap": 550.0,
     "orders_pct_revenue": 56.67
   },
   {
@@ -320,7 +320,7 @@
     "order_count": 1,
     "total_value_cr": 3400.0,
     "revenue_fy": 6168.0,
-    "market_cap": 179440.0,
+    "market_cap": 184600.0,
     "orders_pct_revenue": 55.12
   },
   {
@@ -329,7 +329,7 @@
     "order_count": 3,
     "total_value_cr": 1124.83,
     "revenue_fy": 2076.0,
-    "market_cap": 10258.0,
+    "market_cap": 10296.0,
     "orders_pct_revenue": 54.18
   },
   {
@@ -338,7 +338,7 @@
     "order_count": 3,
     "total_value_cr": 350.0,
     "revenue_fy": 668.0,
-    "market_cap": 1513.0,
+    "market_cap": 1531.0,
     "orders_pct_revenue": 52.4
   },
   {
@@ -347,7 +347,7 @@
     "order_count": 6,
     "total_value_cr": 9464.0,
     "revenue_fy": 18127.0,
-    "market_cap": 7865.0,
+    "market_cap": 7854.0,
     "orders_pct_revenue": 52.21
   },
   {
@@ -356,7 +356,7 @@
     "order_count": 2,
     "total_value_cr": 532.0,
     "revenue_fy": 1039.0,
-    "market_cap": 1171.0,
+    "market_cap": 1169.0,
     "orders_pct_revenue": 51.2
   },
   {
@@ -365,7 +365,7 @@
     "order_count": 1,
     "total_value_cr": 439.77,
     "revenue_fy": 868.0,
-    "market_cap": 15035.0,
+    "market_cap": 15068.0,
     "orders_pct_revenue": 50.66
   },
   {
@@ -374,7 +374,7 @@
     "order_count": 4,
     "total_value_cr": 650.4,
     "revenue_fy": 1320.0,
-    "market_cap": 863.0,
+    "market_cap": 860.0,
     "orders_pct_revenue": 49.27
   },
   {
@@ -383,7 +383,7 @@
     "order_count": 2,
     "total_value_cr": 695.88,
     "revenue_fy": 1464.0,
-    "market_cap": 1008.0,
+    "market_cap": 1011.0,
     "orders_pct_revenue": 47.53
   },
   {
@@ -392,7 +392,7 @@
     "order_count": 2,
     "total_value_cr": 2663.0,
     "revenue_fy": 5731.0,
-    "market_cap": 5943.0,
+    "market_cap": 5914.0,
     "orders_pct_revenue": 46.47
   },
   {
@@ -401,7 +401,7 @@
     "order_count": 1,
     "total_value_cr": 1850.0,
     "revenue_fy": 4320.0,
-    "market_cap": 7602.0,
+    "market_cap": 7583.0,
     "orders_pct_revenue": 42.82
   },
   {
@@ -410,7 +410,7 @@
     "order_count": 1,
     "total_value_cr": 60.25,
     "revenue_fy": 170.0,
-    "market_cap": 233.0,
+    "market_cap": 229.0,
     "orders_pct_revenue": 35.44
   },
   {
@@ -419,7 +419,7 @@
     "order_count": 2,
     "total_value_cr": 188.71,
     "revenue_fy": 534.0,
-    "market_cap": 6101.0,
+    "market_cap": 6102.0,
     "orders_pct_revenue": 35.34
   },
   {
@@ -428,7 +428,7 @@
     "order_count": 3,
     "total_value_cr": 39.86,
     "revenue_fy": 115.0,
-    "market_cap": 234.0,
+    "market_cap": 233.0,
     "orders_pct_revenue": 34.66
   },
   {
@@ -437,7 +437,7 @@
     "order_count": 8,
     "total_value_cr": 2478.1,
     "revenue_fy": 7194.0,
-    "market_cap": 5510.0,
+    "market_cap": 5518.0,
     "orders_pct_revenue": 34.45
   },
   {
@@ -455,7 +455,7 @@
     "order_count": 2,
     "total_value_cr": 296.54,
     "revenue_fy": 902.0,
-    "market_cap": 2252.0,
+    "market_cap": 2261.0,
     "orders_pct_revenue": 32.88
   },
   {
@@ -464,7 +464,7 @@
     "order_count": 1,
     "total_value_cr": 1200.0,
     "revenue_fy": 3692.0,
-    "market_cap": 4661.0,
+    "market_cap": 4609.0,
     "orders_pct_revenue": 32.5
   },
   {
@@ -473,7 +473,7 @@
     "order_count": 1,
     "total_value_cr": 3469.0,
     "revenue_fy": 10894.0,
-    "market_cap": 6223.0,
+    "market_cap": 6228.0,
     "orders_pct_revenue": 31.84
   },
   {
@@ -482,7 +482,7 @@
     "order_count": 1,
     "total_value_cr": 800.0,
     "revenue_fy": 2534.0,
-    "market_cap": 7907.0,
+    "market_cap": 7900.0,
     "orders_pct_revenue": 31.57
   },
   {
@@ -500,7 +500,7 @@
     "order_count": 6,
     "total_value_cr": 387.81,
     "revenue_fy": 1257.0,
-    "market_cap": 805.0,
+    "market_cap": 802.0,
     "orders_pct_revenue": 30.85
   },
   {
@@ -509,7 +509,7 @@
     "order_count": 10,
     "total_value_cr": 1141.52,
     "revenue_fy": 3820.0,
-    "market_cap": 4475.0,
+    "market_cap": 4583.0,
     "orders_pct_revenue": 29.88
   },
   {
@@ -518,7 +518,7 @@
     "order_count": 5,
     "total_value_cr": 272.0,
     "revenue_fy": 939.0,
-    "market_cap": 1040.0,
+    "market_cap": 1041.0,
     "orders_pct_revenue": 28.97
   },
   {
@@ -527,7 +527,7 @@
     "order_count": 1,
     "total_value_cr": 208.0,
     "revenue_fy": 736.0,
-    "market_cap": 3643.0,
+    "market_cap": 3632.0,
     "orders_pct_revenue": 28.26
   },
   {
@@ -536,7 +536,7 @@
     "order_count": 3,
     "total_value_cr": 250.7,
     "revenue_fy": 909.0,
-    "market_cap": 2669.0,
+    "market_cap": 2652.0,
     "orders_pct_revenue": 27.58
   },
   {
@@ -545,7 +545,7 @@
     "order_count": 3,
     "total_value_cr": 487.09,
     "revenue_fy": 1787.0,
-    "market_cap": 1472.0,
+    "market_cap": 1471.0,
     "orders_pct_revenue": 27.26
   },
   {
@@ -554,7 +554,7 @@
     "order_count": 2,
     "total_value_cr": 17.74,
     "revenue_fy": 68.81,
-    "market_cap": 238.0,
+    "market_cap": 239.0,
     "orders_pct_revenue": 25.78
   },
   {
@@ -563,7 +563,7 @@
     "order_count": 1,
     "total_value_cr": 106.15,
     "revenue_fy": 417.0,
-    "market_cap": 6044.0,
+    "market_cap": 5987.0,
     "orders_pct_revenue": 25.46
   },
   {
@@ -581,7 +581,7 @@
     "order_count": 12,
     "total_value_cr": 600.2,
     "revenue_fy": 2456.0,
-    "market_cap": 2391.0,
+    "market_cap": 2392.0,
     "orders_pct_revenue": 24.44
   },
   {
@@ -599,7 +599,7 @@
     "order_count": 5,
     "total_value_cr": 130.49,
     "revenue_fy": 578.0,
-    "market_cap": 1743.0,
+    "market_cap": 1732.0,
     "orders_pct_revenue": 22.58
   },
   {
@@ -608,7 +608,7 @@
     "order_count": 1,
     "total_value_cr": 8.14,
     "revenue_fy": 36.17,
-    "market_cap": 138.0,
+    "market_cap": 135.0,
     "orders_pct_revenue": 22.5
   },
   {
@@ -617,7 +617,7 @@
     "order_count": 4,
     "total_value_cr": 1051.71,
     "revenue_fy": 4889.0,
-    "market_cap": 19889.0,
+    "market_cap": 19953.0,
     "orders_pct_revenue": 21.51
   },
   {
@@ -626,7 +626,7 @@
     "order_count": 4,
     "total_value_cr": 5144.0,
     "revenue_fy": 24446.0,
-    "market_cap": 21643.0,
+    "market_cap": 21630.0,
     "orders_pct_revenue": 21.04
   },
   {
@@ -635,7 +635,7 @@
     "order_count": 5,
     "total_value_cr": 209.0,
     "revenue_fy": 1013.0,
-    "market_cap": 3753.0,
+    "market_cap": 3736.0,
     "orders_pct_revenue": 20.63
   },
   {
@@ -644,7 +644,7 @@
     "order_count": 6,
     "total_value_cr": 245.74,
     "revenue_fy": 1204.0,
-    "market_cap": 1363.0,
+    "market_cap": 1345.0,
     "orders_pct_revenue": 20.41
   },
   {
@@ -653,7 +653,7 @@
     "order_count": 2,
     "total_value_cr": 584.03,
     "revenue_fy": 2888.0,
-    "market_cap": 4123.0,
+    "market_cap": 4121.0,
     "orders_pct_revenue": 20.22
   },
   {
@@ -671,7 +671,7 @@
     "order_count": 2,
     "total_value_cr": 52.7,
     "revenue_fy": 309.0,
-    "market_cap": 708.0,
+    "market_cap": 696.0,
     "orders_pct_revenue": 17.06
   },
   {
@@ -680,7 +680,7 @@
     "order_count": 1,
     "total_value_cr": 464.2,
     "revenue_fy": 2770.0,
-    "market_cap": 8708.0,
+    "market_cap": 8699.0,
     "orders_pct_revenue": 16.76
   },
   {
@@ -698,7 +698,7 @@
     "order_count": 3,
     "total_value_cr": 36.51,
     "revenue_fy": 226.0,
-    "market_cap": 733.0,
+    "market_cap": 736.0,
     "orders_pct_revenue": 16.15
   },
   {
@@ -707,7 +707,7 @@
     "order_count": 2,
     "total_value_cr": 233.56,
     "revenue_fy": 1560.0,
-    "market_cap": 2233.0,
+    "market_cap": 2235.0,
     "orders_pct_revenue": 14.97
   },
   {
@@ -725,7 +725,7 @@
     "order_count": 1,
     "total_value_cr": 341.46,
     "revenue_fy": 2476.0,
-    "market_cap": 9479.0,
+    "market_cap": 9474.0,
     "orders_pct_revenue": 13.79
   },
   {
@@ -734,7 +734,7 @@
     "order_count": 1,
     "total_value_cr": 834.36,
     "revenue_fy": 6521.0,
-    "market_cap": 25469.0,
+    "market_cap": 25560.0,
     "orders_pct_revenue": 12.79
   },
   {
@@ -752,7 +752,7 @@
     "order_count": 1,
     "total_value_cr": 5.0,
     "revenue_fy": 41.86,
-    "market_cap": 481.0,
+    "market_cap": 483.0,
     "orders_pct_revenue": 11.94
   },
   {
@@ -761,7 +761,7 @@
     "order_count": 19,
     "total_value_cr": 546.55,
     "revenue_fy": 4622.0,
-    "market_cap": 6711.0,
+    "market_cap": 6692.0,
     "orders_pct_revenue": 11.82
   },
   {
@@ -779,7 +779,7 @@
     "order_count": 2,
     "total_value_cr": 50.0,
     "revenue_fy": 430.0,
-    "market_cap": 1952.0,
+    "market_cap": 1945.0,
     "orders_pct_revenue": 11.63
   },
   {
@@ -788,7 +788,7 @@
     "order_count": 4,
     "total_value_cr": 53.88,
     "revenue_fy": 539.0,
-    "market_cap": 1317.0,
+    "market_cap": 1306.0,
     "orders_pct_revenue": 10.0
   },
   {
@@ -797,8 +797,26 @@
     "order_count": 2,
     "total_value_cr": 35.62,
     "revenue_fy": 361.0,
-    "market_cap": 9667.0,
+    "market_cap": 9628.0,
     "orders_pct_revenue": 9.87
+  },
+  {
+    "code": "3IINFOLTD",
+    "name": "3i Infotech Limited",
+    "order_count": 2,
+    "total_value_cr": 27.85,
+    "revenue_fy": 302.0,
+    "market_cap": 318.0,
+    "orders_pct_revenue": 9.22
+  },
+  {
+    "code": "544940",
+    "name": "Robokidz Eduventures Ltd",
+    "order_count": 1,
+    "total_value_cr": 8.36,
+    "revenue_fy": 93.14,
+    "market_cap": 150.0,
+    "orders_pct_revenue": 8.98
   },
   {
     "code": "MSTCLTD",
@@ -806,7 +824,7 @@
     "order_count": 2,
     "total_value_cr": 35.62,
     "revenue_fy": 411.0,
-    "market_cap": 4031.0,
+    "market_cap": 4054.0,
     "orders_pct_revenue": 8.67
   },
   {
@@ -815,26 +833,17 @@
     "order_count": 3,
     "total_value_cr": 50.67,
     "revenue_fy": 612.0,
-    "market_cap": 6181.0,
+    "market_cap": 6139.0,
     "orders_pct_revenue": 8.28
-  },
-  {
-    "code": "3IINFOLTD",
-    "name": "3i Infotech Limited",
-    "order_count": 1,
-    "total_value_cr": 24.48,
-    "revenue_fy": 302.0,
-    "market_cap": 318.0,
-    "orders_pct_revenue": 8.11
   },
   {
     "code": "DSSL",
     "name": "Dynacons Systems & Solutions Limited",
     "order_count": 3,
-    "total_value_cr": 122.75,
+    "total_value_cr": 122.07,
     "revenue_fy": 1604.0,
-    "market_cap": 1313.0,
-    "orders_pct_revenue": 7.65
+    "market_cap": 1312.0,
+    "orders_pct_revenue": 7.61
   },
   {
     "code": "IONEXCHANG",
@@ -842,17 +851,17 @@
     "order_count": 1,
     "total_value_cr": 199.2,
     "revenue_fy": 2734.0,
-    "market_cap": 3681.0,
+    "market_cap": 3634.0,
     "orders_pct_revenue": 7.29
   },
   {
     "code": "BHEL",
     "name": "Bharat Heavy Electricals Limited",
-    "order_count": 4,
-    "total_value_cr": 2500.0,
+    "order_count": 5,
+    "total_value_cr": 2650.0,
     "revenue_fy": 37782.0,
-    "market_cap": 147918.0,
-    "orders_pct_revenue": 6.62
+    "market_cap": 148336.0,
+    "orders_pct_revenue": 7.01
   },
   {
     "code": "542668",
@@ -867,10 +876,10 @@
     "code": "BEL",
     "name": "Bharat Electronics Limited",
     "order_count": 5,
-    "total_value_cr": 1794.0,
+    "total_value_cr": 1790.0,
     "revenue_fy": 30123.0,
-    "market_cap": 292574.0,
-    "orders_pct_revenue": 5.96
+    "market_cap": 293268.0,
+    "orders_pct_revenue": 5.94
   },
   {
     "code": "INTERARCH",
@@ -878,7 +887,7 @@
     "order_count": 4,
     "total_value_cr": 116.0,
     "revenue_fy": 1991.0,
-    "market_cap": 2508.0,
+    "market_cap": 2500.0,
     "orders_pct_revenue": 5.83
   },
   {
@@ -887,7 +896,7 @@
     "order_count": 2,
     "total_value_cr": 50.0,
     "revenue_fy": 886.0,
-    "market_cap": 2084.0,
+    "market_cap": 2081.0,
     "orders_pct_revenue": 5.64
   },
   {
@@ -896,7 +905,7 @@
     "order_count": 3,
     "total_value_cr": 18.48,
     "revenue_fy": 337.0,
-    "market_cap": 240.0,
+    "market_cap": 239.0,
     "orders_pct_revenue": 5.48
   },
   {
@@ -905,7 +914,7 @@
     "order_count": 1,
     "total_value_cr": 204.5,
     "revenue_fy": 3788.0,
-    "market_cap": 3620.0,
+    "market_cap": 3604.0,
     "orders_pct_revenue": 5.4
   },
   {
@@ -923,7 +932,7 @@
     "order_count": 1,
     "total_value_cr": 252.0,
     "revenue_fy": 4972.0,
-    "market_cap": 3318.0,
+    "market_cap": 3294.0,
     "orders_pct_revenue": 5.07
   },
   {
@@ -932,7 +941,7 @@
     "order_count": 1,
     "total_value_cr": 128.0,
     "revenue_fy": 2713.0,
-    "market_cap": 7778.0,
+    "market_cap": 7787.0,
     "orders_pct_revenue": 4.72
   },
   {
@@ -959,7 +968,7 @@
     "order_count": 1,
     "total_value_cr": 18.25,
     "revenue_fy": 413.0,
-    "market_cap": 633.0,
+    "market_cap": 634.0,
     "orders_pct_revenue": 4.42
   },
   {
@@ -968,17 +977,8 @@
     "order_count": 1,
     "total_value_cr": 11.12,
     "revenue_fy": 312.0,
-    "market_cap": 321.0,
+    "market_cap": 318.0,
     "orders_pct_revenue": 3.56
-  },
-  {
-    "code": "APTECHT",
-    "name": "Aptech Limited",
-    "order_count": 7,
-    "total_value_cr": 9.92,
-    "revenue_fy": 283.0,
-    "market_cap": 394.0,
-    "orders_pct_revenue": 3.51
   },
   {
     "code": "AARON",
@@ -995,7 +995,7 @@
     "order_count": 3,
     "total_value_cr": 214.98,
     "revenue_fy": 7698.0,
-    "market_cap": 13641.0,
+    "market_cap": 13547.0,
     "orders_pct_revenue": 2.79
   },
   {
@@ -1013,7 +1013,7 @@
     "order_count": 4,
     "total_value_cr": 39.56,
     "revenue_fy": 1447.0,
-    "market_cap": 4846.0,
+    "market_cap": 4834.0,
     "orders_pct_revenue": 2.73
   },
   {
@@ -1022,8 +1022,17 @@
     "order_count": 3,
     "total_value_cr": 59.2,
     "revenue_fy": 2326.0,
-    "market_cap": 8411.0,
+    "market_cap": 8428.0,
     "orders_pct_revenue": 2.55
+  },
+  {
+    "code": "APTECHT",
+    "name": "Aptech Limited",
+    "order_count": 7,
+    "total_value_cr": 7.19,
+    "revenue_fy": 283.0,
+    "market_cap": 395.0,
+    "orders_pct_revenue": 2.54
   },
   {
     "code": "SILVERTUC",
@@ -1031,7 +1040,7 @@
     "order_count": 2,
     "total_value_cr": 8.6,
     "revenue_fy": 348.0,
-    "market_cap": 1514.0,
+    "market_cap": 1484.0,
     "orders_pct_revenue": 2.47
   },
   {
@@ -1040,7 +1049,7 @@
     "order_count": 2,
     "total_value_cr": 96.95,
     "revenue_fy": 4140.0,
-    "market_cap": 6519.0,
+    "market_cap": 6474.0,
     "orders_pct_revenue": 2.34
   },
   {
@@ -1049,7 +1058,7 @@
     "order_count": 4,
     "total_value_cr": 448.32,
     "revenue_fy": 19187.0,
-    "market_cap": 6743.0,
+    "market_cap": 6706.0,
     "orders_pct_revenue": 2.34
   },
   {
@@ -1058,7 +1067,7 @@
     "order_count": 1,
     "total_value_cr": 12.53,
     "revenue_fy": 597.0,
-    "market_cap": 171.0,
+    "market_cap": 173.0,
     "orders_pct_revenue": 2.1
   },
   {
@@ -1067,8 +1076,17 @@
     "order_count": 2,
     "total_value_cr": 65.38,
     "revenue_fy": 3189.0,
-    "market_cap": 9375.0,
+    "market_cap": 9301.0,
     "orders_pct_revenue": 2.05
+  },
+  {
+    "code": "HEGAM",
+    "name": "HEG Advanced Materials Limited",
+    "order_count": 2,
+    "total_value_cr": 25.76,
+    "revenue_fy": 1270.0,
+    "market_cap": 10746.0,
+    "orders_pct_revenue": 2.03
   },
   {
     "code": "NBCC",
@@ -1076,7 +1094,7 @@
     "order_count": 1,
     "total_value_cr": 206.7,
     "revenue_fy": 10714.0,
-    "market_cap": 18630.0,
+    "market_cap": 18414.0,
     "orders_pct_revenue": 1.93
   },
   {
@@ -1085,7 +1103,7 @@
     "order_count": 2,
     "total_value_cr": 11.91,
     "revenue_fy": 623.0,
-    "market_cap": 1181.0,
+    "market_cap": 1175.0,
     "orders_pct_revenue": 1.91
   },
   {
@@ -1094,7 +1112,7 @@
     "order_count": 1,
     "total_value_cr": 650.0,
     "revenue_fy": 34771.0,
-    "market_cap": 357795.0,
+    "market_cap": 350940.0,
     "orders_pct_revenue": 1.87
   },
   {
@@ -1112,7 +1130,7 @@
     "order_count": 1,
     "total_value_cr": 31.0,
     "revenue_fy": 1765.0,
-    "market_cap": 16423.0,
+    "market_cap": 16328.0,
     "orders_pct_revenue": 1.76
   },
   {
@@ -1121,7 +1139,7 @@
     "order_count": 4,
     "total_value_cr": 2.64,
     "revenue_fy": 162.0,
-    "market_cap": 86.4,
+    "market_cap": 87.8,
     "orders_pct_revenue": 1.63
   },
   {
@@ -1130,7 +1148,7 @@
     "order_count": 2,
     "total_value_cr": 3.22,
     "revenue_fy": 241.0,
-    "market_cap": 225.0,
+    "market_cap": 223.0,
     "orders_pct_revenue": 1.34
   },
   {
@@ -1139,7 +1157,7 @@
     "order_count": 1,
     "total_value_cr": 6.98,
     "revenue_fy": 551.0,
-    "market_cap": 6495.0,
+    "market_cap": 6494.0,
     "orders_pct_revenue": 1.27
   },
   {
@@ -1148,7 +1166,7 @@
     "order_count": 1,
     "total_value_cr": 58.2,
     "revenue_fy": 4665.0,
-    "market_cap": 4549.0,
+    "market_cap": 4540.0,
     "orders_pct_revenue": 1.25
   },
   {
@@ -1157,7 +1175,7 @@
     "order_count": 1,
     "total_value_cr": 6.0,
     "revenue_fy": 489.0,
-    "market_cap": 5515.0,
+    "market_cap": 5536.0,
     "orders_pct_revenue": 1.23
   },
   {
@@ -1166,7 +1184,7 @@
     "order_count": 1,
     "total_value_cr": 5.0,
     "revenue_fy": 440.0,
-    "market_cap": 603.0,
+    "market_cap": 602.0,
     "orders_pct_revenue": 1.14
   },
   {
@@ -1175,7 +1193,7 @@
     "order_count": 1,
     "total_value_cr": 96.96,
     "revenue_fy": 8585.0,
-    "market_cap": 4182.0,
+    "market_cap": 4162.0,
     "orders_pct_revenue": 1.13
   },
   {
@@ -1184,7 +1202,7 @@
     "order_count": 2,
     "total_value_cr": 38.14,
     "revenue_fy": 3363.0,
-    "market_cap": 9942.0,
+    "market_cap": 9848.0,
     "orders_pct_revenue": 1.13
   },
   {
@@ -1193,7 +1211,7 @@
     "order_count": 1,
     "total_value_cr": 0.32,
     "revenue_fy": 30.85,
-    "market_cap": 31.7,
+    "market_cap": 31.9,
     "orders_pct_revenue": 1.04
   },
   {
@@ -1202,7 +1220,7 @@
     "order_count": 1,
     "total_value_cr": 19.8,
     "revenue_fy": 1929.0,
-    "market_cap": 319.0,
+    "market_cap": 326.0,
     "orders_pct_revenue": 1.03
   },
   {
@@ -1211,7 +1229,7 @@
     "order_count": 1,
     "total_value_cr": 7.0,
     "revenue_fy": 689.0,
-    "market_cap": 2080.0,
+    "market_cap": 2082.0,
     "orders_pct_revenue": 1.02
   },
   {
@@ -1220,7 +1238,7 @@
     "order_count": 1,
     "total_value_cr": 1.13,
     "revenue_fy": 117.0,
-    "market_cap": 350.0,
+    "market_cap": 349.0,
     "orders_pct_revenue": 0.97
   },
   {
@@ -1229,7 +1247,7 @@
     "order_count": 3,
     "total_value_cr": 2.18,
     "revenue_fy": 258.0,
-    "market_cap": 3442.0,
+    "market_cap": 3435.0,
     "orders_pct_revenue": 0.84
   },
   {
@@ -1247,7 +1265,7 @@
     "order_count": 7,
     "total_value_cr": 7.04,
     "revenue_fy": 1119.0,
-    "market_cap": 474.0,
+    "market_cap": 476.0,
     "orders_pct_revenue": 0.63
   },
   {
@@ -1258,6 +1276,15 @@
     "revenue_fy": 51.82,
     "market_cap": 104.0,
     "orders_pct_revenue": 0.58
+  },
+  {
+    "code": "TEJASNET",
+    "name": "Tejas Networks Limited",
+    "order_count": 1,
+    "total_value_cr": 7.7,
+    "revenue_fy": 1444.0,
+    "market_cap": 6885.0,
+    "orders_pct_revenue": 0.53
   },
   {
     "code": "VSTL",
@@ -1274,7 +1301,7 @@
     "order_count": 1,
     "total_value_cr": 9.07,
     "revenue_fy": 2632.0,
-    "market_cap": 558.0,
+    "market_cap": 560.0,
     "orders_pct_revenue": 0.34
   },
   {
@@ -1283,7 +1310,7 @@
     "order_count": 1,
     "total_value_cr": 0.43,
     "revenue_fy": 138.0,
-    "market_cap": 129.0,
+    "market_cap": 130.0,
     "orders_pct_revenue": 0.31
   },
   {
@@ -1292,7 +1319,7 @@
     "order_count": 2,
     "total_value_cr": 10.8,
     "revenue_fy": 3672.0,
-    "market_cap": 29832.0,
+    "market_cap": 29989.0,
     "orders_pct_revenue": 0.29
   },
   {
@@ -1301,7 +1328,7 @@
     "order_count": 1,
     "total_value_cr": 1.22,
     "revenue_fy": 420.0,
-    "market_cap": 3105.0,
+    "market_cap": 3104.0,
     "orders_pct_revenue": 0.29
   },
   {
@@ -1310,7 +1337,7 @@
     "order_count": 1,
     "total_value_cr": 10.36,
     "revenue_fy": 4142.0,
-    "market_cap": 8045.0,
+    "market_cap": 8047.0,
     "orders_pct_revenue": 0.25
   },
   {
@@ -1328,7 +1355,7 @@
     "order_count": 4,
     "total_value_cr": 1.85,
     "revenue_fy": 1085.0,
-    "market_cap": 3397.0,
+    "market_cap": 3416.0,
     "orders_pct_revenue": 0.17
   },
   {
@@ -1337,7 +1364,7 @@
     "order_count": 1,
     "total_value_cr": 3.78,
     "revenue_fy": 3584.0,
-    "market_cap": 103027.0,
+    "market_cap": 103106.0,
     "orders_pct_revenue": 0.11
   },
   {
@@ -1346,7 +1373,7 @@
     "order_count": 1,
     "total_value_cr": 0.33,
     "revenue_fy": 325.0,
-    "market_cap": 903.0,
+    "market_cap": 901.0,
     "orders_pct_revenue": 0.1
   },
   {
@@ -1355,7 +1382,7 @@
     "order_count": 1,
     "total_value_cr": 2.27,
     "revenue_fy": 2230.0,
-    "market_cap": 4495.0,
+    "market_cap": 4464.0,
     "orders_pct_revenue": 0.1
   },
   {
@@ -1364,7 +1391,7 @@
     "order_count": 1,
     "total_value_cr": 5.0,
     "revenue_fy": 9798.0,
-    "market_cap": 47387.0,
+    "market_cap": 47216.0,
     "orders_pct_revenue": 0.05
   },
   {
@@ -1382,7 +1409,7 @@
     "order_count": 1,
     "total_value_cr": 4.57,
     "revenue_fy": 10898.0,
-    "market_cap": 15814.0,
+    "market_cap": 15796.0,
     "orders_pct_revenue": 0.04
   },
   {
@@ -1391,7 +1418,7 @@
     "order_count": 1,
     "total_value_cr": 0.85,
     "revenue_fy": 2013.0,
-    "market_cap": 3843.0,
+    "market_cap": 3841.0,
     "orders_pct_revenue": 0.04
   },
   {
@@ -1400,7 +1427,16 @@
     "order_count": 1,
     "total_value_cr": 0.5,
     "revenue_fy": 1505.0,
-    "market_cap": 226.0,
+    "market_cap": 225.0,
+    "orders_pct_revenue": 0.03
+  },
+  {
+    "code": "PFIZER",
+    "name": "Pfizer Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.88,
+    "revenue_fy": 2654.0,
+    "market_cap": 16456.0,
     "orders_pct_revenue": 0.03
   },
   {
@@ -1409,7 +1445,7 @@
     "order_count": 1,
     "total_value_cr": 0.57,
     "revenue_fy": 1861.0,
-    "market_cap": 1457.0,
+    "market_cap": 1464.0,
     "orders_pct_revenue": 0.03
   },
   {
@@ -1418,7 +1454,7 @@
     "order_count": 1,
     "total_value_cr": 1.16,
     "revenue_fy": 17111.0,
-    "market_cap": 103873.0,
+    "market_cap": 104177.0,
     "orders_pct_revenue": 0.01
   },
   {
@@ -1427,7 +1463,7 @@
     "order_count": 1,
     "total_value_cr": 0.09,
     "revenue_fy": 974.0,
-    "market_cap": 1510.0,
+    "market_cap": 1501.0,
     "orders_pct_revenue": 0.01
   },
   {
@@ -1436,7 +1472,7 @@
     "order_count": 13,
     "total_value_cr": 4.5,
     "revenue_fy": 164701.0,
-    "market_cap": 575064.0,
+    "market_cap": 576165.0,
     "orders_pct_revenue": 0.0
   },
   {
@@ -1445,7 +1481,7 @@
     "order_count": 1,
     "total_value_cr": 0.23,
     "revenue_fy": 8242.0,
-    "market_cap": 26703.0,
+    "market_cap": 26694.0,
     "orders_pct_revenue": 0.0
   },
   {
@@ -1454,7 +1490,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 974.0,
-    "market_cap": 7209.0,
+    "market_cap": 7221.0,
     "orders_pct_revenue": null
   },
   {
@@ -1463,7 +1499,7 @@
     "order_count": 6,
     "total_value_cr": 0.0,
     "revenue_fy": 145.0,
-    "market_cap": 298.0,
+    "market_cap": 295.0,
     "orders_pct_revenue": null
   },
   {
@@ -1472,7 +1508,7 @@
     "order_count": 8,
     "total_value_cr": 0.0,
     "revenue_fy": 2019.0,
-    "market_cap": 2081.0,
+    "market_cap": 2080.0,
     "orders_pct_revenue": null
   },
   {
@@ -1481,7 +1517,7 @@
     "order_count": 10,
     "total_value_cr": 0.0,
     "revenue_fy": 3216.0,
-    "market_cap": 5897.0,
+    "market_cap": 5895.0,
     "orders_pct_revenue": null
   },
   {
@@ -1490,7 +1526,7 @@
     "order_count": 4,
     "total_value_cr": 0.0,
     "revenue_fy": 408.0,
-    "market_cap": 40816.0,
+    "market_cap": 40752.0,
     "orders_pct_revenue": null
   },
   {
@@ -1508,7 +1544,7 @@
     "order_count": 3,
     "total_value_cr": 0.0,
     "revenue_fy": 1953.0,
-    "market_cap": 5189.0,
+    "market_cap": 5094.0,
     "orders_pct_revenue": null
   },
   {
@@ -1517,7 +1553,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 594.0,
-    "market_cap": 1276.0,
+    "market_cap": 1268.0,
     "orders_pct_revenue": null
   },
   {
@@ -1526,7 +1562,7 @@
     "order_count": 2,
     "total_value_cr": 0.0,
     "revenue_fy": 2861.0,
-    "market_cap": 5304.0,
+    "market_cap": 5313.0,
     "orders_pct_revenue": null
   },
   {
@@ -1535,7 +1571,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 1368.0,
-    "market_cap": 9476.0,
+    "market_cap": 9448.0,
     "orders_pct_revenue": null
   },
   {
@@ -1544,7 +1580,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 520.0,
-    "market_cap": 569.0,
+    "market_cap": 565.0,
     "orders_pct_revenue": null
   },
   {
@@ -1562,7 +1598,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 2591.0,
-    "market_cap": 15743.0,
+    "market_cap": 15788.0,
     "orders_pct_revenue": null
   },
   {
@@ -1571,7 +1607,7 @@
     "order_count": 3,
     "total_value_cr": 0.0,
     "revenue_fy": 10031.0,
-    "market_cap": 16112.0,
+    "market_cap": 16165.0,
     "orders_pct_revenue": null
   },
   {
@@ -1580,7 +1616,7 @@
     "order_count": 2,
     "total_value_cr": 0.0,
     "revenue_fy": 2849.0,
-    "market_cap": 10885.0,
+    "market_cap": 10857.0,
     "orders_pct_revenue": null
   },
   {
@@ -1589,7 +1625,7 @@
     "order_count": 3,
     "total_value_cr": 0.0,
     "revenue_fy": 20118.0,
-    "market_cap": 36008.0,
+    "market_cap": 36019.0,
     "orders_pct_revenue": null
   },
   {
@@ -1607,7 +1643,7 @@
     "order_count": 4,
     "total_value_cr": 0.0,
     "revenue_fy": 8875.0,
-    "market_cap": 28944.0,
+    "market_cap": 29050.0,
     "orders_pct_revenue": null
   },
   {
@@ -1616,7 +1652,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 682.0,
-    "market_cap": 3424.0,
+    "market_cap": 3380.0,
     "orders_pct_revenue": null
   },
   {
@@ -1625,7 +1661,7 @@
     "order_count": 2,
     "total_value_cr": 0.0,
     "revenue_fy": 5317.0,
-    "market_cap": 6837.0,
+    "market_cap": 6876.0,
     "orders_pct_revenue": null
   },
   {
@@ -1634,7 +1670,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 2034.0,
-    "market_cap": 2644.0,
+    "market_cap": 2655.0,
     "orders_pct_revenue": null
   },
   {
@@ -1643,7 +1679,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 814.0,
-    "market_cap": 1813.0,
+    "market_cap": 1808.0,
     "orders_pct_revenue": null
   },
   {
@@ -1652,7 +1688,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 572.0,
-    "market_cap": 280.0,
+    "market_cap": 279.0,
     "orders_pct_revenue": null
   },
   {
@@ -1670,7 +1706,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 1280.0,
-    "market_cap": 4130.0,
+    "market_cap": 4127.0,
     "orders_pct_revenue": null
   },
   {
@@ -1679,7 +1715,7 @@
     "order_count": 2,
     "total_value_cr": 0.0,
     "revenue_fy": 282.0,
-    "market_cap": 983.0,
+    "market_cap": 979.0,
     "orders_pct_revenue": null
   },
   {
@@ -1688,7 +1724,7 @@
     "order_count": 2,
     "total_value_cr": 0.0,
     "revenue_fy": 9086.0,
-    "market_cap": 29391.0,
+    "market_cap": 29338.0,
     "orders_pct_revenue": null
   },
   {
@@ -1697,7 +1733,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 4228.0,
-    "market_cap": 3966.0,
+    "market_cap": 3964.0,
     "orders_pct_revenue": null
   },
   {
@@ -1706,7 +1742,7 @@
     "order_count": 3,
     "total_value_cr": 0.0,
     "revenue_fy": 2651.0,
-    "market_cap": 1422.0,
+    "market_cap": 1417.0,
     "orders_pct_revenue": null
   },
   {
@@ -1724,7 +1760,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 640.0,
-    "market_cap": 595.0,
+    "market_cap": 599.0,
     "orders_pct_revenue": null
   },
   {
@@ -1733,7 +1769,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 43.0,
-    "market_cap": 912.0,
+    "market_cap": 916.0,
     "orders_pct_revenue": null
   },
   {
@@ -1742,7 +1778,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 1729.0,
-    "market_cap": 2136.0,
+    "market_cap": 2128.0,
     "orders_pct_revenue": null
   },
   {
@@ -1751,7 +1787,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 3283.0,
-    "market_cap": 38764.0,
+    "market_cap": 39468.0,
     "orders_pct_revenue": null
   },
   {
@@ -1760,7 +1796,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 1079.0,
-    "market_cap": 2528.0,
+    "market_cap": 2512.0,
     "orders_pct_revenue": null
   },
   {
@@ -1769,7 +1805,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 801.0,
-    "market_cap": 1139.0,
+    "market_cap": 1149.0,
     "orders_pct_revenue": null
   },
   {
@@ -1778,7 +1814,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 591.0,
-    "market_cap": 1064.0,
+    "market_cap": 1072.0,
     "orders_pct_revenue": null
   },
   {
@@ -1787,7 +1823,7 @@
     "order_count": 2,
     "total_value_cr": 0.0,
     "revenue_fy": 8854.0,
-    "market_cap": 9542.0,
+    "market_cap": 9550.0,
     "orders_pct_revenue": null
   },
   {
@@ -1805,7 +1841,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 512.0,
-    "market_cap": 3211.0,
+    "market_cap": 3212.0,
     "orders_pct_revenue": null
   },
   {
@@ -1823,7 +1859,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 2851.0,
-    "market_cap": 8732.0,
+    "market_cap": 8752.0,
     "orders_pct_revenue": null
   },
   {
@@ -1832,7 +1868,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 503.0,
-    "market_cap": 585.0,
+    "market_cap": 588.0,
     "orders_pct_revenue": null
   },
   {
@@ -1841,7 +1877,7 @@
     "order_count": 3,
     "total_value_cr": 0.0,
     "revenue_fy": 1670.0,
-    "market_cap": 570.0,
+    "market_cap": 567.0,
     "orders_pct_revenue": null
   },
   {
@@ -1850,7 +1886,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 810.0,
-    "market_cap": 2103.0,
+    "market_cap": 2109.0,
     "orders_pct_revenue": null
   },
   {
@@ -1859,7 +1895,7 @@
     "order_count": 2,
     "total_value_cr": 0.0,
     "revenue_fy": 2725.0,
-    "market_cap": 7630.0,
+    "market_cap": 7632.0,
     "orders_pct_revenue": null
   },
   {
@@ -1868,16 +1904,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 2326.0,
-    "market_cap": 2614.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "HEGAM",
-    "name": "HEG Advanced Materials Limited",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 1270.0,
-    "market_cap": 10763.0,
+    "market_cap": 2642.0,
     "orders_pct_revenue": null
   },
   {
@@ -1886,7 +1913,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 2414.0,
-    "market_cap": 19096.0,
+    "market_cap": 18634.0,
     "orders_pct_revenue": null
   },
   {
@@ -1895,7 +1922,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 320.0,
-    "market_cap": 230.0,
+    "market_cap": 222.0,
     "orders_pct_revenue": null
   },
   {
@@ -1904,7 +1931,43 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 332.0,
-    "market_cap": 4056.0,
+    "market_cap": 4019.0,
+    "orders_pct_revenue": null
+  },
+  {
+    "code": "ARE&M",
+    "name": "Amara Raja Energy & Mobility Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.0,
+    "revenue_fy": 14695.0,
+    "market_cap": 12518.0,
+    "orders_pct_revenue": null
+  },
+  {
+    "code": "DYNAMIC",
+    "name": "Dynamic Services & Security Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.0,
+    "revenue_fy": 494.0,
+    "market_cap": 251.0,
+    "orders_pct_revenue": null
+  },
+  {
+    "code": "526711",
+    "name": "Adarsh Plant Protect Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.0,
+    "revenue_fy": 11.25,
+    "market_cap": 18.2,
+    "orders_pct_revenue": null
+  },
+  {
+    "code": "BAJAJST",
+    "name": "Bajaj Steel Industries Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.0,
+    "revenue_fy": 485.0,
+    "market_cap": 560.0,
     "orders_pct_revenue": null
   },
   {
@@ -1922,7 +1985,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 269.0,
-    "market_cap": 157.0,
+    "market_cap": 149.0,
     "orders_pct_revenue": null
   },
   {
@@ -1931,7 +1994,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 2738.0,
-    "market_cap": 8962.0,
+    "market_cap": 8971.0,
     "orders_pct_revenue": null
   },
   {
@@ -1940,7 +2003,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 387.0,
-    "market_cap": 6888.0,
+    "market_cap": 6878.0,
     "orders_pct_revenue": null
   },
   {
@@ -1949,7 +2012,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 10837.0,
-    "market_cap": 56465.0,
+    "market_cap": 56265.0,
     "orders_pct_revenue": null
   },
   {
@@ -1976,7 +2039,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 38.97,
-    "market_cap": 78.4,
+    "market_cap": 78.0,
     "orders_pct_revenue": null
   },
   {
@@ -2003,7 +2066,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 96.68,
-    "market_cap": 55.3,
+    "market_cap": 52.6,
     "orders_pct_revenue": null
   },
   {
@@ -2021,7 +2084,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 888.0,
-    "market_cap": 2049.0,
+    "market_cap": 2056.0,
     "orders_pct_revenue": null
   },
   {
@@ -2030,7 +2093,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 83.0,
-    "market_cap": 439.0,
+    "market_cap": 440.0,
     "orders_pct_revenue": null
   },
   {
@@ -2048,7 +2111,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 1036.0,
-    "market_cap": 1911.0,
+    "market_cap": 1921.0,
     "orders_pct_revenue": null
   },
   {
@@ -2057,7 +2120,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 1920.0,
-    "market_cap": 3002.0,
+    "market_cap": 3010.0,
     "orders_pct_revenue": null
   },
   {
@@ -2066,7 +2129,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 78.55,
-    "market_cap": 93.2,
+    "market_cap": 91.8,
     "orders_pct_revenue": null
   },
   {
@@ -2075,7 +2138,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 4423.0,
-    "market_cap": 21984.0,
+    "market_cap": 21914.0,
     "orders_pct_revenue": null
   },
   {
@@ -2093,7 +2156,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 1036.0,
-    "market_cap": 1567.0,
+    "market_cap": 1555.0,
     "orders_pct_revenue": null
   },
   {
@@ -2120,7 +2183,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 180.0,
-    "market_cap": 247.0,
+    "market_cap": 243.0,
     "orders_pct_revenue": null
   },
   {
@@ -2129,7 +2192,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 1577.0,
-    "market_cap": 1855.0,
+    "market_cap": 1852.0,
     "orders_pct_revenue": null
   },
   {
@@ -2138,7 +2201,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 22.86,
-    "market_cap": 59.6,
+    "market_cap": 59.5,
     "orders_pct_revenue": null
   },
   {
@@ -2156,12 +2219,12 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 4594.0,
-    "market_cap": 2244.0,
+    "market_cap": 2250.0,
     "orders_pct_revenue": null
   },
   {
     "code": "539143",
-    "name": "Panth Infinity Ltd",
+    "name": "Panth Infracon Ltd",
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 107.0,
@@ -2183,7 +2246,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 103.0,
-    "market_cap": 107.0,
+    "market_cap": 106.0,
     "orders_pct_revenue": null
   },
   {
@@ -2210,7 +2273,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 4.73,
-    "market_cap": 716.0,
+    "market_cap": 681.0,
     "orders_pct_revenue": null
   },
   {
@@ -2219,7 +2282,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 199.0,
-    "market_cap": 326.0,
+    "market_cap": 327.0,
     "orders_pct_revenue": null
   },
   {
@@ -2228,7 +2291,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 411.0,
-    "market_cap": 272.0,
+    "market_cap": 273.0,
     "orders_pct_revenue": null
   },
   {
@@ -2264,7 +2327,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 599.0,
-    "market_cap": 7172.0,
+    "market_cap": 7197.0,
     "orders_pct_revenue": null
   },
   {
@@ -2282,7 +2345,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 92.0,
-    "market_cap": 496.0,
+    "market_cap": 499.0,
     "orders_pct_revenue": null
   },
   {
@@ -2300,7 +2363,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 1919.0,
-    "market_cap": 1297.0,
+    "market_cap": 1302.0,
     "orders_pct_revenue": null
   },
   {
@@ -2309,7 +2372,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 210.0,
-    "market_cap": 275.0,
+    "market_cap": 274.0,
     "orders_pct_revenue": null
   },
   {
@@ -2318,7 +2381,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 3224.0,
-    "market_cap": 656.0,
+    "market_cap": 661.0,
     "orders_pct_revenue": null
   },
   {
@@ -2345,7 +2408,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 492.0,
-    "market_cap": 621.0,
+    "market_cap": 597.0,
     "orders_pct_revenue": null
   },
   {
@@ -2354,7 +2417,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 131870.0,
-    "market_cap": 166188.0,
+    "market_cap": 165843.0,
     "orders_pct_revenue": null
   },
   {
@@ -2372,7 +2435,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 624.0,
-    "market_cap": 3282.0,
+    "market_cap": 3259.0,
     "orders_pct_revenue": null
   },
   {
@@ -2399,16 +2462,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 3049.0,
-    "market_cap": 23946.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "DYNAMIC",
-    "name": "Dynamic Services & Security Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 494.0,
-    "market_cap": 251.0,
+    "market_cap": 23927.0,
     "orders_pct_revenue": null
   },
   {
@@ -2417,7 +2471,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 1256.0,
-    "market_cap": 3576.0,
+    "market_cap": 3536.0,
     "orders_pct_revenue": null
   },
   {
@@ -2426,7 +2480,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 265.0,
-    "market_cap": 601.0,
+    "market_cap": 599.0,
     "orders_pct_revenue": null
   },
   {
@@ -2462,7 +2516,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 579.0,
-    "market_cap": 39668.0,
+    "market_cap": 39271.0,
     "orders_pct_revenue": null
   },
   {
@@ -2471,7 +2525,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 7832.0,
-    "market_cap": 14305.0,
+    "market_cap": 14306.0,
     "orders_pct_revenue": null
   },
   {
@@ -2480,7 +2534,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 67.36,
-    "market_cap": 347.0,
+    "market_cap": 340.0,
     "orders_pct_revenue": null
   },
   {
@@ -2489,7 +2543,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 443.0,
-    "market_cap": 394.0,
+    "market_cap": 391.0,
     "orders_pct_revenue": null
   },
   {
@@ -2498,7 +2552,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 111.0,
-    "market_cap": 178.0,
+    "market_cap": 177.0,
     "orders_pct_revenue": null
   },
   {
@@ -2516,7 +2570,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 6005.0,
-    "market_cap": 42284.0,
+    "market_cap": 41960.0,
     "orders_pct_revenue": null
   },
   {
@@ -2534,7 +2588,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 9435.0,
-    "market_cap": 16066.0,
+    "market_cap": 16112.0,
     "orders_pct_revenue": null
   },
   {
@@ -2543,7 +2597,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 48.11,
-    "market_cap": 117.0,
+    "market_cap": 118.0,
     "orders_pct_revenue": null
   },
   {
@@ -2588,7 +2642,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 845.0,
-    "market_cap": 11198.0,
+    "market_cap": 11163.0,
     "orders_pct_revenue": null
   },
   {
@@ -2615,7 +2669,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 0.0,
-    "market_cap": 718.0,
+    "market_cap": 717.0,
     "orders_pct_revenue": null
   },
   {
@@ -2633,7 +2687,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 6.2,
-    "market_cap": 20.0,
+    "market_cap": 20.2,
     "orders_pct_revenue": null
   },
   {
@@ -2660,7 +2714,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 3089.0,
-    "market_cap": 3183.0,
+    "market_cap": 3188.0,
     "orders_pct_revenue": null
   },
   {
@@ -2678,7 +2732,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 91.0,
-    "market_cap": 117.0,
+    "market_cap": 114.0,
     "orders_pct_revenue": null
   },
   {
@@ -2687,7 +2741,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 138.0,
-    "market_cap": 34.4,
+    "market_cap": 33.0,
     "orders_pct_revenue": null
   },
   {
@@ -2696,7 +2750,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 1.14,
-    "market_cap": 69.3,
+    "market_cap": 60.9,
     "orders_pct_revenue": null
   },
   {
@@ -2705,7 +2759,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 258.0,
-    "market_cap": 255.0,
+    "market_cap": 251.0,
     "orders_pct_revenue": null
   },
   {
@@ -2750,7 +2804,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 102.0,
-    "market_cap": 64.8,
+    "market_cap": 62.6,
     "orders_pct_revenue": null
   },
   {
@@ -2768,7 +2822,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 937.0,
-    "market_cap": 1338.0,
+    "market_cap": 1340.0,
     "orders_pct_revenue": null
   },
   {
@@ -2786,7 +2840,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 388.0,
-    "market_cap": 458.0,
+    "market_cap": 461.0,
     "orders_pct_revenue": null
   },
   {
@@ -2813,7 +2867,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 3570.0,
-    "market_cap": 594.0,
+    "market_cap": 590.0,
     "orders_pct_revenue": null
   },
   {
@@ -2822,7 +2876,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 2430.0,
-    "market_cap": 14548.0,
+    "market_cap": 14539.0,
     "orders_pct_revenue": null
   },
   {
@@ -2840,7 +2894,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 156.0,
-    "market_cap": 90.2,
+    "market_cap": 89.8,
     "orders_pct_revenue": null
   },
   {
@@ -2849,7 +2903,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 47.94,
-    "market_cap": 101.0,
+    "market_cap": 99.3,
     "orders_pct_revenue": null
   },
   {
@@ -2867,7 +2921,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 687.0,
-    "market_cap": 2033.0,
+    "market_cap": 2041.0,
     "orders_pct_revenue": null
   },
   {
@@ -2885,7 +2939,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 33.56,
-    "market_cap": 223.0,
+    "market_cap": 221.0,
     "orders_pct_revenue": null
   },
   {
@@ -2903,7 +2957,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 73.68,
-    "market_cap": 62.3,
+    "market_cap": 62.6,
     "orders_pct_revenue": null
   },
   {
@@ -2939,7 +2993,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 32.47,
-    "market_cap": 3613.0,
+    "market_cap": 3622.0,
     "orders_pct_revenue": null
   },
   {
@@ -2948,7 +3002,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 6062.0,
-    "market_cap": 13961.0,
+    "market_cap": 13952.0,
     "orders_pct_revenue": null
   },
   {
@@ -2957,7 +3011,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 118.0,
-    "market_cap": 571.0,
+    "market_cap": 514.0,
     "orders_pct_revenue": null
   },
   {
@@ -2975,7 +3029,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 16704.0,
-    "market_cap": 13765.0,
+    "market_cap": 13781.0,
     "orders_pct_revenue": null
   },
   {
@@ -2993,7 +3047,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 55.0,
-    "market_cap": 1617.0,
+    "market_cap": 1612.0,
     "orders_pct_revenue": null
   },
   {
@@ -3020,7 +3074,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 159.0,
-    "market_cap": 513.0,
+    "market_cap": 505.0,
     "orders_pct_revenue": null
   },
   {
@@ -3029,7 +3083,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 2602.0,
-    "market_cap": 15404.0,
+    "market_cap": 15280.0,
     "orders_pct_revenue": null
   },
   {
@@ -3038,7 +3092,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 7.31,
-    "market_cap": 11.0,
+    "market_cap": 11.1,
     "orders_pct_revenue": null
   },
   {
@@ -3047,7 +3101,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 395.0,
-    "market_cap": 199.0,
+    "market_cap": 198.0,
     "orders_pct_revenue": null
   },
   {
@@ -3074,7 +3128,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 58.0,
-    "market_cap": 79.6,
+    "market_cap": 81.3,
     "orders_pct_revenue": null
   },
   {
@@ -3092,7 +3146,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 0.0,
-    "market_cap": 334.0,
+    "market_cap": 335.0,
     "orders_pct_revenue": null
   },
   {
@@ -3110,7 +3164,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 196.0,
-    "market_cap": 963.0,
+    "market_cap": 962.0,
     "orders_pct_revenue": null
   },
   {
@@ -3119,7 +3173,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 1754.0,
-    "market_cap": 2512.0,
+    "market_cap": 2497.0,
     "orders_pct_revenue": null
   },
   {
@@ -3137,7 +3191,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 18.1,
-    "market_cap": 32.1,
+    "market_cap": 30.4,
     "orders_pct_revenue": null
   },
   {
@@ -3155,7 +3209,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 52.56,
-    "market_cap": 122.0,
+    "market_cap": 121.0,
     "orders_pct_revenue": null
   },
   {
@@ -3182,7 +3236,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 131936.0,
-    "market_cap": 109936.0,
+    "market_cap": 110199.0,
     "orders_pct_revenue": null
   },
   {
@@ -3200,7 +3254,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 2785.0,
-    "market_cap": 3948.0,
+    "market_cap": 4005.0,
     "orders_pct_revenue": null
   },
   {
@@ -3209,7 +3263,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 627.0,
-    "market_cap": 525.0,
+    "market_cap": 526.0,
     "orders_pct_revenue": null
   },
   {
@@ -3218,7 +3272,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 159.0,
-    "market_cap": 731.0,
+    "market_cap": 721.0,
     "orders_pct_revenue": null
   },
   {
@@ -3227,7 +3281,7 @@
     "order_count": 1,
     "total_value_cr": 0.0,
     "revenue_fy": 531.0,
-    "market_cap": 1389.0,
+    "market_cap": 1387.0,
     "orders_pct_revenue": null
   },
   {
@@ -3237,33 +3291,6 @@
     "total_value_cr": 0.0,
     "revenue_fy": 34.87,
     "market_cap": 24.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "526755",
-    "name": "Velan Hotels Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 0.0,
-    "market_cap": 19.7,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "KOTIC",
-    "name": "Kothari Industrial Corporation Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 204.0,
-    "market_cap": 984.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "539522",
-    "name": "Grovy India Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 64.36,
-    "market_cap": 78.8,
     "orders_pct_revenue": null
   }
 ]
