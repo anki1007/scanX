@@ -1,5 +1,19 @@
 [
   {
+    "code": "504084",
+    "name": "Kaycee Industries Ltd",
+    "stage": "LISTED",
+    "stage_date": "2026-12-30",
+    "headlines": [
+      {
+        "date": "30 Dec 2026",
+        "stage": "LISTED",
+        "text": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement Announcement under Regulation 30 (LODR)-Scheme of Arrangement\n\nScheme of Arrangement among Kaycee Industries Limited (the Demerged Company) and Kaycee Announcement -\n    \n    30 Dec 2026",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3d628517-1e3b-4c84-b972-ad898012e296.pdf"
+      }
+    ]
+  },
+  {
     "code": "522294",
     "name": "T & I Global Ltd",
     "stage": "LISTED",
@@ -330,12 +344,6 @@
         "stage": "LISTED",
         "text": "Board Meeting Outcome for Outcome Of Board Meeting Held On 21 September 2026 -Scheme Of Arrangement Between Dalmia Bharat Refractories Limited ('Demerged Company') And Himadri Speciality Chemical Ltd ('Resulting Company') Demerged Company') And Himadri Speciality Chemical Ltd ('Resulting Company')",
         "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=03ae23f8-8a47-4453-a093-fa826631ae6d.pdf"
-      },
-      {
-        "date": "21 Sep 2026",
-        "stage": "ANNOUNCED",
-        "text": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement Announcement under Regulation 30 (LODR)- Scheme of Arrangement Scheme of Arrangement between Dalmia Bharat Refractories Limited( Demerged Company) and Announcement -\n    \n    21 Sep 2026",
-        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a4c2f93a-ebee-4f41-884d-91eff8b33c22.pdf"
       }
     ]
   },
@@ -646,20 +654,6 @@
         "stage": "LISTED",
         "text": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement effectiveness of Scheme of Demerger between Prima Plastics Limited and Prima Innovation Limited Demerger scheme effective April 1, 2026; Prima Announcement -\n    \n    01 Apr 2026",
         "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=dd5433b8-ab07-421a-8ad1-7f4db3605b3f.pdf"
-      }
-    ]
-  },
-  {
-    "code": "NATCOPHARM",
-    "name": "Natco Pharma Ltd",
-    "stage": "LISTED",
-    "stage_date": "2026-03-24",
-    "headlines": [
-      {
-        "date": "24 Mar 2026",
-        "stage": "LISTED",
-        "text": "Announcement under Regulation 30 (LODR)-Acquisition demerger of agrochemicals into Natco Crop Health Sciences; 1:1 shares; Appointed Date Oct 1, 2026; listing planned Announcement -\n    \n    24 Mar 2026",
-        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2bca80a2-471c-48db-93a6-cc879a7e1ca1.pdf"
       }
     ]
   },
@@ -1164,16 +1158,44 @@
     ]
   },
   {
+    "code": "SALZERELEC",
+    "name": "Salzer Electronics Ltd",
+    "stage": "ANNOUNCED",
+    "stage_date": "2026-12-30",
+    "headlines": [
+      {
+        "date": "30 Dec 2026",
+        "stage": "ANNOUNCED",
+        "text": "Intimation Under Reg. 30 Of SEBI (LODR) Scheme Of Arrangement Of Subsidiary Company. intimation received from Kaycee Industries Ltd ( Demerged Company) and Kaycee Electricals India Ltd (Resulting Company and their respective shareholder Announcement -\n    \n    30 Dec 2026",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fed6f1c8-3dce-4b89-8a04-bb63b709f3fe.pdf"
+      }
+    ]
+  },
+  {
+    "code": "BHARATRAS",
+    "name": "Bharat Rasayan Ltd",
+    "stage": "ANNOUNCED",
+    "stage_date": "2026-12-30",
+    "headlines": [
+      {
+        "date": "30 Dec 2026",
+        "stage": "ANNOUNCED",
+        "text": "Amalgamation/Merger demerge real estate, then amalgamate with Bharat Rasayan; appointed date Jan 1, 2027 Announcement -\n    \n    30 Dec 2026",
+        "url": "https://nsearchives.nseindia.in/corporate/BHARATRAS_30122026160404_Intimation_Letter_30-12-2026__BHARATRAS.pdf"
+      }
+    ]
+  },
+  {
     "code": "ABLBL",
     "name": "Aditya Birla Lifestyle Brands Ltd",
     "stage": "ANNOUNCED",
-    "stage_date": "2026-12-29",
+    "stage_date": "2026-12-30",
     "headlines": [
       {
-        "date": "29 Dec 2026",
+        "date": "30 Dec 2026",
         "stage": "ANNOUNCED",
-        "text": "Disclosure Under Regulation 30 Of SEBI (LODR) Regulations, 2015. 58 Cr (Dec 25) on demerged ABFRL business; no financial impact Announcement -\n    \n    29 Dec 2026",
-        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=62b4c616-1e20-4830-a10e-cdca3f7e2c4a.pdf"
+        "text": "Disclosure Under Regulation 30 Of SEBI (LODR) Regulations, 2015. 69.49 lakh on ABFRL, relating to demerged ABLBL; company says no financial impact, will appeal Announcement -\n    \n    30 Dec 2026",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=835265c0-a11d-4776-adb5-3b4011a83821.pdf"
       }
     ]
   },
