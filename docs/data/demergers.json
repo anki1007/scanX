@@ -292,6 +292,12 @@
     "stage_date": "2026-09-30",
     "headlines": [
       {
+        "date": "31 Dec 2026",
+        "stage": "ANNOUNCED",
+        "text": "Announcement under Regulation 30 (LODR)-Press Release / Media Release Securities demerger with Almondz Global Infra-Consultant Announcement -\n    \n    31 Dec 2026",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cd0cb9a9-a235-4736-aa29-1f1eaeb1f274.pdf"
+      },
+      {
         "date": "30 Sep 2026",
         "stage": "LISTED",
         "text": "Outcome Of Board Meeting Outcome Of Board Meeting\n\nOutcome\n\nBoard approved demerger of infrastructure advisory business, AGM on 30 Sep 2026, scheme to seek listing Announcement -\n    \n    24 Aug 2026",
@@ -724,12 +730,6 @@
     "stage_date": "2026-09-02",
     "headlines": [
       {
-        "date": "26 Nov 2026",
-        "stage": "ANNOUNCED",
-        "text": "Announcement under Regulation 30 (LODR)-Credit Rating post demerger Announcement -\n    \n    26 Nov 2026",
-        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e76a787c-c2af-4489-8773-85a6bdff4c3e.pdf"
-      },
-      {
         "date": "06 Oct 2026",
         "stage": "ANNOUNCED",
         "text": "Apportionment Of Cost Of Acquisition Of Equity Shares Of India Glycols Limited ('Demerged Company'/'The Company'), Ennature Bio Pharma Limited ('Resulting Company 1') And IGL Spirits Limited ('Resulting Company 2') Pursuant To Scheme Of Arrangement Amongst The Company, Resulting Company 1 And Result",
@@ -1140,6 +1140,20 @@
     ]
   },
   {
+    "code": "ABLBL",
+    "name": "Aditya Birla Lifestyle Brands Ltd",
+    "stage": "ANNOUNCED",
+    "stage_date": "2026-12-31",
+    "headlines": [
+      {
+        "date": "31 Dec 2026",
+        "stage": "ANNOUNCED",
+        "text": "Disclosure Under Regulation 30 Of SEBI (LODR) Regulations, 2015. DRC-07 order: \u20b96.16 crore demand on ABLBL demerged business; no impact, appeal planned Announcement -\n    \n    31 Dec 2026",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=01aef042-e5b0-408a-bc95-0e87a24691ca.pdf"
+      }
+    ]
+  },
+  {
     "code": "SALZERELEC",
     "name": "Salzer Electronics Ltd",
     "stage": "ANNOUNCED",
@@ -1164,20 +1178,6 @@
         "stage": "ANNOUNCED",
         "text": "Outcome of Board Meeting BRL Finlease, Centum Finance demerge real estate then amalgamate into Bharat Rasayan; appointed date Jan 1, 2027 Announcement -\n    \n    30 Dec 2026",
         "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=FAA85DB2-7718-496D-A45B-59970E6ACB3B-174825.pdf"
-      }
-    ]
-  },
-  {
-    "code": "ABLBL",
-    "name": "Aditya Birla Lifestyle Brands Ltd",
-    "stage": "ANNOUNCED",
-    "stage_date": "2026-12-30",
-    "headlines": [
-      {
-        "date": "30 Dec 2026",
-        "stage": "ANNOUNCED",
-        "text": "Disclosure Under Regulation 30 Of SEBI (LODR) Regulations, 2015. 69.49 lakh on ABFRL, relating to demerged ABLBL; company says no financial impact, will appeal Announcement -\n    \n    30 Dec 2026",
-        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=835265c0-a11d-4776-adb5-3b4011a83821.pdf"
       }
     ]
   },
