@@ -281,6 +281,27 @@ def _baked_on(path):
         return ""
 
 
+#: Bundles written since the bake learned to leave a consolidated page that
+#: stopped being updated carry this stamp.
+BASIS_V = 1
+
+
+def _needs_basis_check(path) -> bool:
+    """A bundle showing a frozen consolidated page, baked before that check.
+
+    These look freshly baked, so oldest-first would leave them for last. Once
+    re-baked they are stamped and return to the normal rotation, including the
+    companies that really have stopped reporting.
+    """
+    try:
+        b = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return False
+    f = b.get("fundamental") or {}
+    return (b.get("basis_v") != BASIS_V and f.get("basis") == "consolidated"
+            and co._is_abandoned(f.get("quarters") or {}))
+
+
 def stalest_first(codes, head, baked_on):
     """The first `head` codes as given, then the rest oldest bake first.
 
@@ -408,7 +429,10 @@ def main():
         head = codes[:n_head] + [c for c in pead_codes if c and c not in codes[:n_head]]
         rest = [c for c in codes if c not in set(head)]
         n_head = len(head)
-        codes = stalest_first(head + rest, n_head, lambda c: _baked_on(out / f"{c}.json"))
+        frozen = {c for c in rest if _needs_basis_check(out / f"{c}.json")}
+        if frozen:
+            print(f"[fund] {len(frozen)} bundles show a frozen consolidated page - re-baking them first")
+        codes = stalest_first(head + rest, n_head, lambda c: "" if c in frozen else _baked_on(out / f"{c}.json"))
         print(f"[fund] stalest-first: {n_head} board names, then {len(codes) - n_head} "
               f"by bake age (oldest {_baked_on(out / f'{codes[n_head]}.json') or 'unbaked'})"
               if len(codes) > n_head else f"[fund] stalest-first: {n_head} board names")
@@ -448,7 +472,7 @@ def main():
             price = ph.price_analytics(code, overview=fund.get("overview"))
             sec = sl.sector_for(code, fund.get("name"))
             sigv = sg.technofunda_signal(fund, price, sec)
-            bundle = {"generated_at": today, "fundamental": fund,
+            bundle = {"generated_at": today, "basis_v": BASIS_V, "fundamental": fund,
                       "prices": price, "signal": sigv}
             if ratios:
                 bundle["upstox_ratios"] = ratios

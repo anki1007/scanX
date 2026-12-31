@@ -231,7 +231,7 @@ def test_an_equal_score_never_flips_a_holding_company(monkeypatch):
 
     monkeypatch.setattr(C, "_retry_get", fake_get)
     monkeypatch.setattr(C, "_overview", lambda soup: {"Market Cap": "\u20b9 2,25,678 Cr."})
-    monkeypatch.setattr(C, "_quarters", lambda *a, **k: {"headers": ["Mar 2026"], "rows": {}})
+    monkeypatch.setattr(C, "_quarters", lambda *a, **k: {"headers": [_quarter_back(2)], "rows": {}})
     for fn in ("_growth", "_statement", "_shareholding", "_insights", "_analyze"):
         if hasattr(C, fn):
             monkeypatch.setattr(C, fn, lambda *a, **k: {})
@@ -241,3 +241,60 @@ def test_an_equal_score_never_flips_a_holding_company(monkeypatch):
     assert out.get("basis") == "consolidated"
     assert not any(u.endswith("/company/GRASIM/") for u in asked), \
         "fetched standalone even though consolidated was complete"
+
+
+def _quarter_back(months):
+    """A quarter label `months` before today, so these tests do not age."""
+    from datetime import date
+    t = date.today()
+    n = t.year * 12 + t.month - 1 - months
+    return date(n // 12, n % 12 + 1, 1).strftime("%b %Y")
+
+
+def _two_pages(monkeypatch, cons, alone):
+    import earnings_intel.data.company as C
+
+    class _R:
+        def __init__(self, text):
+            self.status_code, self.text, self.headers = 200, text, {}
+
+    monkeypatch.setattr(C, "_retry_get", lambda url, *a, **k: _R(
+        "<h1>CONS</h1>" if "/consolidated/" in url else "<h1>ALONE</h1>"))
+    monkeypatch.setattr(C, "_overview", lambda soup: {"Market Cap": "100 Cr."})
+    monkeypatch.setattr(C, "_quarters", lambda soup, *a, **k: {
+        "headers": [cons if "CONS" in soup.get_text() else alone], "rows": {}})
+    for fn in ("_growth", "_statement", "_shareholding", "_insights", "_analyze"):
+        monkeypatch.setattr(C, fn, lambda *a, **k: {})
+    C._FCACHE.clear()
+    return C.fundamentals("X", timeout=5)
+
+
+def test_a_consolidated_page_frozen_years_ago_yields_to_standalone(monkeypatch):
+    """Tata Elxsi: consolidated ends Mar 2015, standalone is current."""
+    out = _two_pages(monkeypatch, "Mar 2015", _quarter_back(2))
+    assert out["basis"] == "standalone"
+    assert out["quarters"]["headers"] == [_quarter_back(2)]
+
+
+def test_one_quarter_of_lag_keeps_consolidated(monkeypatch):
+    out = _two_pages(monkeypatch, _quarter_back(5), _quarter_back(2))
+    assert out["basis"] == "consolidated"
+
+
+def test_a_company_that_stopped_filing_altogether_keeps_consolidated(monkeypatch):
+    out = _two_pages(monkeypatch, "Mar 2020", "Mar 2020")
+    assert out["basis"] == "consolidated"
+
+
+def test_frozen_consolidated_bundles_are_rebaked_first(tmp_path):
+    import json
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import refresh_fundamentals as R
+
+    def put(name, **kw):
+        (tmp_path / name).write_text(json.dumps({"generated_at": "2026-12-30", "fundamental": {
+            "basis": "consolidated", "quarters": {"headers": ["Mar 2015"]}}, **kw}), encoding="utf-8")
+        return tmp_path / name
+
+    assert R._needs_basis_check(put("a.json"))
+    assert not R._needs_basis_check(put("b.json", basis_v=R.BASIS_V))

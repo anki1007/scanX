@@ -330,6 +330,42 @@ def _completeness(overview: dict, quarters: dict) -> int:
     return score
 
 
+_MONTHS = {m: i for i, m in enumerate(
+    ("jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"), 1)}
+
+#: A consolidated page whose newest quarter ended this many months ago is worth
+#: checking against the standalone page. Seven, because a half-yearly filer
+#: legitimately still shows March until mid-November.
+_STALE_MONTHS = 7
+#: ...and standalone wins only when it is at least this much newer. A single
+#: quarter is ordinary reporting lag, and flipping on it would put a holding
+#: company on its standalone P/E.
+_NEWER_MONTHS = 6
+
+
+def _last_quarter(quarters: dict) -> Optional[int]:
+    """Newest quarter on the page as a month count (year * 12 + month). PURE."""
+    for h in reversed((quarters or {}).get("headers") or []):
+        m = re.match(r"([A-Za-z]{3})[a-z]*\s+(\d{4})", str(h).strip())
+        if m and m.group(1).lower() in _MONTHS:
+            return int(m.group(2)) * 12 + _MONTHS[m.group(1).lower()]
+    return None
+
+
+def _is_abandoned(quarters: dict, today=None) -> bool:
+    """Has this statement stopped being filed, as far as its dates show? PURE."""
+    from datetime import date
+    last = _last_quarter(quarters)
+    today = today or date.today()
+    return last is not None and today.year * 12 + today.month - last >= _STALE_MONTHS
+
+
+def _much_newer(alt: dict, cur: dict) -> bool:
+    """Does `alt` run at least _NEWER_MONTHS past `cur`? PURE."""
+    a, c = _last_quarter(alt), _last_quarter(cur)
+    return a is not None and c is not None and a - c >= _NEWER_MONTHS
+
+
 def _has_values(overview: dict) -> bool:
     """Does this overview carry actual NUMBERS, or only units? PURE.
 
@@ -406,7 +442,12 @@ def fundamentals(code: str, session_id: Optional[str] = None, timeout: int = 20)
         # So the test is whether the page actually CARRIES numbers, not what
         # status code it returned.
         quarters = _quarters(soup)
-        if basis == "consolidated" and _completeness(overview, quarters) < 2:
+        # A complete page can still be a dead one. A company that sold or merged
+        # its last subsidiary stops filing consolidated results, and the page
+        # stays up frozen: Tata Elxsi's ended at Mar 2015 and UCO Bank's at
+        # Mar 2025 while both kept reporting standalone every quarter.
+        if basis == "consolidated" and (_completeness(overview, quarters) < 2
+                                        or _is_abandoned(quarters)):
             fallback = _retry_get(f"{_SCREENER}/company/{code}/", session_id, timeout)
             if fallback is not None and fallback.status_code == 200:
                 alt = BeautifulSoup(fallback.text, "lxml")
@@ -415,7 +456,9 @@ def fundamentals(code: str, session_id: Optional[str] = None, timeout: int = 20)
                 # the right answer even when standalone happens to look similar,
                 # so an equal score must never flip it -- that would undo the
                 # whole point and hand Grasim back its standalone P/E of 500.
-                if _completeness(alt_overview, alt_quarters) > _completeness(overview, quarters):
+                # The one other reason is that consolidated reporting stopped.
+                if (_completeness(alt_overview, alt_quarters) > _completeness(overview, quarters)
+                        or (_has_values(alt_overview) and _much_newer(alt_quarters, quarters))):
                     basis, r, soup = "standalone", fallback, alt
                     overview, quarters = alt_overview, alt_quarters
 
