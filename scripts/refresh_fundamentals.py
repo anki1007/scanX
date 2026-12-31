@@ -36,6 +36,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
+from earnings_intel.data.renamed import is_retired  # noqa: E402
 from earnings_intel.data import analytics as A        # noqa: E402
 from earnings_intel.data import company as co        # noqa: E402
 from earnings_intel.data import pricehist as ph       # noqa: E402
@@ -356,7 +357,8 @@ def main():
     if not board:
         print(f"[fund] board empty/unreadable: {args.board}"); return
     board.sort(key=lambda r: r.get("composite", 0), reverse=True)
-    codes = [r["code"] for r in board[:args.top] if r.get("code")]
+    codes = [r["code"] for r in board[:args.top]
+             if r.get("code") and not is_retired(r["code"])]
     n_head = len(codes)
     pead_codes: list = []
 
@@ -365,7 +367,7 @@ def main():
     def _add(seq):
         for c in seq:
             c = str(c or "").strip()
-            if c and c not in seen:
+            if c and c not in seen and not is_retired(c):
                 seen.add(c)
                 codes.append(c)
 
