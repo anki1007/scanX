@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T21:52:11+05:30",
+ "generated_at": "2026-12-31T23:48:30+05:30",
  "source": "quotes",
  "rows": [
   {
@@ -16,21 +16,6 @@
    "volume": 1515000,
    "pead_score": null,
    "pead_category": null
-  },
-  {
-   "symbol": "526490",
-   "exchange": "BSE",
-   "last": 3.28,
-   "pct_change": 17.99,
-   "open": 3.24,
-   "high": 3.3,
-   "low": 2.73,
-   "prev_close": 2.78,
-   "vwap_pos": null,
-   "range_pos": 96.0,
-   "volume": 369000,
-   "pead_score": 29.5,
-   "pead_category": "LOW"
   },
   {
    "symbol": "543239",
@@ -166,6 +151,21 @@
    "volume": null,
    "pead_score": null,
    "pead_category": null
+  },
+  {
+   "symbol": "526490",
+   "exchange": "BSE",
+   "last": 3.25,
+   "pct_change": 16.91,
+   "open": 3.24,
+   "high": 3.3,
+   "low": 2.73,
+   "prev_close": 2.78,
+   "vwap_pos": null,
+   "range_pos": 91.0,
+   "volume": 369000,
+   "pead_score": 29.5,
+   "pead_category": "LOW"
   },
   {
    "symbol": "526473",
@@ -948,21 +948,6 @@
    "pead_category": null
   },
   {
-   "symbol": "MEHTAHITEC",
-   "exchange": "BSE",
-   "last": 233.15,
-   "pct_change": 3.99,
-   "open": 224.3,
-   "high": 238.1,
-   "low": 217.4,
-   "prev_close": 224.2,
-   "vwap_pos": null,
-   "range_pos": 76.0,
-   "volume": 586200000,
-   "pead_score": 74.8,
-   "pead_category": "HIGH"
-  },
-  {
    "symbol": "GENXAI",
    "exchange": "BSE",
    "last": 73.0,
@@ -976,6 +961,21 @@
    "volume": null,
    "pead_score": null,
    "pead_category": null
+  },
+  {
+   "symbol": "MATANGI",
+   "exchange": "BSE",
+   "last": 129.85,
+   "pct_change": -1.89,
+   "open": 135.0,
+   "high": 135.05,
+   "low": 126.5,
+   "prev_close": 132.35,
+   "vwap_pos": null,
+   "range_pos": 39.0,
+   "volume": null,
+   "pead_score": 93.8,
+   "pead_category": "HIGH"
   },
   {
    "symbol": "SINTERCOM",
@@ -1038,6 +1038,21 @@
    "pead_category": null
   },
   {
+   "symbol": "MEHTAHITEC",
+   "exchange": "BSE",
+   "last": 232.45,
+   "pct_change": 3.68,
+   "open": 224.3,
+   "high": 238.1,
+   "low": 217.4,
+   "prev_close": 224.2,
+   "vwap_pos": null,
+   "range_pos": 73.0,
+   "volume": 586200000,
+   "pead_score": 74.8,
+   "pead_category": "HIGH"
+  },
+  {
    "symbol": "ICELCO",
    "exchange": "BSE",
    "last": 89.75,
@@ -1051,21 +1066,6 @@
    "volume": null,
    "pead_score": null,
    "pead_category": null
-  },
-  {
-   "symbol": "MATANGI",
-   "exchange": "BSE",
-   "last": 130.1,
-   "pct_change": -1.7,
-   "open": 135.0,
-   "high": 135.05,
-   "low": 126.5,
-   "prev_close": 132.35,
-   "vwap_pos": null,
-   "range_pos": 42.0,
-   "volume": null,
-   "pead_score": 93.8,
-   "pead_category": "HIGH"
   },
   {
    "symbol": "PATANJALI",
@@ -1113,36 +1113,6 @@
    "pead_category": null
   },
   {
-   "symbol": "545048",
-   "exchange": "BSE",
-   "last": 116.55,
-   "pct_change": -5.49,
-   "open": 121.1,
-   "high": 121.1,
-   "low": 109.45,
-   "prev_close": 123.32,
-   "vwap_pos": null,
-   "range_pos": 61.0,
-   "volume": 72000,
-   "pead_score": 53.3,
-   "pead_category": "HIGH"
-  },
-  {
-   "symbol": "SWARA",
-   "exchange": "BSE",
-   "last": 110.0,
-   "pct_change": 2.9,
-   "open": 106.2,
-   "high": 110.5,
-   "low": 104.85,
-   "prev_close": 106.9,
-   "vwap_pos": null,
-   "range_pos": 91.0,
-   "volume": null,
-   "pead_score": 78.9,
-   "pead_category": "HIGH"
-  },
-  {
    "symbol": "540361",
    "exchange": "BSE",
    "last": 3.94,
@@ -1156,6 +1126,21 @@
    "volume": null,
    "pead_score": null,
    "pead_category": null
+  },
+  {
+   "symbol": "SWARA",
+   "exchange": "BSE",
+   "last": 109.85,
+   "pct_change": 2.76,
+   "open": 106.2,
+   "high": 110.5,
+   "low": 104.85,
+   "prev_close": 106.9,
+   "vwap_pos": null,
+   "range_pos": 88.0,
+   "volume": null,
+   "pead_score": 78.9,
+   "pead_category": "HIGH"
   },
   {
    "symbol": "IKIO",
@@ -1231,6 +1216,21 @@
    "volume": null,
    "pead_score": null,
    "pead_category": null
+  },
+  {
+   "symbol": "545048",
+   "exchange": "BSE",
+   "last": 117.01,
+   "pct_change": -5.12,
+   "open": 121.1,
+   "high": 121.1,
+   "low": 109.45,
+   "prev_close": 123.32,
+   "vwap_pos": null,
+   "range_pos": 65.0,
+   "volume": 72000,
+   "pead_score": 53.3,
+   "pead_category": "HIGH"
   },
   {
    "symbol": "GYFTR",

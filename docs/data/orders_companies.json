@@ -552,10 +552,10 @@
     "code": "REFEX",
     "name": "Refex Industries Limited",
     "order_count": 12,
-    "total_value_cr": 600.2,
+    "total_value_cr": 572.2,
     "revenue_fy": 2456.0,
     "market_cap": 2456.0,
-    "orders_pct_revenue": 24.44
+    "orders_pct_revenue": 23.3
   },
   {
     "code": "CEWATER",
@@ -747,6 +747,15 @@
     "orders_pct_revenue": 12.79
   },
   {
+    "code": "RAILTEL",
+    "name": "Railtel Corporation Of India Limited",
+    "order_count": 20,
+    "total_value_cr": 573.57,
+    "revenue_fy": 4622.0,
+    "market_cap": 6798.0,
+    "orders_pct_revenue": 12.41
+  },
+  {
     "code": "SRM",
     "name": "SRM Contractors Limited",
     "order_count": 1,
@@ -763,15 +772,6 @@
     "revenue_fy": 41.86,
     "market_cap": 501.0,
     "orders_pct_revenue": 11.94
-  },
-  {
-    "code": "RAILTEL",
-    "name": "Railtel Corporation Of India Limited",
-    "order_count": 19,
-    "total_value_cr": 546.55,
-    "revenue_fy": 4622.0,
-    "market_cap": 6798.0,
-    "orders_pct_revenue": 11.82
   },
   {
     "code": "TECHERA",
@@ -999,6 +999,15 @@
     "orders_pct_revenue": 4.42
   },
   {
+    "code": "NEWGEN",
+    "name": "Newgen Software Technologies Limited",
+    "order_count": 5,
+    "total_value_cr": 54.29,
+    "revenue_fy": 1447.0,
+    "market_cap": 4927.0,
+    "orders_pct_revenue": 3.75
+  },
+  {
     "code": "CUBEXTUB",
     "name": "Cubex Tubings Limited",
     "order_count": 1,
@@ -1033,15 +1042,6 @@
     "revenue_fy": 90.0,
     "market_cap": 975.0,
     "orders_pct_revenue": 2.76
-  },
-  {
-    "code": "NEWGEN",
-    "name": "Newgen Software Technologies Limited",
-    "order_count": 4,
-    "total_value_cr": 39.56,
-    "revenue_fy": 1447.0,
-    "market_cap": 4927.0,
-    "orders_pct_revenue": 2.73
   },
   {
     "code": "CPL",
