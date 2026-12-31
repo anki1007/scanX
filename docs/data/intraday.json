@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:48:30+05:30",
+ "generated_at": "2027-01-01T03:10:31+05:30",
  "source": "quotes",
  "rows": [
   {
@@ -708,6 +708,21 @@
    "pead_category": null
   },
   {
+   "symbol": "TMCINDIA",
+   "exchange": "BSE",
+   "last": 788.2,
+   "pct_change": 4.56,
+   "open": null,
+   "high": null,
+   "low": null,
+   "prev_close": null,
+   "vwap_pos": null,
+   "range_pos": null,
+   "volume": null,
+   "pead_score": 84.1,
+   "pead_category": "HIGH"
+  },
+  {
    "symbol": "SUYOG",
    "exchange": "BSE",
    "last": 566.0,
@@ -1323,6 +1338,21 @@
    "pead_category": null
   },
   {
+   "symbol": "ELITECON",
+   "exchange": "BSE",
+   "last": 3.75,
+   "pct_change": -4.82,
+   "open": null,
+   "high": null,
+   "low": null,
+   "prev_close": null,
+   "vwap_pos": null,
+   "range_pos": null,
+   "volume": null,
+   "pead_score": 53.9,
+   "pead_category": "HIGH"
+  },
+  {
    "symbol": "CGCL",
    "exchange": "BSE",
    "last": 237.1,
@@ -1462,36 +1492,6 @@
    "exchange": "BSE",
    "last": 56.7,
    "pct_change": -10.0,
-   "open": null,
-   "high": null,
-   "low": null,
-   "prev_close": null,
-   "vwap_pos": null,
-   "range_pos": null,
-   "volume": null,
-   "pead_score": null,
-   "pead_category": null
-  },
-  {
-   "symbol": "544330",
-   "exchange": "BSE",
-   "last": 165.0,
-   "pct_change": 10.0,
-   "open": null,
-   "high": null,
-   "low": null,
-   "prev_close": null,
-   "vwap_pos": null,
-   "range_pos": null,
-   "volume": null,
-   "pead_score": null,
-   "pead_category": null
-  },
-  {
-   "symbol": "AVIENCE",
-   "exchange": "BSE",
-   "last": 242.0,
-   "pct_change": 10.0,
    "open": null,
    "high": null,
    "low": null,

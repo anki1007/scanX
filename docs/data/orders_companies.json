@@ -1944,6 +1944,15 @@
     "orders_pct_revenue": null
   },
   {
+    "code": "SASKEN",
+    "name": "Sasken Technologies Ltd",
+    "order_count": 1,
+    "total_value_cr": 0.0,
+    "revenue_fy": 624.0,
+    "market_cap": 3355.0,
+    "orders_pct_revenue": null
+  },
+  {
     "code": "SHARDAMOTR",
     "name": "Sharda Motor Industries Ltd",
     "order_count": 1,
@@ -2472,15 +2481,6 @@
     "total_value_cr": 0.0,
     "revenue_fy": 91.0,
     "market_cap": 223.0,
-    "orders_pct_revenue": null
-  },
-  {
-    "code": "SASKEN",
-    "name": "Sasken Technologies Ltd",
-    "order_count": 1,
-    "total_value_cr": 0.0,
-    "revenue_fy": 624.0,
-    "market_cap": 3355.0,
     "orders_pct_revenue": null
   },
   {
