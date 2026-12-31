@@ -141,6 +141,8 @@ def main() -> int:
                          "leftovers are simply still missing on the next run.")
     ap.add_argument("--fundamental", default=str(ROOT / "docs" / "data" / "fundamental"))
     ap.add_argument("--debate", default=str(ROOT / "docs" / "data" / "debate"))
+    ap.add_argument("--codes", default="",
+                    help="comma-separated: debate exactly these, whether or not they are due")
     ap.add_argument("--providers", default="",
                     help="comma-separated provider names to spread across shards "
                          "(e.g. gemini,deepseek,mistral,ollama). Each shard is "
@@ -150,7 +152,12 @@ def main() -> int:
                     help="also append matrix= and remaining= to this file")
     args = ap.parse_args()
 
-    codes = remaining(Path(args.fundamental), Path(args.debate))
+    wanted = [c.strip().upper() for c in args.codes.split(",") if c.strip()]
+    if wanted:
+        codes = [c for c in dict.fromkeys(wanted)
+                 if (Path(args.fundamental) / f"{c}.json").exists()]
+    else:
+        codes = remaining(Path(args.fundamental), Path(args.debate))
     providers = [x for x in args.providers.split(",") if x.strip()]
     matrix = {"include": shard(codes, args.shards, args.per_shard_cap, providers)}
 

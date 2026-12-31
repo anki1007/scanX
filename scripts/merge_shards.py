@@ -56,20 +56,37 @@ def _load(path: Path):
         return None
 
 
-def should_replace(incoming, existing) -> bool:
-    """True when the incoming debate is strictly more complete.
+def _both_sides_spoke(bundle) -> bool:
+    return completeness(bundle)[0] >= 2
 
-    Ties keep what is already on disk, so a replay is idempotent and two runs
-    that baked the same company do not fight.
+
+def should_replace(incoming, existing, forced: bool = False) -> bool:
+    """True when the incoming debate is about newer figures, or more complete.
+
+    NEWER FIGURES come first. A company is re-argued because its filings moved,
+    and that debate is normally exactly as long as the one it replaces, so
+    comparing length alone threw it away: on 31 Dec 2026 a run re-argued 309
+    companies and published 4. `inputs` is the fingerprint of the figures a
+    debate was built from (freshness.py).
+
+    `forced` is for companies named by hand: rebuild even on the same figures.
+
+    Otherwise ties keep what is already on disk, so a replay is idempotent and
+    two runs that baked the same company do not fight.
     """
     if incoming is None:
         return False
     if existing is None:
         return True
+    if isinstance(incoming, dict) and isinstance(existing, dict) and incoming != existing:
+        not_older = str(incoming.get("generated_at") or "") >= str(existing.get("generated_at") or "")
+        moved = incoming.get("inputs") and incoming.get("inputs") != existing.get("inputs")
+        if not_older and (moved or forced) and _both_sides_spoke(incoming):
+            return True
     return completeness(incoming) > completeness(existing)
 
 
-def merge(shards: Path, out: Path) -> dict:
+def merge(shards: Path, out: Path, force=()) -> dict:
     out.mkdir(parents=True, exist_ok=True)
     added = improved = kept = unreadable = 0
 
@@ -86,7 +103,7 @@ def merge(shards: Path, out: Path) -> dict:
                 shutil.copyfile(src, dst)
                 added += 1
                 continue
-            if should_replace(incoming, _load(dst)):
+            if should_replace(incoming, _load(dst), src.stem.upper() in force):
                 shutil.copyfile(src, dst)
                 improved += 1
             else:
@@ -100,7 +117,8 @@ def merge(shards: Path, out: Path) -> dict:
 def main(argv) -> int:
     shards = Path(argv[1] if len(argv) > 1 else "/tmp/shards")
     out = Path(argv[2] if len(argv) > 2 else "docs/data/debate")
-    stats = merge(shards, out)
+    force = {c.strip().upper() for c in os.environ.get("FORCE_CODES", "").split(",") if c.strip()}
+    stats = merge(shards, out, force)
 
     print(f"[merge] {stats['added']} new, {stats['improved']} improved, "
           f"{stats['kept']} kept (already as good or better), "

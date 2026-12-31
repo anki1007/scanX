@@ -65,6 +65,31 @@ def test_completeness_survives_junk():
             ms.completeness(junk), tuple)
 
 
+def _on(inputs, day, **kw):
+    return {**_debate(**kw), "inputs": inputs, "generated_at": day}
+
+
+def test_a_debate_on_newer_figures_replaces_an_equally_long_one():
+    """31 Dec 2026: 309 companies re-argued on new results, 305 discarded."""
+    old, new = _on("aaa", "2026-08-01"), _on("bbb", "2026-12-31")
+    assert ms.should_replace(new, old)
+    assert not ms.should_replace(old, new), "an older debate came back"
+    assert not ms.should_replace(new, new), "a replay must settle"
+
+
+def test_newer_figures_with_only_one_side_heard_do_not_replace():
+    assert not ms.should_replace(_on("bbb", "2026-12-31", turns=1), _on("aaa", "2026-08-01"))
+
+
+def test_a_company_named_by_hand_is_rebuilt_on_the_same_figures(tmp_path):
+    out, sh = tmp_path / "d", tmp_path / "s" / "debate-shard-0"
+    _write(out / "HEGAM.json", _on("aaa", "2026-09-25", note="old"))
+    _write(sh / "HEGAM.json", _on("aaa", "2026-12-31", note="new"))
+    assert ms.merge(tmp_path / "s", out)["improved"] == 0
+    assert ms.merge(tmp_path / "s", out, {"HEGAM"})["improved"] == 1
+    assert ms.merge(tmp_path / "s", out, {"HEGAM"})["improved"] == 0
+
+
 # --------------------------------------------------------------- the merge
 
 def test_a_rebaked_debate_replaces_the_half_baked_one(tmp_path):

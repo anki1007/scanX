@@ -39,6 +39,9 @@ on:
       rounds:
         description: "Debate rounds per company"
         default: "2"
+      codes:
+        description: "Rebuild only these companies (comma separated; blank = whatever is due)"
+        default: ""
 
 # One run at a time. Two overlapping runs would bake the same backlog twice and
 # then fight over the same commit.
@@ -55,6 +58,8 @@ env:
   SHARDS: ${{ github.event.inputs.shards || '6' }}
   BAKE_MINUTES: ${{ github.event.inputs.minutes || '280' }}
   ROUNDS: ${{ github.event.inputs.rounds || '2' }}
+  # Read by the planner (what to argue) and the merge (replace even a tie).
+  FORCE_CODES: ${{ github.event.inputs.codes || '' }}
 
 jobs:
   plan:
@@ -103,7 +108,7 @@ jobs:
           add openrouter "${OPENROUTER_API_KEY:-}"
           POOL="${POOL:+$POOL,}ollama"          # needs no key; always last resort
           echo "provider pool: $POOL"
-          python scripts/debate_shards.py --shards "$SHARDS" \
+          python scripts/debate_shards.py --shards "$SHARDS" --codes "$FORCE_CODES" \
             --providers "$POOL" --github-output "$GITHUB_OUTPUT"
       # Block scalar, not a plain one: the message contains ": ", which YAML
       # reads as a mapping key inside an unquoted value.
