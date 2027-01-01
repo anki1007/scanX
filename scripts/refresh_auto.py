@@ -191,6 +191,14 @@ def parse_rows(html: str, cols: int = 12) -> list[tuple[str, list]]:
     return out
 
 
+def table_id(html: str) -> str:
+    """The results table's id. The category-group view has its own
+    ("vchgroupTable"); paging the usual one there returned nothing, so that
+    view silently stopped at its first 25 makers."""
+    m = re.search(r'PrimeFaces\.cw\("DataTable","[^"]*",\{id:"([^"]+)"[^<]*?rowCount:', html or "")
+    return m.group(1) if m else "groupingTable"
+
+
 @dataclass
 class Deadline:
     """Wall-clock budget for a whole run; checked between years, never mid-year."""
@@ -286,6 +294,7 @@ class Vahan:
         first_page = self._ajax(getattr(self, "refresh_btn", REFRESH_BTN), REFRESH_RENDER, state)
 
         headers = parse_header(first_page)
+        table = table_id(first_page)
         total = 0
         m = re.search(r"rowCount:(\d+)", first_page)
         if m:
@@ -295,14 +304,14 @@ class Vahan:
         if max_pages:
             pages = min(pages, max_pages)
         for p in range(1, pages):
-            html = self._ajax("groupingTable", "groupingTable", state, {
+            html = self._ajax(table, table, state, {
                 "javax.faces.behavior.event": "page",
                 "javax.faces.partial.event": "page",
-                "groupingTable_pagination": "true",
-                "groupingTable_first": str(p * PAGE_ROWS),
-                "groupingTable_rows": str(PAGE_ROWS),
-                "groupingTable_skipChildren": "true",
-                "groupingTable_encodeFeature": "true",
+                f"{table}_pagination": "true",
+                f"{table}_first": str(p * PAGE_ROWS),
+                f"{table}_rows": str(PAGE_ROWS),
+                f"{table}_skipChildren": "true",
+                f"{table}_encodeFeature": "true",
             })
             rows = parse_rows(html, cols=0)
             if not rows:

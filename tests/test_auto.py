@@ -549,3 +549,12 @@ def test_a_finished_year_is_published_as_a_full_year():
     scan = {2026: (["2WN"], {"A": [120]}), 2025: (["2WN"], {"A": [100]})}
     last = ra.industry_payload(scan, now=datetime(2027, 1, 1, tzinfo=ra.IST))["series"]["2WN"][-1]
     assert last["year"] == 2026 and last["partial"] is False and last["yoy"] == 20.0
+
+
+def test_paging_targets_the_table_the_page_actually_rendered():
+    """The category-group view was capped at 25 makers by a wrong table id."""
+    grp = ('PrimeFaces.cw("DataTable","reportTable",{id:"vchgroupTable",paginator:'
+           "{id:['x'],rows:25,rowCount:102,page:0}});")
+    assert ra.table_id(grp) == "vchgroupTable"
+    assert ra.table_id(grp.replace("vchgroupTable", "groupingTable")) == "groupingTable"
+    assert ra.table_id("") == "groupingTable"
