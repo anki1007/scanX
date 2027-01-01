@@ -264,6 +264,12 @@
     "stage_date": "2026-10-14",
     "headlines": [
       {
+        "date": "01 Jan 2027",
+        "stage": "RECORD_DATE",
+        "text": "Corporate Action-Amalgamation/ Merger / Demerger Corporate Action-Amalgamation/ Merger / Demerger GE Power India Limited has informed the Exchange that 15-Jan-2027 is fixed as Record date for the Announcement -\n    \n    01 Jan 2027",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=59878e1e-f81d-4a56-a162-d8c31eee5c4b.pdf"
+      },
+      {
         "date": "14 Oct 2026",
         "stage": "LISTED",
         "text": "Intimation Under Regulation 30 Of SEBI (LODR) Regulations, 2015 Regarding Receipt Of Certified Copy Of The Order Passed By The Hon''ble National Company Law Tribunal, Mumbai Bench Sanctioning The Scheme Of Arrangement Company Law Tribunal, Mumbai Bench sanctioning the Scheme of Arrangement\n\nNCLT san",
@@ -658,6 +664,52 @@
     ]
   },
   {
+    "code": "JSWENERGY",
+    "name": "JSW Energy Ltd",
+    "stage": "RECORD_DATE",
+    "stage_date": "2027-01-01",
+    "headlines": [
+      {
+        "date": "01 Jan 2027",
+        "stage": "RECORD_DATE",
+        "text": "Corporate Action-Amalgamation/ Merger / Demerger Corporate Action-Amalgamation/ Merger / Demerger Intimation of (i) occurrence of the Effective Date , and (ii) fixation of the Record Date for the Announcement -\n    \n    01 Jan 2027",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=95e99342-dae9-438e-8aab-01169f67eb22.pdf"
+      },
+      {
+        "date": "01 Jan 2027",
+        "stage": "ANNOUNCED",
+        "text": "Corporate Action-Amalgamation/ Merger / Demerger allotment of shares, pursuant to the Scheme of Arrangement between                 GE Power India Limited (' Demerged Company' or 'GEPIL') and JSW Announcement -\n    \n    01 Jan 2027",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=95e99342-dae9-438e-8aab-01169f67eb22.pdf"
+      },
+      {
+        "date": "14 Oct 2026",
+        "stage": "NCLT",
+        "text": "Intimation Of Receipt Of Certified Copy Of Order Sanctioning The Scheme Of Arrangement Between GE Power India Limited ('GEPIL' Or 'Demerged Company') And JSW Energy Limited ('Company' Or 'Resulting Company') And Their Respective Shareholders Under Sections 230 To 232 And Other Applicable Provisions",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cdc3547d-80ac-448f-a112-7195cbdbe943.pdf"
+      }
+    ]
+  },
+  {
+    "code": "BASF",
+    "name": "BASF India Ltd",
+    "stage": "RECORD_DATE",
+    "stage_date": "2027-01-01",
+    "headlines": [
+      {
+        "date": "01 Jan 2027",
+        "stage": "RECORD_DATE",
+        "text": "Intimation Of Record Date For Determining The Eligible Shareholders To Whom The Equity Shares Of BASF Agricultural Solutions India Limited Shall Be Allotted Pursuant To The Scheme Of Arrangement. Solutions demerger ; 1:1 BASIL share allotment Announcement -\n    \n    01 Jan 2027",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6384d81b-9404-4498-a003-f40e5cb1f012.pdf"
+      },
+      {
+        "date": "04 Dec 2026",
+        "stage": "NCLT",
+        "text": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement India Limited and their respective shareholders.\n\nBASF India receives NCLT order sanctioning demerger scheme with BASF Agricultural Solutions India Announcement -\n    \n    04 Dec 2026",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=01b12408-9468-4ae5-a64b-4031db3c55fb.pdf"
+      }
+    ]
+  },
+  {
     "code": "HINDWAREAP",
     "name": "Hindware Home Innovation Ltd",
     "stage": "RECORD_DATE",
@@ -668,32 +720,6 @@
         "stage": "RECORD_DATE",
         "text": "Corporate Action-Fixes Record Date For Allotment Of Equity Shares Of HHIL Limited And Hindware Limited To The Shareholders Of Hindware Home Innovation Limited Pursuant To The Scheme Limited Pursuant To The Scheme\n\nAs per the attachment.\n\nNCLT-sanctioned demerger /amalgamation: record date 11 Dec 202",
         "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b7e2059e-9d3c-4826-9836-928278740ac6.pdf"
-      },
-      {
-        "date": "1 Dec 2026",
-        "stage": "ANNOUNCED",
-        "text": "Announcement Under Regulation 30 - Effective Date Announcement Under Regulation 30 - Effective Date\n\nAs per the attachment Demerger scheme effective 1 Dec 2026; Hindware Home Innovation dissolved Announcement -\n    \n    01 Dec 2026",
-        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=057e7193-71e3-4fdf-8009-4a4a80eae779.pdf"
-      }
-    ]
-  },
-  {
-    "code": "JSWENERGY",
-    "name": "JSW Energy Ltd",
-    "stage": "RECORD_DATE",
-    "stage_date": "2026-10-14",
-    "headlines": [
-      {
-        "date": "16 Dec 2026",
-        "stage": "ANNOUNCED",
-        "text": "Intimation Regarding The Effective Date Of The Scheme Of Arrangement Between GE Power India Limited ('GEPIL' Or 'Demerged Company') And JSW Energy Limited ('Company' Or 'Resulting Company') And Their Respective Shareholders Under Sections 230 To 232 And Other Applicable Provisions Of The Companies A",
-        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e875cf6f-aa4d-4ece-80ea-d28616da05bd.pdf"
-      },
-      {
-        "date": "14 Oct 2026",
-        "stage": "RECORD_DATE",
-        "text": "Intimation Of Receipt Of Certified Copy Of Order Sanctioning The Scheme Of Arrangement Between GE Power India Limited ('GEPIL' Or 'Demerged Company') And JSW Energy Limited ('Company' Or 'Resulting Company') And Their Respective Shareholders Under Sections 230 To 232 And Other Applicable Provisions",
-        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cdc3547d-80ac-448f-a112-7195cbdbe943.pdf"
       }
     ]
   },
@@ -882,6 +908,26 @@
     ]
   },
   {
+    "code": "GLOBE",
+    "name": "Globe Enterprises (India) Ltd",
+    "stage": "NCLT",
+    "stage_date": "2027-01-01",
+    "headlines": [
+      {
+        "date": "01 Jan 2027",
+        "stage": "NCLT",
+        "text": "Shareholders meeting Law Tribunal NCLT -convened secured creditors meeting held Jan 1; demerger scheme to Morabia Creations put to vote Announcement -\n    \n    01 Jan 2027",
+        "url": "https://nsearchives.nseindia.in/corporate/GLOBE_01012027153319_Globe_Proceedings_Secured_Creditors__Meeting_010127_signed.pdf"
+      },
+      {
+        "date": "01 Jan 2027",
+        "stage": "NCLT",
+        "text": "Shareholders meeting Law Tribunal\n\nNCLT-convened secured creditors meeting held Jan 1; demerger scheme to Morabia Creations put to vote Announcement -\n    \n    01 Jan 2027",
+        "url": "https://nsearchives.nseindia.in/corporate/GLOBE_01012027153319_Globe_Proceedings_Secured_Creditors__Meeting_010127_signed.pdf"
+      }
+    ]
+  },
+  {
     "code": "EFCIL",
     "name": "EFC (I) Ltd",
     "stage": "NCLT",
@@ -938,20 +984,6 @@
     ]
   },
   {
-    "code": "BASF",
-    "name": "BASF India Ltd",
-    "stage": "NCLT",
-    "stage_date": "2026-12-04",
-    "headlines": [
-      {
-        "date": "04 Dec 2026",
-        "stage": "NCLT",
-        "text": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement India Limited and their respective shareholders.\n\nBASF India receives NCLT order sanctioning demerger scheme with BASF Agricultural Solutions India Announcement -\n    \n    04 Dec 2026",
-        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=01b12408-9468-4ae5-a64b-4031db3c55fb.pdf"
-      }
-    ]
-  },
-  {
     "code": "JUBLCPL",
     "name": "Jubilant Agri & Consumer Products Ltd",
     "stage": "NCLT",
@@ -968,20 +1000,6 @@
         "stage": "NCLT",
         "text": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement respect of Second Motion Petition filed for Scheme of Arrangement for Demerger .\n\nNCLT ordered notices on Jubilant Agri demerger scheme ; next hearing Announcement -\n    \n    09 Oct 2026",
         "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e84b007c-6b68-4248-91d3-b07543533de9.pdf"
-      }
-    ]
-  },
-  {
-    "code": "GLOBE",
-    "name": "Globe Enterprises (India) Ltd",
-    "stage": "NCLT",
-    "stage_date": "2026-11-25",
-    "headlines": [
-      {
-        "date": "25 Nov 2026",
-        "stage": "NCLT",
-        "text": "Shareholders meeting Meeting to be held on January 01, 2027 NCLT -ordered secured creditors meeting Jan 1, 2027 on demerger of Indigenx/Orijean brands into Morabia Announcement -\n    \n    25 Nov 2026",
-        "url": "https://nsearchives.nseindia.in/corporate/GLOBE_25112026181121_Notice_and_Annexures_-_Secured_Creditors_-_signed.pdf"
       }
     ]
   },
@@ -1042,20 +1060,6 @@
     ]
   },
   {
-    "code": "538772",
-    "name": "Niyogin Fintech Ltd",
-    "stage": "NCLT",
-    "stage_date": "2026-08-13",
-    "headlines": [
-      {
-        "date": "13 Aug 2026",
-        "stage": "NCLT",
-        "text": "Announcement under Regulation 30 (LODR)-Press Release / Media Release strategic execution across iServeU and NBFC Businesses in Q1 FY27\n\nNiyogin reported Q1 FY27 results, filed NCLT demerger application, and updated Announcement -\n    \n    13 Aug 2026",
-        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=25c81576-f2b8-4119-8d91-a5cc42a0afc6.pdf"
-      }
-    ]
-  },
-  {
     "code": "MIRZAINT",
     "name": "Mirza International Ltd",
     "stage": "BOARD_APPROVED",
@@ -1066,20 +1070,6 @@
         "stage": "BOARD_APPROVED",
         "text": "Announcement under Regulation 30 (LODR)-Restructuring Announcement under Regulation 30 (LODR)-Restructuring\n\nAnnouncement under Regulation 30 (LODR) - Restructuring\n\nBoard approves demerger of two Announcement -\n    \n    11 Dec 2026",
         "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=155a2739-1f84-47d6-8798-f1885fa661fa.pdf"
-      }
-    ]
-  },
-  {
-    "code": "JKSHAH",
-    "name": "J.K. Shah Commerce Education Ltd",
-    "stage": "BOARD_APPROVED",
-    "stage_date": "2026-12-03",
-    "headlines": [
-      {
-        "date": "03 Dec 2026",
-        "stage": "BOARD_APPROVED",
-        "text": "Board Meeting Outcome for The Meeting Held On December 03,  2026 Board Meeting Outcome for The Meeting Held On December 03,  2026\n\nOutcome of the Board Meeting held on December 03, 2026\n\nBoard approved post- demerger Announcement -\n    \n    03 Dec 2026",
-        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=72801707-f0ed-441d-95e7-d2cd2c3ec781.pdf"
       }
     ]
   },
@@ -1122,20 +1112,6 @@
         "stage": "BOARD_APPROVED",
         "text": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement 2015, as amended from time to time - scheme of arrangement Board approved demerger of Krishnagar Sentrum into SRHL; 2 shares issued for every 9 Announcement -\n    \n    06 Oct 2026",
         "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=03ef864f-db81-4274-bd6c-ca5875af3d5d.pdf"
-      }
-    ]
-  },
-  {
-    "code": "QMSMEDI",
-    "name": "QMS Medical Allied Services Ltd",
-    "stage": "BOARD_APPROVED",
-    "stage_date": "2026-09-25",
-    "headlines": [
-      {
-        "date": "25 Sep 2026",
-        "stage": "BOARD_APPROVED",
-        "text": "Scheme of Arrangement Scheme of Arrangement QMS Medical Allied Services Limited has informed the Exchange about Scheme of Arrangement Board approved healthcare demerger Announcement -\n    \n    25 Sep 2026",
-        "url": "https://nsearchives.nseindia.com/corporate/QMS_25092026184559_Outcome250926.pdf"
       }
     ]
   },
