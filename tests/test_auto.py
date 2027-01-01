@@ -533,3 +533,19 @@ def test_the_workflow_does_not_pin_a_narrow_span():
     the six-year chart to two."""
     wf = (ROOT / ".github" / "workflows" / "refresh-data.yml").read_text(encoding="utf-8")
     assert "refresh_auto.py --years 2" not in wf
+
+
+def test_early_january_still_reports_the_year_that_just_ended():
+    """On 1 January the new year is blank; the page must not open on it."""
+    from datetime import datetime
+    assert ra.report_year(datetime(2027, 1, 1)) == 2026
+    assert ra.report_year(datetime(2027, 1, 14)) == 2026
+    assert ra.report_year(datetime(2027, 1, 15)) == 2027
+    assert ra.report_year(datetime(2026, 12, 31)) == 2026
+
+
+def test_a_finished_year_is_published_as_a_full_year():
+    from datetime import datetime
+    scan = {2026: (["2WN"], {"A": [120]}), 2025: (["2WN"], {"A": [100]})}
+    last = ra.industry_payload(scan, now=datetime(2027, 1, 1, tzinfo=ra.IST))["series"]["2WN"][-1]
+    assert last["year"] == 2026 and last["partial"] is False and last["yoy"] == 20.0

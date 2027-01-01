@@ -582,6 +582,16 @@ def _meta(out: Path, now: datetime, patch: dict) -> None:
     _atomic(p, json.dumps(cur, indent=2))
 
 
+def report_year(now: datetime) -> int:
+    """The newest calendar year worth showing.
+
+    For the first two weeks of January that is still LAST year: the new one
+    holds a few days of registrations at most, and the page opens on the latest
+    year, so it would greet everyone with a blank board.
+    """
+    return now.year - 1 if now.month == 1 and now.day <= 14 else now.year
+
+
 def _has(msg: str, markers) -> bool:
     return any(x in msg for x in markers)
 
@@ -608,9 +618,10 @@ def main() -> int:
     dl = Deadline(max(0.0, args.max_minutes) * 60)
     sess = Session()
 
-    years = [now.year - i for i in range(max(1, args.years))]
-    cat_years = [now.year - i for i in range(max(1, args.cat_years))]
-    ind_years = [now.year - i for i in range(max(1, args.industry_years))]
+    newest = report_year(now)
+    years = [newest - i for i in range(max(1, args.years))]
+    cat_years = [newest - i for i in range(max(1, args.cat_years))]
+    ind_years = [newest - i for i in range(max(1, args.industry_years))]
     cat_scan: dict = {}                     # shared between the category and industry passes
 
     def _company() -> None:
@@ -654,8 +665,10 @@ def main() -> int:
         try:
             # Vehicle Category on the Y axis, months across: last year's same
             # months, which the yearly category pass cannot give.
-            base = collect(sess, AXIS_MONTH, [now.year, now.year - 1], args.max_pages,
-                           yaxis=AXIS_CATEGORY, label="industry base")
+            # A finished year needs none: it compares full year to full year.
+            if newest == now.year:
+                base = collect(sess, AXIS_MONTH, [now.year, now.year - 1], args.max_pages,
+                               yaxis=AXIS_CATEGORY, label="industry base")
         except Exception as e:  # noqa: BLE001
             print(f"[auto] industry: like-for-like base unavailable "
                   f"({type(e).__name__}) — partial-year YoY stays null")
